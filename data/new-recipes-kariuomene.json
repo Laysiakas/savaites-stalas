@@ -13,7 +13,7 @@
       "Bulvių trintuvė",
       "Dubuo",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Keptuvė",
       "Kiaurasamtis"
     ],
@@ -75,7 +75,7 @@
       "Į košę suberkite miltus, įmuškite kiaušinį, įberkite druskos ir minkykite, kol tešla nustos lipti prie rankų. Jei per lipni – pabarstykite dar saujele miltų.",
       "Tešlą padalykite į 4 dalis, iš kiekvienos suvoliokite apie 1,5 cm storio pailgą ritinį ir peiliu supjaustykite 2–3 cm gabaliukais.",
       "Didelį puodą vandens užvirinkite ant stiprios ugnies ir pasūdykite. Švilpikus virkite dalimis – kai iškyla į paviršių, virkite dar 1–2 min. ir kiaurasamčiu sudėkite į dubenį.",
-      "Pievagrybius nuvalykite ir supjaustykite griežinėliais, kumpį – kubeliais. Keptuvėje įkaitinkite aliejų ant vidutinės-stiprios ugnies ir kepkite grybus 5–6 min., kol išgaruos skystis ir jie paruduos.",
+      "Pievagrybius nuvalykite ir supjaustykite griežinėliais, kumpį – kubeliais. Keptuvėje įkaitinkite aliejų ant vidutinės ar stiprios ugnies ir kepkite grybus 5–6 min., kol išgaruos skystis ir jie paruduos.",
       "Sudėkite kumpį ir smulkintą česnaką, kepkite 1 min., supilkite grietinėlę, sumažinkite ugnį iki mažos ir virkite 4–5 min., kol padažas šiek tiek sutirštės.",
       "Švilpikus sumaišykite su padažu, pagardinkite pipirais, paragaukite ir patiekite karštus."
     ],
@@ -113,7 +113,7 @@
       "Kepimo skarda",
       "Orkaitė",
       "Peilis",
-      "Pjaustymo lentelė"
+      "Pjaustymo lenta"
     ],
     "ingredients": [
       {
@@ -179,7 +179,7 @@
     ],
     "tips_lt": [
       "Jei masė skystėja, nusunkite dar kartą arba įberkite pusę šaukšto krakmolo.",
-      "Pirmą blyną iškepkite „bandomąjį“ – pagal jį pakoreguosite druską."
+      "Pirmą blyną iškepkite kaip bandomąjį – pagal jį pakoreguosite druską."
     ],
     "tags": [
       "contains_pork"
@@ -292,7 +292,7 @@
       "Dubuo",
       "Plaktuvas",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Tarka"
     ],
     "ingredients": [
@@ -360,9 +360,9 @@
     "steps_lt": [
       "Bulves išvirkite su lupena pasūdytame vandenyje: užvirinkite, tada virkite ant vidutinės ugnies apie 25 min., kol peilis lengvai įeina. Atvėsinkite, nulupkite ir supjaustykite griežinėliais.",
       "Orkaitę pašildykite iki 180 °C. Svogūną smulkiai supjaustykite, morką sutarkuokite, pievagrybius supjaustykite griežinėliais.",
-      "Keptuvėje įkaitinkite aliejų ant vidutinės-stiprios ugnies, 5 min. kepkite svogūną su morka, kol suminkštės. Sudėkite grybus ir kepkite dar 6–7 min., kol išgaruos skystis.",
+      "Keptuvėje įkaitinkite aliejų ant vidutinės ar stiprios ugnies, 5 min. kepkite svogūną su morka, kol suminkštės. Sudėkite grybus ir kepkite dar 6–7 min., kol išgaruos skystis.",
       "Sudėkite faršą ir suardykite mentele. Kepkite 8–10 min., kol neliks rausvos spalvos. Įberkite druskos, pipirų ir smulkintą česnaką.",
-      "Formą išteplkite aliejumi. Dėkite pusę bulvių, ant jų – visą mėsos masę, o viršuje – likusias bulves.",
+      "Formą ištepkite aliejumi. Dėkite pusę bulvių, ant jų – visą mėsos masę, o viršuje – likusias bulves.",
       "Kiaušinius išplakite su grietinėle ir smulkintais krapais, užpilkite ant apkepo.",
       "Kepkite apie 30 min., kol paviršius pasidarys auksinis, o masė sutvirtės (įdurtas peilis lieka švarus).",
       "Prieš pjaustydami palikite 5 min. pastovėti."
@@ -489,7 +489,7 @@
   },
   {
     "id": "makaronai-bolonieciskai",
-    "name_lt": "Makaronai su mėsos padažu (bolonieti)",
+    "name_lt": "Makaronai su mėsos padažu (bolonietiški)",
     "meal": "dinner",
     "servings": 4,
     "prep_minutes": 55,
@@ -500,7 +500,7 @@
       "Puodas",
       "Keptuvė su aukštais kraštais",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Mentelė",
       "Sietelis"
     ],
@@ -565,8 +565,8 @@
       "Svogūną, salierą ir česnaką smulkiai supjaustykite – kuo smulkesni, tuo labiau ištirps padaže.",
       "Keptuvėje įkaitinkite aliejų ant vidutinės ugnies. Kepkite svogūną ir salierą 5–6 min., kol suminkštės, pridėkite česnaką ir pakepinkite dar minutę.",
       "Padidinkite ugnį iki stiprios, sudėkite faršą, suardykite mentele ir kepkite 8–10 min., kol atsiras auksinių plutelių ir išgaruos skystis.",
-      "Pabarstykite miltais, 1 min. pakepinkite, įmaišykite pomidorų pastą ir kepkite dar minutę, kol ji pakeis spalvą į tamsesnę.",
-      "Supilkite pomidorų sultis, įberkite druskos ir pipirų, sumažinkite ugnį iki mažos ir virkite po dangčiu pravėrus 25 min., retkarčiais pamaišydami, kol padažas sutirštės.",
+      "Pabarstykite miltais, 1 min. pakepinkite, įmaišykite pomidorų pastą ir kepkite dar minutę, kol ji patamsės.",
+      "Supilkite pomidorų sultis, įberkite druskos ir pipirų, sumažinkite ugnį iki mažos ir virkite 25 min., dangtį šiek tiek pravėrę, retkarčiais pamaišydami, kol padažas sutirštės.",
       "Kol padažas verda, dideliame puode užvirinkite pasūdytą vandenį ir išvirkite makaronus pagal pakuotės laiką; jie turi būti šiek tiek tvirti (al dente). Nusunkite.",
       "Makaronus sumaišykite su padažu arba patiekite padažą ant viršaus."
     ],
@@ -597,9 +597,9 @@
     "difficulty_lt": "Lengva",
     "tools_lt": [
       "Mėsos plaktukas",
-      "Maisto plėvelė",
+      "Maistinė plėvelė",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Trys lėkštės",
       "Keptuvė",
       "Puodas",
@@ -661,10 +661,10 @@
       "Bulves nulupkite, supjaustykite, užpilkite šaltu vandeniu, pasūdykite ir pradėkite virti ant vidutinės ugnies – prireiks apie 20 min.",
       "Mėsą supjaustykite 1,5 cm storio riekėmis. Padėkite tarp dviejų maisto plėvelės lakštų ir lengvai paplakite iki maždaug 1 cm storio.",
       "Pagardinkite druska, pipirais ir paprika iš abiejų pusių.",
-      "Paruoškite tris lėkštes: miltai, išplaktų kiaušinių su tarkuotu sūriu masė, ir tuščia lėkštė paruoštiems kepsniams.",
+      "Paruoškite tris lėkštes: miltai, išplaktų kiaušinių su tarkuotu sūriu masė ir tuščia lėkštė paruoštiems kepsniams.",
       "Kiekvieną riekę apvoliokite miltuose, nukratykite perteklių, pamerkite į kiaušinių masę ir leiskite nutekėti.",
-      "Keptuvėje įkaitinkite aliejų ant vidutinės-stiprios ugnies. Kepkite po 3–4 min. iš kiekvienos pusės, kol apskrus; mėsa viduje turi būti nebe rausva.",
-      "Bulves nupilkite, sutrinkite su sviestu iki vientisos košės.",
+      "Keptuvėje įkaitinkite aliejų ant vidutinės ar stiprios ugnies. Kepkite po 3–4 min. iš kiekvienos pusės, kol apskrus; mėsa viduje turi būti nebe rausva.",
+      "Bulves nusunkite, sutrinkite su sviestu iki vientisos košės.",
       "Karbonadus nusausinkite ant popierinio rankšluosčio ir patiekite su bulvių koše."
     ],
     "tips_lt": [
@@ -762,13 +762,13 @@
       "Bulves nulupkite, supjaustykite ir išvirkite pasūdytame vandenyje apie 20 min. ant vidutinės ugnies.",
       "Svogūną sutarkuokite. Dubenyje sumaišykite faršą, išspaustą duoną, svogūną, kiaušinį, druską ir pipirus, gerai išminkykite 2–3 min.",
       "Drėgnomis rankomis suformuokite apie 8 plokščius šnicelius, maždaug 1,5 cm storio, ir apvoliokite džiūvėsėliuose.",
-      "Keptuvėje įkaitinkite aliejų ant vidutinės ugnies (per stipri ugnis sudegins plutelę, o vidus liks žalias).",
+      "Keptuvėje įkaitinkite aliejų ant vidutinės ugnies (per stipri ugnis sudegins plutelę, o vidus liks neiškepęs).",
       "Kepkite po 5–6 min. iš kiekvienos pusės, kol abi pusės bus auksinės, o šnicelio vidus nebe rausvas.",
-      "Bulves nupilkite, sutrinkite su sviestu ir šlakeliu karšto pieno, jei norisi minkštesnės košės.",
+      "Bulves nusunkite, sutrinkite su sviestu ir šlakeliu karšto pieno, jei norisi minkštesnės košės.",
       "Patiekite šnicelius su koše."
     ],
     "tips_lt": [
-      "Faršo masę galima pakepinti mažą gabaliuką ir paragauti, ar pakanka druskos."
+      "Galima pakepinti mažą faršo masės gabaliuką ir paragauti, ar pakanka druskos."
     ],
     "tags": [
       "contains_pork"
@@ -798,7 +798,7 @@
       "Keptuvė",
       "Dvi lėkštės",
       "Peilis",
-      "Pjaustymo lentelė"
+      "Pjaustymo lenta"
     ],
     "ingredients": [
       {
@@ -956,7 +956,7 @@
       "Pagardinkite druska, pipirais, paprika ir mairūnu iš visų pusių, įtrinkite rankomis.",
       "Sudėkite į kepimo formą odele į viršų.",
       "Grietinę sumaišykite su smulkintu česnaku ir puse tarkuoto sūrio, užtepkite ant mėsos.",
-      "Pabarstykite likusiu sūriu. Kepkite 40–45 min., kol sūris auksinis, o skystis iš mėsos – skaidrus (peiliu pervertus mėsą neišteka rausvų sulčių).",
+      "Pabarstykite likusiu sūriu. Kepkite 40–45 min., kol sūris auksinis, o skystis iš mėsos – skaidrus (peiliu pradūrus mėsą neteka rausvų sulčių).",
       "Per tą laiką išvirkite ryžius: nuplaukite, užpilkite dvigubu kiekiu vandens, pasūdykite, užvirinkite, sumažinkite ugnį iki mažos ir virkite uždengę 12–15 min., kol vanduo susigers.",
       "Ryžius palikite 5 min. uždengtus, tada patiekite su vištiena ir padažu, pabarstę petražolėmis."
     ],
@@ -986,7 +986,7 @@
     "tools_lt": [
       "Kepimo skarda",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Dubuo",
       "Orkaitė"
     ],
@@ -1044,7 +1044,7 @@
       "Vištieną ištrinkite likusiu aliejumi, paprika, česnaku ir druska.",
       "Daržoves paskleiskite skardoje, ant viršaus sudėkite vištieną odele į viršų.",
       "Kepkite 50–60 min.; po 30 min. išimkite ir apverskite daržoves.",
-      "Vištiena iškepusi, kai oda auksinė, o peiliu pervertas storiausias gabalas išleidžia skaidrias sultis. Bulvės turi būti minkštos.",
+      "Vištiena iškepusi, kai oda auksinė, o peiliu pradurtas storiausias gabalas išleidžia skaidrias sultis. Bulvės turi būti minkštos.",
       "Prieš patiekdami palikite 5 min. pastovėti."
     ],
     "tips_lt": [
@@ -1071,7 +1071,7 @@
     "tools_lt": [
       "Puodas storu dugnu",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Mentelė",
       "Puodas grikiams"
     ],
@@ -1140,11 +1140,11 @@
     "steps_lt": [
       "Jautieną supjaustykite maždaug 2–3 cm kubeliais, nusausinkite popieriniu rankšluosčiu.",
       "Puode įkaitinkite aliejų ant stiprios ugnies ir apkepkite mėsą dalimis 5–6 min., kol apskrus iš visų pusių. Išimkite į lėkštę.",
-      "Sumažinkite ugnį iki vidutinės. Į tą patį puodą sudėkite svogūną ir morkas supjaustytus kubeliais, kepkite 6 min., kol suminkštės.",
+      "Sumažinkite ugnį iki vidutinės. Į tą patį puodą sudėkite svogūną ir morkas, supjaustytus kubeliais, kepkite 6 min., kol suminkštės.",
       "Pridėkite česnaką ir pomidorų pastą, maišydami pakepinkite 1 min. Grąžinkite mėsą.",
       "Pabarstykite miltais, išmaišykite ir supilkite 700 ml karšto vandens su ištirpintais sultinio kubeliais. Įdėkite lauro lapus, druskos ir pipirų.",
       "Užvirinkite, sumažinkite ugnį iki mažos, uždenkite ir troškinkite 1,5 val., retkarčiais pamaišydami; mėsa paruošta, kai šakute lengvai suyra.",
-      "Likus 20 min. išvirkite grikius: 300 g užpilkite 600 ml pasūdyto vandens, užvirinkite, virkite ant mažos ugnies uždengę 15 min., kol vanduo susigers.",
+      "Likus 20 min. iki troškinio pabaigos išvirkite grikius: 300 g užpilkite 600 ml pasūdyto vandens, užvirinkite, virkite ant mažos ugnies uždengę 15 min., kol vanduo susigers.",
       "Išimkite lauro lapus ir patiekite guliašą su grikiais."
     ],
     "tips_lt": [
@@ -1174,7 +1174,7 @@
     "difficulty_lt": "Vidutinė",
     "tools_lt": [
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Dubuo",
       "Tarka",
       "Keptuvė",
@@ -1239,16 +1239,16 @@
     ],
     "steps_lt": [
       "Ryžius nuplaukite, užpilkite 560 ml pasūdyto vandens, užvirinkite, uždenkite, sumažinkite ugnį iki mažos ir virkite 12–15 min., kol vanduo susigers.",
-      "Lašišą nulupkite odelę ir smulkiai sukapokite peiliu į mažus gabaliukus (galite trumpai sutrinkti virtuvės kombainu).",
+      "Nuo lašišos nuimkite odelę ir smulkiai sukapokite peiliu mažais gabaliukais (galite trumpai sutrinkti virtuvės kombainu).",
       "Svogūną ir morką smulkiai sutarkuokite.",
       "Dubenyje sumaišykite lašišą, daržoves, kiaušinį, krakmolą, druską ir pipirus. Palikite 5 min.",
       "Drėgnomis rankomis suformuokite apie 16 kukuliukų ir apvoliokite džiūvėsėliuose.",
-      "Keptuvėje įkaitinkite aliejų ant vidutinės ugnies ir kepkite kukuliukus 8–10 min., kas porą minučių apversdami, kol bus auksiniai ir sutvirtėję.",
+      "Keptuvėje įkaitinkite aliejų ant vidutinės ugnies ir kepkite kukuliukus 8–10 min., kas porą minučių apversdami, kol taps auksiniai ir sutvirtės.",
       "Patiekite su ryžiais ir citrinos skiltelėmis."
     ],
     "tips_lt": [
       "Jei masė per skysta, įdėkite dar šaukštą džiūvėsėlių.",
-      "Žuvis kepa greitai – nepermeskite, kad nesusausėtų."
+      "Žuvis kepa greitai – neperkepkite, kad nesusausėtų."
     ],
     "tags": [
       "contains_fish"
@@ -1277,7 +1277,7 @@
       "Dubuo",
       "Puodas",
       "Peilis",
-      "Pjaustymo lentelė"
+      "Pjaustymo lenta"
     ],
     "ingredients": [
       {
@@ -1329,14 +1329,14 @@
     "steps_lt": [
       "Orkaitę pašildykite iki 190 °C.",
       "Bulves nulupkite, supjaustykite ketvirčiais ir sudėkite į puodą su pasūdytu šaltu vandeniu. Užvirinkite ir virkite ant vidutinės ugnies 18–20 min., kol minkštos.",
-      "Lašišą supjaustykite 4 porcijomis, nusausinkite, pagardinkite druska, pipirais ir smulkintu česnaku.",
+      "Lašišą supjaustykite į 4 porcijas, nusausinkite, pagardinkite druska, pipirais ir smulkintu česnaku.",
       "Sudėkite į kepimo formą odele žemyn.",
       "Grietinėlę sumaišykite su garstyčiomis ir citrinos sultimis, užpilkite ant žuvies.",
       "Kepkite 18–20 min.; žuvis iškepusi, kai mėsa lengvai skiltų šakute ir būtų šviesiai rožinė.",
-      "Bulves nupilkite, pabarstykite krapais ir patiekite su žuvimi."
+      "Bulves nusunkite, pabarstykite krapais ir patiekite su žuvimi."
     ],
     "tips_lt": [
-      "Nepermeskite lašišos: perkepta ji sausa."
+      "Neperkepkite lašišos – perkepta ji sausa."
     ],
     "tags": [
       "contains_fish"
@@ -1366,7 +1366,7 @@
       "Keptuvė",
       "Kepimo forma",
       "Peilis",
-      "Pjaustymo lentelė"
+      "Pjaustymo lenta"
     ],
     "ingredients": [
       {
@@ -1425,7 +1425,7 @@
       "Svogūną ir salierą smulkiai supjaustykite. Keptuvėje išlydykite 30 g sviesto ant vidutinės ugnies ir kepkite daržoves 5–6 min., kol suminkštės, pridėkite česnaką.",
       "Žuvį supjaustykite 3 cm gabalėliais, nusausinkite, pagardinkite druska ir pipirais.",
       "Žuvį sudėkite į kepimo formą, ant jos paskleiskite pakeptas daržoves ir užpilkite grietinėle.",
-      "Bulves nupilkite, sutrinkite su šildytu pienu ir likusiu sviestu iki vientisos kreminės košės.",
+      "Bulves nusunkite, sutrinkite su šiltu pienu ir likusiu sviestu iki vientisos kreminės košės.",
       "Košę paskleiskite ant žuvies, paviršių pabraukite šakute, kad susidarytų grioveliai.",
       "Kepkite 25 min., kol kepurė taps auksinė, o žuvis lengvai skils."
     ],
@@ -1515,7 +1515,7 @@
       "Dubenyje sumaišykite grikius, daržoves, pusę tarkuoto sūrio, kiaušinius, grietinę, druską ir pipirus.",
       "Masę sudėkite į aliejumi pateptą formą ir sulyginkite šaukštu.",
       "Pabarstykite likusiu sūriu ir kepkite 25 min., kol viršus bus auksinis ir sūris išsilydęs.",
-      "Pjaustykite porcijomis po 5 min."
+      "Palaukite 5 min. ir pjaustykite porcijomis."
     ],
     "tips_lt": [
       "Tinka kaip priedas arba pagrindinis patiekalas su šviežiomis daržovėmis."
@@ -1598,10 +1598,10 @@
     "steps_lt": [
       "Cukinijas nuplaukite ir sutarkuokite stambia tarka. Pabarstykite pusę šaukštelio druskos ir palikite 10 min.",
       "Cukinijos masę sudėkite į sietelį ar marlę ir stipriai išspauskite skystį – tai svarbu, kad blynai būtų traškūs.",
-      "Dubenyje sumaišykite cukiniją, kiaušinius, miltus, tarkuotą sūrį, smulkintą česnaką ir pipirus. Tešla turi būti tiršta kaip tiršta grietinė.",
-      "Keptuvėje įkaitinkite apie 2 šaukštus aliejaus ant vidutinės-stiprios ugnies.",
+      "Dubenyje sumaišykite cukiniją, kiaušinius, miltus, tarkuotą sūrį, smulkintą česnaką ir pipirus. Tešla turi būti kaip tiršta grietinė.",
+      "Keptuvėje įkaitinkite apie 2 šaukštus aliejaus ant vidutinės ar stiprios ugnies.",
       "Šaukštu dėkite po porciją masės ir suplokite į apie 1 cm storio blynelį.",
-      "Kepkite po 3 min. iš kiekvienos pusės, kol apskrus ir ims lengvai atsiskirti nuo keptuvės; dalimis, pridėdami aliejaus.",
+      "Kepkite po 3 min. iš kiekvienos pusės, kol apskrus ir ims lengvai atsiskirti nuo keptuvės. Kepkite dalimis, prireikus pridėdami aliejaus.",
       "Patiekite karštus su grietine."
     ],
     "tips_lt": [
@@ -1634,7 +1634,7 @@
       "Kepimo forma",
       "Dubuo",
       "Peilis",
-      "Pjaustymo lentelė"
+      "Pjaustymo lenta"
     ],
     "ingredients": [
       {
@@ -1692,7 +1692,7 @@
       "Orkaitę pašildykite iki 190 °C. Bulves nulupkite ir supjaustykite griežinėliais, morkas – plonais griežinėliais, kopūstus – smulkiomis juostelėmis.",
       "Daržoves sudėkite į puodą, užpilkite vandeniu, pasūdykite, užvirinkite ir virkite ant vidutinės ugnies 8–10 min., kol pusiau suminkštės. Nusunkite.",
       "Dubenyje sumaišykite grietinę, miltus, druską ir pipirus iki lygios masės.",
-      "Formą išteplkite sviestu, sudėkite daržoves ir žirnelius (šaldytus galima berti nepatirpdžius).",
+      "Formą ištepkite sviestu, sudėkite daržoves ir žirnelius (šaldytus galima berti neatitirpinus).",
       "Užpilkite grietinės padažu ir lengvai pamaišykite, kad apsemtų daržoves.",
       "Viršų pabarstykite džiūvėsėliais.",
       "Kepkite 30 min., kol padažas burbuliuos, o viršus taps auksinis."
@@ -1903,7 +1903,7 @@
       "Kepkite 35 min., kol viršus bus auksinis ir burbuliuos. Prieš pjaustant palikite 10 min. pastovėti."
     ],
     "tips_lt": [
-      "Nelaukite per ilgai – jei lakštai nėra „be virimo“, pirmiausia pavirkite juos pagal pakuotės nurodymus."
+      "Jei lakštai nėra „be virimo“, pirmiausia pavirkite juos pagal pakuotės nurodymus."
     ],
     "tags": [
       "contains_beef"
@@ -2126,7 +2126,7 @@
       "Puodas",
       "Keptuvė",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Kiaurasamtis"
     ],
     "ingredients": [
@@ -2217,7 +2217,7 @@
     "difficulty_lt": "Vidutinė",
     "tools_lt": [
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Mėsos plaktukas",
       "Dantų krapštukai arba virvelė",
       "Keptuvė",
@@ -2281,8 +2281,8 @@
       "Kiekvieną krūtinėlę perpjaukite išilgai per pusę (neperpjaukite iki galo, kad atsivertų kaip knyga) ir paplakite iki maždaug 1 cm storio.",
       "Pagardinkite druska, pipirais ir paprika.",
       "Paprikas ir morkas supjaustykite plonomis juostelėmis. Ant kiekvieno mėsos gabalo išdėliokite daržoves, česnaką ir tarkuotą sūrį.",
-      "Mėsą sandariai susukite ir pritvirtinkite dantų krapštukais arba perrišite virvele.",
-      "Keptuvėje įkaitinkite aliejų ant vidutinės-stiprios ugnies ir apkepkite suktinukus iš visų pusių po 2–3 min., kol apskrus.",
+      "Mėsą sandariai susukite ir pritvirtinkite dantų krapštukais arba perriškite virvele.",
+      "Keptuvėje įkaitinkite aliejų ant vidutinės ar stiprios ugnies ir apkepkite suktinukus iš visų pusių po 2–3 min., kol apskrus.",
       "Perkelkite į formą ir kepkite orkaitėje 20–25 min., kol mėsa iškeps (peiliu įpjovus matosi balta, o ne rausva).",
       "Prieš pjaustydami palikite 5 min. pastovėti, išimkite krapštukus ir patiekite su ryžiais."
     ],
@@ -2312,7 +2312,7 @@
     "tools_lt": [
       "Puodas storu dugnu",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Mentelė"
     ],
     "ingredients": [
@@ -2375,14 +2375,14 @@
     "steps_lt": [
       "Daržoves supjaustykite: bulves ir cukinijas – 2 cm kubeliais, morkas – pusmėnuliais, pomidorus – gabalėliais, svogūną – smulkiai.",
       "Puode įkaitinkite aliejų ant vidutinės ugnies, kepkite svogūną ir morkas 6 min., kol suminkštės.",
-      "Sudėkite bulves, užpilkite 100 ml vandens, uždenkite ir troškinkite 10 min. ant vidutinės-mažos ugnies.",
+      "Sudėkite bulves, užpilkite 100 ml vandens, uždenkite ir troškinkite 10 min. ant vidutinės ar mažos ugnies.",
       "Sudėkite cukinijas ir pomidorus, įberkite druskos, pipirų, įdėkite česnaką.",
       "Uždenkite ir troškinkite dar 12–15 min., kol bulvės suminkštės (šakutė lengvai įeina).",
       "Jei per skystas, paskutines 3 min. troškinkite neuždengę.",
       "Patiekite su grietine ir pabarstykite krapais."
     ],
     "tips_lt": [
-      "Cukinijos išleidžia daug vandens, todėl papildomo daug neprireiks."
+      "Cukinijos išleidžia daug vandens, todėl daug papildomo vandens neprireiks."
     ],
     "tags": [
       "vegetarian"
@@ -2407,7 +2407,7 @@
     "tools_lt": [
       "Puodas storu dugnu",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Mentelė",
       "Puodas bulvėms"
     ],
@@ -2560,11 +2560,11 @@
     "steps_lt": [
       "Bulves nulupkite, supjaustykite ketvirčiais, užpilkite šaltu vandeniu, pasūdykite ir virkite ant vidutinės ugnies apie 20 min., kol minkštos.",
       "Lašišą nusausinkite popieriniu rankšluosčiu – sausas paviršius duoda traškią plutelę. Pagardinkite druska ir pipirais.",
-      "Keptuvėje įkaitinkite aliejų ant vidutinės-stiprios ugnies, kol pradės šiek tiek rūkti.",
+      "Keptuvėje įkaitinkite aliejų ant vidutinės ar stiprios ugnies, kol pradės šiek tiek rūkti.",
       "Dėkite žuvį odele žemyn ir kepkite 5 min., neliesdami. Žuvies šonuose matysite, kaip kyla šviesi spalva – kai pasiekia pusę storio, galima versti.",
-      "Apverskite ir kepkite 2–3 min. Sumažinkite ugnį iki vidutinės-mažos.",
-      "Įdėkite sviestą ir česnako skilteles, šaukštu apliekite žuvį ištirpusiu sviestu 30 sek.",
-      "Žuvis paruošta, kai viduje šviesiai rožinė ir lengvai skyla. Aptepkite citrinos sultimis.",
+      "Apverskite ir kepkite 2–3 min. Sumažinkite ugnį iki vidutiniškai mažos.",
+      "Įdėkite sviestą ir česnako skilteles, šaukštu aplaistykite žuvį ištirpusiu sviestu 30 sek.",
+      "Žuvis paruošta, kai viduje šviesiai rožinė ir lengvai skyla. Apšlakstykite citrinos sultimis.",
       "Bulves nusunkite, pabarstykite krapais ir patiekite."
     ],
     "tips_lt": [
@@ -2658,7 +2658,7 @@
       "Sūrį supjaustykite maždaug 1,5 cm kubeliais.",
       "Drėgnomis rankomis paimkite šaukštą tešlos, suplokite, į vidurį įdėkite sūrio kubelį ir suformuokite rutuliuką, gerai užspausdami siūlę.",
       "Kukulius apvoliokite džiūvėsėliuose.",
-      "Keptuvėje įkaitinkite aliejų ant vidutinės ugnies (apie 170 °C – kad pamestas džiūvėsėlis čirškėtų). Kepkite kukulius 3–4 min., kol apskris iš visų pusių.",
+      "Keptuvėje įkaitinkite aliejų ant vidutinės ugnies (apie 170 °C – kad įmestas džiūvėsėlis čirškėtų). Kepkite kukulius 3–4 min., kol apskrus iš visų pusių.",
       "Nusausinkite ant popierinio rankšluosčio, patiekite su grietine ir krapais."
     ],
     "tips_lt": [
@@ -2833,7 +2833,7 @@
       "Svogūną smulkiai supjaustykite. Keptuvėje su šaukštu aliejaus ant vidutinės ugnies kepkite 5 min., kol suminkštės. Sudėkite faršą, kepkite 8–10 min. iki visiškai pilkos spalvos, pagardinkite ir atvėsinkite.",
       "Bulves nulupkite, smulkiai sutarkuokite ir lengvai nusunkite per sietelį.",
       "Įmaišykite kiaušinį, miltus ir druską.",
-      "Keptuvėje įkaitinkite apie 3 šaukštus aliejaus ant vidutinės-stiprios ugnies.",
+      "Keptuvėje įkaitinkite apie 3 šaukštus aliejaus ant vidutinės ar stiprios ugnies.",
       "Šaukštu dėkite bulvių masę, suplokite į apie 8 cm blynelį.",
       "Ant kiekvieno dėkite šaukštelį faršo ir uždenkite plona bulvių masės plutele.",
       "Kepkite 4 min., kol kraštai taps auksiniai, apverskite ir kepkite dar 3–4 min. Kartokite dalimis, papildydami aliejumi.",
@@ -2923,7 +2923,7 @@
       }
     ],
     "steps_lt": [
-      "Orkaitę pašildykite iki 180 °C. Kepimo formą išteplkite sviestu.",
+      "Orkaitę pašildykite iki 180 °C. Kepimo formą ištepkite sviestu.",
       "Cukiniją ir morką sutarkuokite, pasūdykite žiupsnelį druskos ir palikite 5 min., tada gerai išspauskite skystį.",
       "Dubenyje šakute suminkykite varškę, kad neliktų didelių gumulų.",
       "Įmuškite kiaušinius, suberkite manų kruopas, druską, pipirus, krapus ir sumaišykite.",
@@ -2933,7 +2933,7 @@
       "Palikite 10 min. pastovėti ir pjaustykite."
     ],
     "tips_lt": [
-      "Manų kruopos pasipučia ir sutirština masę – palikite masę 10 min., jei per skysta."
+      "Manų kruopos išbrinksta ir sutirština masę – palikite masę 10 min., jei per skysta."
     ],
     "tags": [
       "vegetarian"
@@ -2960,7 +2960,7 @@
     "tools_lt": [
       "Puodas storu dugnu",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Mentelė",
       "Puodas ryžiams"
     ],
@@ -3032,7 +3032,7 @@
       "Puode įkaitinkite aliejų ant vidutinės ugnies, kepkite daržoves 7 min., kol suminkštės.",
       "Pridėkite česnaką, papriką ir pomidorų pastą, maišydami pakepinkite 1 min.",
       "Suberkite lęšius, supilkite pomidorų sultis ir 500 ml vandens, įberkite druskos ir pipirų.",
-      "Užvirinkite, sumažinkite ugnį iki mažos, uždenkite ir virkite 25 min., kol lęšiai suminkštės, bet išliks nesuvirę.",
+      "Užvirinkite, sumažinkite ugnį iki mažos, uždenkite ir virkite 25 min., kol lęšiai suminkštės, bet nesuirs.",
       "Per tą laiką ryžius užpilkite 400 ml pasūdyto vandens, užvirinkite, uždenkite ir virkite ant mažos ugnies 12–15 min.",
       "Patiekite troškinį su ryžiais."
     ],
@@ -3062,7 +3062,7 @@
       "Kepimo skarda",
       "Dubuo",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Virtuvinis termometras (nebūtina)"
     ],
     "ingredients": [
@@ -3146,7 +3146,7 @@
     "tools_lt": [
       "Keptuvė su aukštais kraštais ir dangčiu",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Mentelė"
     ],
     "ingredients": [
@@ -3204,7 +3204,7 @@
     "steps_lt": [
       "Vištieną supjaustykite 2 cm kubeliais ir pagardinkite druska ir pipirais.",
       "Svogūną ir morkas supjaustykite smulkiai, paprikas – kubeliais.",
-      "Keptuvėje įkaitinkite aliejų ant vidutinės-stiprios ugnies ir kepkite vištieną 5–6 min., kol apskrus.",
+      "Keptuvėje įkaitinkite aliejų ant vidutinės ar stiprios ugnies ir kepkite vištieną 5–6 min., kol apskrus.",
       "Sumažinkite ugnį iki vidutinės, sudėkite svogūną ir morkas, kepkite 5 min. Pridėkite paprikas ir česnaką, kepkite dar 3 min.",
       "Grikius nuplaukite ir suberkite į keptuvę, išmaišykite.",
       "Užpilkite 600 ml karšto pasūdyto vandens, užvirinkite, sumažinkite ugnį iki mažos ir uždenkite.",
@@ -3235,7 +3235,7 @@
     "tools_lt": [
       "Puodas storu dugnu",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Mentelė"
     ],
     "ingredients": [
@@ -3324,7 +3324,7 @@
     "tools_lt": [
       "Puodas storu dugnu",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Mentelė"
     ],
     "ingredients": [
@@ -3381,7 +3381,7 @@
     ],
     "steps_lt": [
       "Vištieną supjaustykite 2 cm kubeliais, pagardinkite druska ir pipirais.",
-      "Puode įkaitinkite aliejų ant vidutinės-stiprios ugnies, kepkite vištieną 4–5 min., kol apskrus. Pridėkite smulkintą svogūną, kepkite 4 min.",
+      "Puode įkaitinkite aliejų ant vidutinės ar stiprios ugnies, kepkite vištieną 4–5 min., kol apskrus. Pridėkite smulkintą svogūną, kepkite 4 min.",
       "Bulves nulupkite ir supjaustykite 2 cm kubeliais, morkas – griežinėliais, sudėkite į puodą.",
       "Užpilkite vandeniu, kad vos apsemtų, įberkite druskos. Užvirinkite, sumažinkite ugnį iki mažos, uždenkite ir virkite 20–25 min., kol bulvės suminkštės.",
       "Supilkite grietinėlę, sudėkite žirnelius, išmaišykite.",
@@ -3463,7 +3463,7 @@
       "Vištieną nusausinkite ir pagardinkite druska, pipirais, paprika ir mairūnu.",
       "Sudėkite į kepimo formą odele į viršų.",
       "Grietinėlę sumaišykite su smulkintu česnaku ir šiek tiek druskos, užpilkite aplink mėsą.",
-      "Kepkite 45 min.; po 25 min. šaukštu pašaukite padažu mėsą.",
+      "Kepkite 45 min.; po 25 min. šaukštu aplaistykite mėsą padažu.",
       "Mėsa iškepusi, kai oda auksinė, o ištekančios sultys skaidrios.",
       "Ryžius užpilkite 600 ml pasūdyto vandens, užvirinkite, uždenkite, sumažinkite ugnį iki mažos ir virkite 12–15 min.",
       "Patiekite vištieną su ryžiais ir padažu."
@@ -3565,14 +3565,14 @@
       "Bulves nulupkite, supjaustykite, užpilkite šaltu vandeniu, pasūdykite ir pradėkite virti ant vidutinės ugnies – apie 20 min.",
       "Mėsą supjaustykite riekėmis ir lengvai paplakite iki 1 cm storio. Pagardinkite druska ir pipirais.",
       "Paruoškite tris lėkštes: miltai, išplakti kiaušiniai, džiūvėsėliai. Kiekvieną riekę apvoliokite tokia tvarka.",
-      "Keptuvėje įkaitinkite aliejų ant vidutinės-stiprios ugnies ir kepkite po 3–4 min. iš kiekvienos pusės, kol apskrus.",
+      "Keptuvėje įkaitinkite aliejų ant vidutinės ar stiprios ugnies ir kepkite po 3–4 min. iš kiekvienos pusės, kol apskrus.",
       "Nusausinkite ant popierinio rankšluosčio.",
       "Padažui nedideliame puodelyje ištirpinkite sviestą ant mažos ugnies, supilkite grietinę, sudėkite tarkuotą sūrį ir maišykite 3–4 min., kol sūris ištirps ir padažas taps vientisas.",
       "Įberkite petražolių ir šiek tiek pipirų.",
       "Bulves nusunkite ir patiekite su kepsneliais bei sūrio padažu."
     ],
     "tips_lt": [
-      "Padažo nevirkite stipria ugnimi – sūris sutrūks."
+      "Padažo nevirkite stipria ugnimi – padažas išsiskirs."
     ],
     "tags": [
       "contains_pork"
@@ -3657,14 +3657,14 @@
     ],
     "steps_lt": [
       "Orkaitę pašildykite iki 170 °C.",
-      "Šonkauliukus nusausinkite ir ištrinkite druska, pipirais ir puse papriką.",
+      "Šonkauliukus nusausinkite ir ištrinkite druska, pipirais ir puse paprikos.",
       "Padažui dubenyje sumaišykite medų, pomidorų pastą, actą, smulkintą česnaką ir likusią papriką.",
-      "Šonkauliukus aptepkite pusę padažo ir sudėkite į skardą.",
+      "Šonkauliukus aptepkite puse padažo ir sudėkite į skardą.",
       "Sandariai uždenkite folija ir kepkite 1 val. 15 min., kol mėsa suminkštės.",
       "Nuimkite foliją, aptepkite likusiu padažu ir pakelkite temperatūrą iki 200 °C.",
       "Kepkite dar 10–15 min., kol padažas sukaramelizuosis, o paviršius ims tamsėti.",
       "Per tą laiką išvirkite bulves pasūdytame vandenyje 20 min.",
-      "Mėsa paruošta, kai prie kaulo lengvai atsiskiria, patiekite su bulvėmis."
+      "Mėsa paruošta, kai lengvai atsiskiria nuo kaulo. Patiekite su bulvėmis."
     ],
     "tips_lt": [
       "Kepdami po folija, mėsa išlieka sultinga."
@@ -3741,7 +3741,7 @@
       }
     ],
     "steps_lt": [
-      "Orkaitę pašildykite iki 190 °C. Formą išteplkite aliejumi.",
+      "Orkaitę pašildykite iki 190 °C. Formą ištepkite aliejumi.",
       "Vištieną supjaustykite mažais kubeliais, pagardinkite druska ir pipirais.",
       "Keptuvėje įkaitinkite aliejų ant vidutinės ugnies ir kepkite vištieną 5–6 min., kol paruduos. Atvėsinkite.",
       "Bulves ir svogūnus nulupkite ir smulkiai sutarkuokite, pasūdykite, lengvai nusunkite.",
@@ -3751,7 +3751,7 @@
       "Palikite 10 min. pastovėti, patiekite su grietine."
     ],
     "tips_lt": [
-      "Galima pridėti tarkuoto sūrio ant viršaus paskutinėms 10 min."
+      "Galima pridėti tarkuoto sūrio ant viršaus per paskutines 10 min."
     ],
     "tags": [
       "contains_poultry"
@@ -3906,7 +3906,7 @@
       "Bulves nulupkite, supjaustykite, užpilkite šaltu vandeniu, pasūdykite ir virkite ant vidutinės ugnies apie 20 min., kol minkštos.",
       "Šoninę supjaustykite mažais kubeliais. Šaltą keptuvę dėkite ant vidutinės ugnies ir kepkite 8–10 min., kol riebalai išsilydys, o kubeliai taps traškūs.",
       "Pridėkite pjaustytą svogūną ir kepkite dar 4 min., kol suminkštės ir paruduos.",
-      "Pieną pašildykite iki garų (neužvirkite).",
+      "Pieną pašildykite iki garų (neužvirinkite).",
       "Bulves nusunkite, sutrinkite, įdėkite sviestą ir palaipsniui pilkite pieną, kol košė taps kreminė.",
       "Pagardinkite druska ir pipirais.",
       "Raugintus agurkus supjaustykite griežinėliais.",
@@ -4016,7 +4016,7 @@
   },
   {
     "id": "vistienos-kepeneles-sojos-padaze",
-    "name_lt": "Vištienos kepenėlės sojos padaže su grikiais",
+    "name_lt": "Vištienos kepenėlės sojų padaže su grikiais",
     "meal": "dinner",
     "servings": 4,
     "prep_minutes": 35,
@@ -4082,7 +4082,7 @@
       "Svogūną supjaustykite pusžiedžiais.",
       "Keptuvėje įkaitinkite aliejų ant vidutinės ugnies, kepkite svogūną 4 min., kol suminkštės.",
       "Pastumkite svogūną į šoną, sudėkite kepenėles ir kepkite 6–8 min., retkarčiais apversdami, kol nebeliks rausvų vietų.",
-      "Įmaišykite smulkintą česnaką, sojos padažą, cukrų ir pipirus. Troškinkite 4–5 min., kol padažas šiek tiek sutirštės.",
+      "Įmaišykite smulkintą česnaką, sojų padažą, cukrų ir pipirus. Troškinkite 4–5 min., kol padažas šiek tiek sutirštės.",
       "Patiekite su grikiais."
     ],
     "tips_lt": [

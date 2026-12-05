@@ -192,7 +192,7 @@
       "Puodas storu dugnu",
       "Keptuvė",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Mentelė",
       "Tarka"
     ],
@@ -378,7 +378,7 @@
     "tools_lt": [
       "Duonos skrudintuvas arba orkaitė",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Dubuo"
     ],
     "ingredients": [
@@ -535,7 +535,7 @@
     "steps_lt": [
       "Orkaitę pašildykite iki 200 °C. Krūtinėles išilgai perpjaukite per pusę ir paplakite iki 1 cm storio. Pagardinkite druska ir pipirais.",
       "Paruoškite tris lėkštes: miltai, išplakti kiaušiniai, džiūvėsėliai. Kiekvieną gabalą apvoliokite šia tvarka.",
-      "Keptuvėje įkaitinkite aliejų ant vidutinės-stiprios ugnies ir kepkite mėsą po 3 min. iš kiekvienos pusės, kol apskrus (viduje dar nebūtinai iškeps). Sudėkite į formą.",
+      "Keptuvėje įkaitinkite aliejų ant vidutinės ar stiprios ugnies ir kepkite mėsą po 3 min. iš kiekvienos pusės, kol apskrus (viduje dar nebūtinai iškeps). Sudėkite į formą.",
       "Padažui į puodą sudėkite pomidorus, smulkintą česnaką, žoleles ir druskos žiupsnelį, virkite 8 min. ant vidutinės ugnies.",
       "Užpilkite padažą ant vištienos ir pabarstykite tarkuotu sūriu.",
       "Kepkite 15–18 min., kol sūris išsilydys, o mėsa viduje bus balta.",
@@ -629,14 +629,14 @@
     "steps_lt": [
       "Bulves nuplaukite ir virkite su lupena pasūdytame vandenyje 25–30 min., kol peilis lengvai įeina. Nulupkite karštas (laikykite šakute) ir sutrinkite; palikite 10 min. atvėsti.",
       "Sumaišykite su kiaušiniu, 5 g druskos ir miltais; minkykite tik tiek, kad tešla taptų minkšta ir nelipni. Per ilgas minkymas padaro njokus kietus.",
-      "Tešlą padalykite į 4 dalis, iš kiekvienos suvoliokite pirštų storio ritinį ir supjaustykite 2 cm gabaliukais; pagal norą šakute įspauskite grioveliukus.",
+      "Tešlą padalykite į 4 dalis, iš kiekvienos suvoliokite pirštų storio ritinį ir supjaustykite 2 cm gabaliukais; jei norite, šakute įspauskite grioveliukus.",
       "Svogūną smulkiai supjaustykite, keptuvėje ant vidutinės ugnies kepkite su aliejumi 5 min., pridėkite česnaką, pomidorus, žoleles ir likusią druską. Virkite 12 min.",
       "Verdančiame pasūdytame vandenyje virkite njokus dalimis: kai iškyla į paviršių, virkite dar 1 min.",
       "Kiaurasamčiu perkelkite į keptuvę su padažu ir 1 min. pakaitinkite.",
       "Patiekite su tarkuotu sūriu."
     ],
     "tips_lt": [
-      "Naudokite miltingas bulves ir nesujunkite tešlos per daug – tada njokai bus minkšti."
+      "Naudokite miltingas bulves ir neperminkykite tešlos – tada njokai bus minkšti."
     ],
     "tags": [
       "vegetarian"
@@ -714,11 +714,11 @@
     ],
     "steps_lt": [
       "Orkaitę pašildykite iki 190 °C. Svogūną smulkiai supjaustykite, cukiniją supjaustykite plonais pusmėnuliais, pomidorus – kubeliais.",
-      "Dubenyje išplakite kiaušinius su pienu, druska, pipirais ir pusę sūrio.",
+      "Dubenyje išplakite kiaušinius su pienu, druska, pipirais ir puse sūrio.",
       "Orkaitei tinkamoje keptuvėje įkaitinkite aliejų ant vidutinės ugnies, kepkite svogūną 3 min., sudėkite cukiniją ir kepkite 5 min., kol suminkštės.",
       "Išlyginkite daržoves keptuvėje ir supilkite kiaušinių mišinį. Paskleiskite pomidorus.",
       "Kepkite ant mažos ugnies 3 min., kol kraštai pradės stingti.",
-      "Pabarstykite likusiu sūriu ir perkelkite į orkaitę 8–10 min., kol vidurys sustings (lengvai paspaudus nebesilanksto skysčiu).",
+      "Pabarstykite likusiu sūriu ir perkelkite į orkaitę 8–10 min., kol vidurys sustings (lengvai paspaudus neišsiskiria skystis).",
       "Palikite 2 min. pastovėti, pjaustykite trikampiais."
     ],
     "tips_lt": [
@@ -801,7 +801,7 @@
     "steps_lt": [
       "Dideliame puode užvirinkite pasūdytą vandenį, makaronus virkite pagal pakuotės laiką.",
       "Cukinijas nuplaukite ir sutarkuokite stambia tarka arba supjaustykite plonais pusmėnuliais. Česnaką smulkiai supjaustykite.",
-      "Keptuvėje įkaitinkite aliejų ant vidutinės-stiprios ugnies, kepkite cukinijas 6–7 min., kol suminkštės ir lengvai paruduos.",
+      "Keptuvėje įkaitinkite aliejų ant vidutinės ar stiprios ugnies, kepkite cukinijas 6–7 min., kol suminkštės ir lengvai paruduos.",
       "Pridėkite česnaką, kepkite 1 min., supilkite grietinėlę ir kaitinkite 3 min. ant mažos ugnies.",
       "Nusunkite makaronus (puodelį vandens pasilikite) ir sudėkite į keptuvę.",
       "Įberkite pusę sūrio, pipirų ir, jei reikia, šlakelį makaronų vandens; išmaišykite.",
@@ -833,11 +833,11 @@
     "cook_minutes": 25,
     "difficulty_lt": "Lengva",
     "tools_lt": [
-      "Keptuvė arba wok",
+      "Wok keptuvė arba paprasta keptuvė",
       "Puodas",
       "Dubuo",
       "Peilis",
-      "Pjaustymo lentelė"
+      "Pjaustymo lenta"
     ],
     "ingredients": [
       {
@@ -913,15 +913,15 @@
     ],
     "steps_lt": [
       "Ryžius nuplaukite, užpilkite 600 ml pasūdyto vandens, užvirinkite, uždenkite, sumažinkite ugnį iki mažos ir virkite 12–15 min.",
-      "Vištieną supjaustykite 2 cm kubeliais, sumaišykite su 25 g krakmolo ir šaukštu sojos padažo.",
-      "Padažui sumaišykite pomidorų pastą, actą, cukrų, likusį sojos padažą, 150 ml vandens ir 15 g krakmolo, kad nebūtų gumuliukų.",
+      "Vištieną supjaustykite 2 cm kubeliais, sumaišykite su 25 g krakmolo ir šaukštu sojų padažo.",
+      "Padažui sumaišykite pomidorų pastą, actą, cukrų, likusį sojų padažą, 150 ml vandens ir 15 g krakmolo, kad nebūtų gumuliukų.",
       "Keptuvėje įkaitinkite pusę aliejaus ant stiprios ugnies, kepkite vištieną 5–6 min., kol apskrus ir iškeps. Išimkite.",
       "Į tą pačią keptuvę supilkite likusį aliejų, sudėkite svogūną, morkas, papriką, tarkuotą imbierą ir česnaką; kepkite ant stiprios ugnies 4–5 min., maišydami, kad daržovės liktų traškios.",
       "Supilkite padažą ir virkite 1–2 min., kol sutirštės ir taps blizgus. Grąžinkite vištieną.",
       "Patiekite su ryžiais."
     ],
     "tips_lt": [
-      "Padažą prieš pilant gerai pamaišykite – krakmolas nusėda."
+      "Padažą prieš pildami gerai pamaišykite – krakmolas nusėda."
     ],
     "tags": [
       "contains_poultry"
@@ -946,9 +946,9 @@
     "cook_minutes": 15,
     "difficulty_lt": "Lengva",
     "tools_lt": [
-      "Plati keptuvė arba wok",
+      "Plati keptuvė arba wok keptuvė",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Mentelė"
     ],
     "ingredients": [
@@ -1004,11 +1004,11 @@
       "Keptuvėje įkaitinkite pusę aliejaus ant stiprios ugnies, kepkite morką ir svogūną 3 min., sudėkite žirnelius ir česnaką, kepkite dar 2 min. Perkelkite į šoną.",
       "Į laisvą vietą supilkite likusį aliejų ir išplaktus kiaušinius, maišykite 1 min., kol sustings gabaliukais.",
       "Sudėkite ryžius, išardykite gumulus mentele ir kepkite 3–4 min. ant stiprios ugnies, nuolat maišydami.",
-      "Supilkite sojos padažą (druskos daugiau nebereikia), išmaišykite 1 min.",
+      "Supilkite sojų padažą (druskos daugiau nebereikia), išmaišykite 1 min.",
       "Pabarstykite svogūnų laiškais ir patiekite."
     ],
     "tips_lt": [
-      "Švieži, šilti ryžiai suklimpsta – naudokite atvėsintus."
+      "Švieži, šilti ryžiai sulimpa – naudokite atvėsintus."
     ],
     "tags": [
       "vegetarian"
@@ -1037,7 +1037,7 @@
       "Puodas arba gili keptuvė",
       "Puodas ryžiams",
       "Peilis",
-      "Pjaustymo lentelė"
+      "Pjaustymo lenta"
     ],
     "ingredients": [
       {
@@ -1114,14 +1114,14 @@
     "steps_lt": [
       "Ryžius nuplaukite, užpilkite 600 ml pasūdyto vandens, užvirinkite, uždenkite, sumažinkite ugnį ir virkite 12–15 min.",
       "Vištieną supjaustykite 2 cm kubeliais. Daržoves supjaustykite panašiais gabalais.",
-      "Puode įkaitinkite aliejų ant vidutinės ugnies, kepkite svogūną 4 min., pridėkite smulkintą česnaką, tarkuotą imbierą ir kario prieskonius; kepkite 1 min., kol sukvips.",
+      "Puode įkaitinkite aliejų ant vidutinės ugnies, kepkite svogūną 4 min., pridėkite smulkintą česnaką, tarkuotą imbierą ir kario prieskonius; kepkite 1 min., kol pradės kvepėti.",
       "Sudėkite vištieną ir kepkite 5 min., kol pasidarys balta.",
-      "Supilkite kokosų pieną ir 100 ml vandens, sudėkite morkas, užvirinkite ir virkite ant vidutinės-mažos ugnies 8 min.",
+      "Supilkite kokosų pieną ir 100 ml vandens, sudėkite morkas, užvirinkite ir virkite ant vidutinės ar mažos ugnies 8 min.",
       "Sudėkite papriką ir cukiniją, virkite dar 6–8 min., kol daržovės suminkštės, bet liks šiek tiek tvirtos.",
-      "Pagardinkite sojos padažu, cukrumi ir citrinos sultimis, paragaukite. Patiekite su ryžiais."
+      "Pagardinkite sojų padažu, cukrumi ir citrinos sultimis, paragaukite. Patiekite su ryžiais."
     ],
     "tips_lt": [
-      "Kokosų pieną prieš atidarydami pakratykite skardinę – jis tampa vientisas.",
+      "Prieš atidarydami pakratykite kokosų pieno skardinę – turinys tampa vientisas.",
       "Jei trokštate aštriau, pridėkite žiupsnelį aitriosios paprikos."
     ],
     "tags": [
@@ -1148,9 +1148,9 @@
     "difficulty_lt": "Vidutinė",
     "tools_lt": [
       "Puodas",
-      "Wok arba plati keptuvė",
+      "Wok keptuvė arba plati keptuvė",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Dubuo"
     ],
     "ingredients": [
@@ -1217,11 +1217,11 @@
     ],
     "steps_lt": [
       "Ryžių makaronus užpilkite karštu (ne verdančiu) vandeniu ir palikite pagal pakuotės laiką (dažniausiai 8–10 min.), kol suminkštės, bet liks tvirti. Nusunkite.",
-      "Padažui sumaišykite sojos padažą, cukrų, actą, riešutų sviestą ir 3 šaukštus vandens iki vientisos masės.",
-      "Vištieną supjaustykite plonomis juostelėmis, morką – plonais lazdelėmis, svogūnų laiškus – 3 cm gabalėliais, česnaką – smulkiai.",
-      "Wok ar keptuvėje įkaitinkite pusę aliejaus ant stiprios ugnies, kepkite vištieną 4–5 min., kol iškeps. Išimkite.",
+      "Padažui sumaišykite sojų padažą, cukrų, actą, riešutų sviestą ir 3 šaukštus vandens iki vientisos masės.",
+      "Vištieną supjaustykite plonomis juostelėmis, morką – plonomis lazdelėmis, svogūnų laiškus – 3 cm gabalėliais, česnaką – smulkiai.",
+      "Wok keptuvėje ar plačioje keptuvėje įkaitinkite pusę aliejaus ant stiprios ugnies, kepkite vištieną 4–5 min., kol iškeps. Išimkite.",
       "Supilkite likusį aliejų, kepkite morkas ir česnaką 2 min., pastumkite į šoną ir sukepkite kiaušinius maišydami.",
-      "Sudėkite makaronus, vištieną ir padažą, kaitinkite 2–3 min. nuolat vartydami, kol padažas apsivels aplink makaronus.",
+      "Sudėkite makaronus, vištieną ir padažą, kaitinkite 2–3 min. nuolat vartydami, kol padažas apglaistys makaronus.",
       "Pridėkite svogūnų laiškus, patiekite su citrinos skiltele."
     ],
     "tips_lt": [
@@ -1311,11 +1311,11 @@
     ],
     "steps_lt": [
       "Ryžius nuplaukite, užpilkite 600 ml pasūdyto vandens, užvirinkite, uždenkite, sumažinkite ugnį ir virkite 12–15 min.",
-      "Padažui sumaišykite sojos padažą, medų, cukrų, smulkintą česnaką, tarkuotą imbierą, krakmolą ir 100 ml vandens.",
+      "Padažui sumaišykite sojų padažą, medų, cukrų, smulkintą česnaką, tarkuotą imbierą, krakmolą ir 100 ml vandens.",
       "Vištieną supjaustykite 2 cm kubeliais. Brokolius išskaidykite į žiedynus.",
       "Brokolius 3 min. pavirkite verdančiame pasūdytame vandenyje ir nusunkite.",
-      "Keptuvėje įkaitinkite aliejų ant vidutinės-stiprios ugnies ir kepkite vištieną 6 min., kol apskrus.",
-      "Supilkite padažą, sumažinkite ugnį ir kaitinkite 2–3 min., kol sutirštės ir apsivels aplink mėsą.",
+      "Keptuvėje įkaitinkite aliejų ant vidutinės ar stiprios ugnies ir kepkite vištieną 6 min., kol apskrus.",
+      "Supilkite padažą, sumažinkite ugnį ir kaitinkite 2–3 min., kol sutirštės ir apglaistys mėsą.",
       "Patiekite su ryžiais ir brokoliais."
     ],
     "tips_lt": [
@@ -1347,7 +1347,7 @@
       "Keptuvė",
       "Puodas ryžiams",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Tarka"
     ],
     "ingredients": [
@@ -1409,9 +1409,9 @@
     ],
     "steps_lt": [
       "Ryžius nuplaukite, užpilkite 600 ml pasūdyto vandens, užvirinkite, uždenkite, sumažinkite ugnį ir virkite 12–15 min.",
-      "Faršą sumaišykite su 2 šaukštais sojos padažo, cukrumi ir smulkintu česnaku, palikite 10 min.",
+      "Faršą sumaišykite su 2 šaukštais sojų padažo, cukrumi ir smulkintu česnaku, palikite 10 min.",
       "Morkas sutarkuokite stambiai, agurkus supjaustykite plonomis juostelėmis.",
-      "Keptuvėje ant vidutinės-stiprios ugnies 2 min. pakepinkite morkas su šlakeliu aliejaus, išimkite. Tą patį padarykite su špinatais – kepkite 1–2 min., kol suvys, ir lengvai pagardinkite sojos padažu.",
+      "Keptuvėje ant vidutinės ar stiprios ugnies 2 min. pakepinkite morkas su šlakeliu aliejaus, išimkite. Tą patį padarykite su špinatais – kepkite 1–2 min., kol suvys, ir lengvai pagardinkite sojų padažu.",
       "Faršą kepkite 7–8 min., kol paruduos ir iškeps.",
       "Atskiroje keptuvėje keturis kiaušinius kepkite „akutėmis“ ant vidutinės ugnies 2–3 min., kol baltymas sustings, o trynys liks skystas.",
       "Į dubenėlius dėkite ryžius, aplink išdėliokite daržoves ir faršą, ant viršaus – kiaušinį ir svogūnų laiškus. Prieš valgant viską gerai išmaišykite."
@@ -1443,7 +1443,7 @@
     "tools_lt": [
       "Dubuo",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Keptuvė",
       "Mentelė"
     ],
@@ -1503,7 +1503,7 @@
       "Kopūstus labai smulkiai supjaustykite, svogūnų laiškus – smulkiai. Šoninę supjaustykite plonomis juostelėmis.",
       "Dubenyje išplakite kiaušinius su 100 ml vandens, suberkite miltus ir išmaišykite iki vientisos tirštos tešlos.",
       "Įmaišykite kopūstus ir svogūnų laiškus – turi būti daugiau daržovių nei tešlos.",
-      "Padažui sumaišykite pomidorų pastą, sojos padažą, medų, actą ir 1 šaukštą vandens.",
+      "Padažui sumaišykite pomidorų pastą, sojų padažą, medų, actą ir 1 šaukštą vandens.",
       "Keptuvėje įkaitinkite pusę aliejaus ant vidutinės ugnies. Pusę masės išklokite į apie 1,5 cm storio blyną, ant jo išdėliokite šoninės juosteles.",
       "Kepkite 5 min., kol apačia paruduos, apverskite (padėkite lėkštę ant viršaus, jei sunku) ir kepkite dar 4–5 min. Pakartokite su likusia mase.",
       "Patiekite aptepę padažu."
@@ -1526,7 +1526,7 @@
   },
   {
     "id": "jautiena-su-darzovemis-aromatingame-padaze",
-    "name_lt": "Jautiena su daržovėmis aromatingame soja padaže",
+    "name_lt": "Jautiena su daržovėmis aromatingame sojų padaže",
     "meal": "dinner",
     "cuisine": "azijos",
     "servings": 4,
@@ -1535,10 +1535,10 @@
     "cook_minutes": 20,
     "difficulty_lt": "Vidutinė",
     "tools_lt": [
-      "Wok arba plati keptuvė",
+      "Wok keptuvė arba plati keptuvė",
       "Puodas ryžiams",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Dubuo"
     ],
     "ingredients": [
@@ -1604,16 +1604,16 @@
       }
     ],
     "steps_lt": [
-      "Jautieną supjaustykite labai plonomis juostelėmis skersai pluošto. Sumaišykite su šaukštu sojos padažo ir 10 g krakmolo, palikite 15 min. – mėsa taps minkštesnė.",
+      "Jautieną supjaustykite labai plonomis juostelėmis skersai pluošto. Sumaišykite su šaukštu sojų padažo ir 10 g krakmolo, palikite 15 min. – mėsa taps minkštesnė.",
       "Ryžius nuplaukite, užpilkite 600 ml pasūdyto vandens, užvirinkite, uždenkite ir virkite ant mažos ugnies 12–15 min.",
-      "Padažui sumaišykite likusį sojos padažą, cukrų, likusį krakmolą ir 100 ml vandens.",
+      "Padažui sumaišykite likusį sojų padažą, cukrų, likusį krakmolą ir 100 ml vandens.",
       "Keptuvėje įkaitinkite pusę aliejaus ant stiprios ugnies ir kepkite jautieną 2–3 min., kol apskrus. Išimkite.",
       "Supilkite likusį aliejų, kepkite svogūną, morkas ir brokolių žiedynus 4 min., pridėkite papriką, česnaką ir imbierą, kepkite dar 2 min.",
       "Grąžinkite mėsą, supilkite padažą ir kaitinkite 1–2 min., kol sutirštės.",
       "Patiekite su ryžiais."
     ],
     "tips_lt": [
-      "Kepkite stipria ugnimi ir nedidelėmis dalimis – mėsa turi kepti, o ne troškintis."
+      "Kepkite stipria ugnimi ir nedidelėmis dalimis – mėsa turi kepti, o ne virti."
     ],
     "tags": [
       "contains_beef"
@@ -1639,9 +1639,9 @@
     "difficulty_lt": "Lengva",
     "tools_lt": [
       "Puodas",
-      "Wok arba plati keptuvė",
+      "Wok keptuvė arba plati keptuvė",
       "Peilis",
-      "Pjaustymo lentelė"
+      "Pjaustymo lenta"
     ],
     "ingredients": [
       {
@@ -1705,7 +1705,7 @@
       "Daržoves supjaustykite plonomis juostelėmis: morkas, kopūstus, papriką; svogūną – pusžiedžiais.",
       "Keptuvėje įkaitinkite pusę aliejaus ant stiprios ugnies, sukepkite išplaktus kiaušinius maišydami ir išimkite.",
       "Supilkite likusį aliejų, kepkite morkas ir kopūstus 3 min., pridėkite svogūną, papriką, česnaką ir imbierą; kepkite dar 2–3 min.",
-      "Sudėkite makaronus, supilkite sojos padažą ir kepkite 2 min., vartydami.",
+      "Sudėkite makaronus, supilkite sojų padažą ir kepkite 2 min., vartydami.",
       "Grąžinkite kiaušinius, išmaišykite 30 sek.",
       "Pabarstykite svogūnų laiškais ir patiekite."
     ],
@@ -1737,7 +1737,7 @@
       "Puodas storu dugnu",
       "Puodas ryžiams",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Mentelė"
     ],
     "ingredients": [
@@ -1813,11 +1813,11 @@
       "Sudėkite faršą, suardykite mentele ir kepkite ant stiprios ugnies 8 min., kol paruduos ir neliks skysčio.",
       "Įberkite česnaką, kuminą, papriką, aitriąją papriką ir druską, maišydami kepkite 1 min.",
       "Supilkite pomidorus, pupeles su skysčiu ir kukurūzus. Užvirinkite, sumažinkite ugnį iki mažos ir virkite 25–30 min., retkarčiais pamaišydami, kol sutirštės.",
-      "Per tą laiką išvirkite ryžius: 280 g su 560 ml pasūdyto vandens, uždengti, 12–15 min. ant mažos ugnies.",
+      "Per tą laiką išvirkite ryžius: 280 g su 560 ml pasūdyto vandens, uždengę, 12–15 min. ant mažos ugnies.",
       "Paragaukite druskos ir patiekite su ryžiais."
     ],
     "tips_lt": [
-      "Čili skanesnis kitą dieną – gerai šaldosi."
+      "Čili skanesnis kitą dieną – tinka šaldyti."
     ],
     "tags": [
       "contains_beef"
@@ -1841,7 +1841,7 @@
     "tools_lt": [
       "Keptuvė",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Tarka",
       "Mentelė"
     ],
@@ -1904,7 +1904,7 @@
     ],
     "steps_lt": [
       "Vištieną supjaustykite mažais kubeliais ir pagardinkite druska, pipirais, paprika ir kuminu. Papriką ir svogūną supjaustykite smulkiai.",
-      "Keptuvėje įkaitinkite pusę aliejaus ant vidutinės-stiprios ugnies ir kepkite vištieną 6 min., kol iškeps. Išimkite.",
+      "Keptuvėje įkaitinkite pusę aliejaus ant vidutinės ar stiprios ugnies ir kepkite vištieną 6 min., kol iškeps. Išimkite.",
       "Toje pačioje keptuvėje kepkite svogūną ir papriką 4 min., sumaišykite su vištiena.",
       "Sūrį sutarkuokite. Ant keturių tortilijų paskleiskite pusę sūrio, ant jo – vištienos mišinį, tada likusį sūrį ir uždenkite kitomis tortilijomis.",
       "Sausoje keptuvėje ant vidutinės ugnies kepkite po vieną kesadiliją 2–3 min. iš kiekvienos pusės, kol tortilija paruduos ir sūris išsilydys.",
@@ -1939,7 +1939,7 @@
       "Keptuvė",
       "Puodas",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Tarka"
     ],
     "ingredients": [
@@ -2007,7 +2007,7 @@
     "steps_lt": [
       "Ryžius nuplaukite, užpilkite 400 ml pasūdyto vandens, užvirinkite, uždenkite, sumažinkite ugnį ir virkite 12–15 min.",
       "Vištieną supjaustykite plonomis juostelėmis, pagardinkite druska, kuminu ir paprika.",
-      "Keptuvėje įkaitinkite aliejų ant vidutinės-stiprios ugnies ir kepkite vištieną 6–7 min., kol iškeps.",
+      "Keptuvėje įkaitinkite aliejų ant vidutinės ar stiprios ugnies ir kepkite vištieną 6–7 min., kol iškeps.",
       "Pupeles nusunkite ir pakaitinkite puode su šlakeliu vandens 4 min., šakute šiek tiek sutraiškykite.",
       "Pomidorus supjaustykite kubeliais, sūrį sutarkuokite.",
       "Tortilijas trumpai (15 sek.) pakaitinkite sausoje keptuvėje, kad suminkštėtų.",
@@ -2041,7 +2041,7 @@
     "tools_lt": [
       "Keptuvė",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Tarka"
     ],
     "ingredients": [
@@ -2143,7 +2143,7 @@
     "tools_lt": [
       "Keptuvė su dangčiu",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Šaukštas"
     ],
     "ingredients": [
@@ -2211,14 +2211,14 @@
     "steps_lt": [
       "Svogūną ir česnaką smulkiai supjaustykite. Sūrį sutarkuokite.",
       "Keptuvėje įkaitinkite aliejų ant vidutinės ugnies, kepkite svogūną 4 min., pridėkite česnaką ir prieskonius, kepkite 1 min.",
-      "Supilkite pomidorus ir nuvarvintas pupeles, virkite 8 min. ant vidutinės-mažos ugnies, kol padažas sutirštės.",
+      "Supilkite pomidorus ir nuvarvintas pupeles, virkite 8 min. ant vidutinės ar mažos ugnies, kol padažas sutirštės.",
       "Šaukštu padarykite 8 duobutes ir į kiekvieną atsargiai įmuškite kiaušinį.",
       "Uždenkite ir kaitinkite ant mažos ugnies 5–6 min., kol baltymas sustings.",
       "Tuo metu tortilijas pakaitinkite sausoje keptuvėje ar skrudintuve.",
       "Pabarstykite sūriu ir petražolėmis, patiekite su tortilijomis."
     ],
     "tips_lt": [
-      "Kiaušinius mušti iš puodelio, kad nesuplyštų tryniai."
+      "Kiaušinius įmuškite iš puodelio, kad nesuplyštų tryniai."
     ],
     "tags": [
       "vegetarian"
@@ -2344,7 +2344,7 @@
     "tools_lt": [
       "Keptuvė",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Dubuo"
     ],
     "ingredients": [
@@ -2442,7 +2442,7 @@
       "Puodas",
       "Keptuvė",
       "Peilis",
-      "Pjaustymo lentelė"
+      "Pjaustymo lenta"
     ],
     "ingredients": [
       {
@@ -2541,7 +2541,7 @@
       "Kepimo forma",
       "Plaktuvas",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Tarka"
     ],
     "ingredients": [
@@ -2628,9 +2628,9 @@
     ],
     "steps_lt": [
       "Orkaitę pašildykite iki 190 °C. Bulves nulupkite ir supjaustykite 0,5 cm griežinėliais, cukinijas – 1 cm. Pabarstykite druska ir palikite 10 min., nusausinkite.",
-      "Keptuvėje įkaitinkite pusę aliejaus ant vidutinės-stiprios ugnies, apkepkite bulves ir cukinijas dalimis po 3–4 min. iš kiekvienos pusės, kol lengvai paruduos. Išimkite.",
+      "Keptuvėje įkaitinkite pusę aliejaus ant vidutinės ar stiprios ugnies, apkepkite bulves ir cukinijas dalimis po 3–4 min. iš kiekvienos pusės, kol lengvai paruduos. Išimkite.",
       "Toje pačioje keptuvėje kepkite smulkintą svogūną 5 min., sudėkite faršą ir kepkite 8 min., kol paruduos.",
-      "Įmaišykite česnaką, pomidorų pastą, pomidorus, cinamoną, 3 g druskos ir pipirus. Virkite ant vidutinės-mažos ugnies 12 min., kol skystis beveik išgaruos.",
+      "Įmaišykite česnaką, pomidorų pastą, pomidorus, cinamoną, 3 g druskos ir pipirus. Virkite ant vidutinės ar mažos ugnies 12 min., kol skystis beveik išgaruos.",
       "Baltajam padažui puode ištirpinkite sviestą, suberkite miltus, maišykite 1 min., po truputį pilkite pieną plakdami ir virkite 5–6 min., kol sutirštės. Nukelkite nuo ugnies, truputį atvėsinkite ir įplakite kiaušinius.",
       "Formoje sluoksniuokite: bulves, mėsos padažą, cukinijas.",
       "Užpilkite baltąjį padažą, pabarstykite sūriu.",
@@ -2638,7 +2638,7 @@
     ],
     "tips_lt": [
       "Kiaušinių nedėkite į karštą padažą – susisuks.",
-      "Baklažanų galima pakeisti cukinijomis, kaip čia."
+      "Tradicinėje musakoje vietoj cukinijų naudojami baklažanai."
     ],
     "tags": [
       "contains_beef"
@@ -2665,7 +2665,7 @@
     "difficulty_lt": "Lengva",
     "tools_lt": [
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Didelis dubuo"
     ],
     "ingredients": [
@@ -2763,7 +2763,7 @@
       "Keptuvė",
       "Dubuo",
       "Peilis",
-      "Pjaustymo lentelė"
+      "Pjaustymo lenta"
     ],
     "ingredients": [
       {
@@ -2828,7 +2828,7 @@
       }
     ],
     "steps_lt": [
-      "Vištieną supjaustykite plonomis juostelėmis. Sumaišykite su 25 ml aliejaus, paprika, žolelėmis, vienu smulkintu česnaku, puse citrinos sulčių ir druska. Palikite bent 20 min.",
+      "Vištieną supjaustykite plonomis juostelėmis. Sumaišykite su 25 ml aliejaus, paprika, žolelėmis, vienu smulkintu česnaku, pusės citrinos sultimis ir druska. Palikite bent 20 min.",
       "Padažui tarkuokite pusę agurko, išspauskite skystį ir sumaišykite su jogurtu, likusiais 2 česnakais, citrinos sultimis ir druska.",
       "Likusius agurkus, pomidorus ir svogūną supjaustykite griežinėliais ar pusžiedžiais.",
       "Keptuvėje įkaitinkite likusį aliejų ant stiprios ugnies ir kepkite vištieną 6–8 min., retkarčiais pamaišydami, kol apskrus ir iškeps.",
@@ -2929,7 +2929,7 @@
       "Medines lazdeles pamirkykite vandenyje 10 min., kad nesudegtų.",
       "Ryžius nuplaukite, užpilkite 560 ml pasūdyto vandens, užvirinkite, uždenkite, sumažinkite ugnį ir virkite 12–15 min.",
       "Mėsą suverkite ant lazdelių (apie 4–5 kubeliai kiekvienoje).",
-      "Keptuvėje įkaitinkite šlakelį aliejaus ant vidutinės-stiprios ugnies. Kepkite iešmelius 10–12 min., kas 3 min. apversdami, kol bus auksiniai ir viduje balti.",
+      "Keptuvėje įkaitinkite šlakelį aliejaus ant vidutinės ar stiprios ugnies. Kepkite iešmelius 10–12 min., kas 3 min. apversdami, kol bus auksiniai ir viduje balti.",
       "Jogurtą pagardinkite druska. Pomidorus ir agurkus supjaustykite griežinėliais.",
       "Patiekite iešmelius su ryžiais, daržovėmis ir jogurtu."
     ],
@@ -3018,7 +3018,7 @@
     "steps_lt": [
       "Orkaitę pašildykite iki 190 °C, formą ištepkite aliejumi.",
       "Svogūną smulkiai supjaustykite ir 4 min. pakepinkite keptuvėje su aliejumi ant vidutinės ugnies.",
-      "Pridėkite špinatus (šaldytus – nepatirpdytus) ir kepkite 3–5 min., kol suvys ir išgaruos skystis. Atvėsinkite.",
+      "Pridėkite špinatus (šaldytus – neatitirpintus) ir kepkite 3–5 min., kol suvys ir išgaruos skystis. Atvėsinkite.",
       "Dubenyje išplakite kiaušinius su jogurtu, miltais, druska ir pipirais.",
       "Įmaišykite špinatus, sutrupintą fetą ir smulkintus krapus.",
       "Masę supilkite į formą.",
@@ -3055,7 +3055,7 @@
       "Keptuvė",
       "Kepimo forma",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Folija"
     ],
     "ingredients": [
@@ -3119,7 +3119,7 @@
       "Orkaitę pašildykite iki 190 °C. Paprikoms nupjaukite viršūnes ir išimkite sėklas. Ryžius 5 min. pavirkite pasūdytame vandenyje, nusunkite.",
       "Svogūną smulkiai supjaustykite, pomidorus sutarkuokite arba smulkiai supjaustykite.",
       "Keptuvėje įkaitinkite pusę aliejaus ant vidutinės ugnies, kepkite svogūną 4 min., sudėkite faršą ir kepkite 7 min.",
-      "Sumaišykite su ryžiais, pusę pomidorų, petražolėmis, cinamonu, druska ir pipirais.",
+      "Sumaišykite su ryžiais, puse pomidorų, petražolėmis, cinamonu, druska ir pipirais.",
       "Paprikas pripildykite įdaro maždaug ¾ aukščio (ryžiai išbrinks) ir sustatykite formoje, uždenkite nupjautomis viršūnėmis.",
       "Likusius pomidorus sumaišykite su pomidorų pasta, likusiu aliejumi ir 100 ml vandens, užpilkite aplink paprikas.",
       "Uždenkite folija ir kepkite 40 min., tada nuimkite foliją ir kepkite dar 10–15 min., kol paprikos suminkštės."
@@ -3151,7 +3151,7 @@
       "Keptuvė",
       "Tarka",
       "Peilis",
-      "Pjaustymo lentelė"
+      "Pjaustymo lenta"
     ],
     "ingredients": [
       {
@@ -3361,7 +3361,7 @@
       "Puodas arba gili keptuvė",
       "Puodas ryžiams",
       "Peilis",
-      "Pjaustymo lentelė"
+      "Pjaustymo lenta"
     ],
     "ingredients": [
       {
@@ -3428,14 +3428,14 @@
     "steps_lt": [
       "Ryžius nuplaukite, užpilkite 600 ml pasūdyto vandens, užvirinkite, uždenkite, sumažinkite ugnį ir virkite 12–15 min.",
       "Svogūną smulkiai supjaustykite, vištieną – 2–3 cm kubeliais, morkas – griežinėliais.",
-      "Puode įkaitinkite aliejų ant vidutinės ugnies, kepkite svogūną 6–7 min., kol aukso spalvos.",
-      "Įmaišykite česnaką, tarkuotą imbierą, kario prieskonius ir kurkumą, maišydami kepkite 1 min., kol sukvips.",
+      "Puode įkaitinkite aliejų ant vidutinės ugnies, kepkite svogūną 6–7 min., kol taps auksinis.",
+      "Įmaišykite česnaką, tarkuotą imbierą, kario prieskonius ir kurkumą, maišydami kepkite 1 min., kol pradės kvepėti.",
       "Sudėkite pomidorų pastą ir vištieną, kepkite 5 min.",
       "Supilkite 300 ml vandens, sudėkite morkas, užvirinkite, sumažinkite ugnį ir virkite uždengę 15 min.",
-      "Nukelkite nuo ugnies ir įmaišykite jogurtą (kad nesutrūktų). Paragaukite druskos ir patiekite su ryžiais."
+      "Nukelkite nuo ugnies ir įmaišykite jogurtą (kad nesukrekėtų). Paragaukite druskos ir patiekite su ryžiais."
     ],
     "tips_lt": [
-      "Jogurtą dėkite nuėmus nuo ugnies – kitaip jis sutrūks."
+      "Jogurtą dėkite nuėmus nuo ugnies – kitaip jis sukrešės."
     ],
     "tags": [
       "contains_poultry"
@@ -3462,7 +3462,7 @@
       "Puodas",
       "Puodas ryžiams",
       "Peilis",
-      "Pjaustymo lentelė"
+      "Pjaustymo lenta"
     ],
     "ingredients": [
       {
@@ -3557,7 +3557,7 @@
       "Puodas",
       "Puodas ryžiams",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Sietelis"
     ],
     "ingredients": [
@@ -3652,7 +3652,7 @@
     "tools_lt": [
       "Gili keptuvė su dangčiu",
       "Peilis",
-      "Pjaustymo lentelė"
+      "Pjaustymo lenta"
     ],
     "ingredients": [
       {
@@ -3717,7 +3717,7 @@
       }
     ],
     "steps_lt": [
-      "Ryžius nuplaukite ir paruoškite: 250 g su 500 ml pasūdyto vandens, uždengti, 12–15 min. ant mažos ugnies.",
+      "Ryžius nuplaukite ir paruoškite: 250 g su 500 ml pasūdyto vandens, uždengę, 12–15 min. ant mažos ugnies.",
       "Bulves nulupkite ir supjaustykite 2 cm kubeliais, žiedinius kopūstus išskaidykite į smulkius žiedynus. Svogūną ir pomidorus supjaustykite.",
       "Keptuvėje įkaitinkite aliejų ant vidutinės ugnies, kepkite svogūną 5 min.",
       "Pridėkite česnaką, tarkuotą imbierą, kario prieskonius ir kurkumą, kepkite 1 min.",
@@ -3751,7 +3751,7 @@
       "Puodas kiaušiniams",
       "Gili keptuvė",
       "Peilis",
-      "Pjaustymo lentelė"
+      "Pjaustymo lenta"
     ],
     "ingredients": [
       {
@@ -3815,9 +3815,9 @@
       "Ryžius nuplaukite ir virkite 560 ml pasūdyto vandens: užvirinkite, uždenkite, sumažinkite ugnį, virkite 12–15 min.",
       "Svogūną smulkiai supjaustykite, pomidorus – kubeliais.",
       "Keptuvėje įkaitinkite aliejų ant vidutinės ugnies, kepkite svogūną 7 min., kol suminkštės ir paruduos.",
-      "Įdėkite česnaką, imbierą, kario prieskonius ir kurkumą, kepkite 1 min., pridėkite pomidorus ir virkite 6 min., kol subyrės.",
+      "Įdėkite česnaką, imbierą, kario prieskonius ir kurkumą, kepkite 1 min., pridėkite pomidorus ir virkite 6 min., kol suirs.",
       "Supilkite kokosų pieną ir 100 ml vandens, įberkite druskos, virkite 5 min. ant mažos ugnies.",
-      "Sudėkite perpjautus kiaušinius, apliekite padažu ir kaitinkite 2 min. Patiekite su ryžiais."
+      "Sudėkite perpjautus kiaušinius, aplaistykite padažu ir kaitinkite 2 min. Patiekite su ryžiais."
     ],
     "tips_lt": [
       "Kiaušinių nevirkite per ilgai – trynys taps sausas ir pilkas."
@@ -3844,7 +3844,7 @@
     "tools_lt": [
       "Puodas storu dugnu su dangčiu",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Dubuo"
     ],
     "ingredients": [
@@ -3943,7 +3943,7 @@
     "tools_lt": [
       "Gili keptuvė su dangčiu",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Puodas ryžiams"
     ],
     "ingredients": [
@@ -4007,8 +4007,8 @@
       "Ryžius nuplaukite, užpilkite 500 ml pasūdyto vandens, užvirinkite, uždenkite, sumažinkite ugnį ir virkite 12–15 min.",
       "Bulves nulupkite ir supjaustykite 2 cm kubeliais, svogūną – smulkiai.",
       "Keptuvėje įkaitinkite aliejų ant vidutinės ugnies, kepkite svogūną 5 min., pridėkite česnaką, imbierą, kuminą ir kario prieskonius, kepkite 1 min.",
-      "Sudėkite bulves, 150 ml vandens ir druską, uždenkite ir troškinkite ant vidutinės-mažos ugnies 12 min.",
-      "Sudėkite špinatus (šaldytus – nepatirpdytus), uždenkite ir troškinkite 6–8 min., kol bulvės suminkštės.",
+      "Sudėkite bulves, 150 ml vandens ir druską, uždenkite ir troškinkite ant vidutinės ar mažos ugnies 12 min.",
+      "Sudėkite špinatus (šaldytus – neatitirpintus), uždenkite ir troškinkite 6–8 min., kol bulvės suminkštės.",
       "Nukelkite nuo ugnies, įmaišykite jogurtą.",
       "Paragaukite druskos ir patiekite su ryžiais."
     ],
@@ -4202,7 +4202,7 @@
     ],
     "tips_lt": [
       "Kraštus gerai užspauskite – kitaip virdami atsivers.",
-      "Nevirtus virtinius galima užšaldyti."
+      "Neišvirtus virtinius galima užšaldyti."
     ],
     "tags": [
       "contains_pork"
@@ -4230,7 +4230,7 @@
     "tools_lt": [
       "Puodas storu dugnu",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Keptuvė"
     ],
     "ingredients": [
@@ -4291,7 +4291,7 @@
       }
     ],
     "steps_lt": [
-      "Prieš tai žirnius užpilkite vandeniu ir mirkykite 8 val. (arba per naktį), nusunkite. Perlines kruopas nuplaukite.",
+      "Iš anksto žirnius užpilkite vandeniu ir mirkykite 8 val. (arba per naktį), nusunkite. Perlines kruopas nuplaukite.",
       "Kiaulieną supjaustykite 2 cm kubeliais. Puode su aliejumi ant stiprios ugnies apkepkite 5 min., kol apskrus.",
       "Sudėkite žirnius, užpilkite 1,2 l vandens, įdėkite lauro lapus, užvirinkite ir virkite ant mažos ugnies 30 min.",
       "Sudėkite perlines kruopas, smulkintą morką ir pusę svogūno, virkite dar 20 min.",
@@ -4326,7 +4326,7 @@
     "tools_lt": [
       "Kepimo forma su dangčiu arba folija",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Puodas"
     ],
     "ingredients": [

@@ -1141,7 +1141,7 @@
   },
   {
     "id": "perliniu-kruopos",
-    "name_lt": "Perlinių kruopos",
+    "name_lt": "Perlinės kruopos",
     "unit": "g",
     "pack_size": 500,
     "pack_label": "500 g",
@@ -2041,7 +2041,7 @@
   },
   {
     "id": "zuvies-file",
-    "name_lt": "Žuvies filė (alianinis merlangas ar menkė)",
+    "name_lt": "Žuvies filė (aliaskinis mintajus ar menkė)",
     "unit": "g",
     "pack_size": 500,
     "pack_label": "500 g",

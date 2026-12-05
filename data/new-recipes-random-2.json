@@ -65,7 +65,7 @@
       "Obuolius nuplaukite, išimkite sėklalizdžius ir sutarkuokite stambia tarka.",
       "Dideliame dubenyje sumaišykite miltus, cukrų, kepimo miltelius, cinamoną ir druską.",
       "Kitame dubenyje išplakite kiaušinius su pienu ir 2 šaukštais aliejaus.",
-      "Skystą masę supilkite į miltų mišinį ir maišykite tik tol, kol išnyks sausi miltai – gumuliukai nieko tokio.",
+      "Skystą masę supilkite į miltų mišinį ir maišykite tik tol, kol išnyks sausi miltai – gumuliukai nekenkia.",
       "Įmaišykite tarkuotus obuolius ir palikite tešlą 5 minutes.",
       "Keptuvę kaitinkite ant vidutinės ugnies ir lengvai patepkite aliejumi. Dėkite po pusę samčio tešlos.",
       "Kepkite apie 2–3 minutes, kol paviršiuje atsiras burbuliukai ir kraštai taps matiniai. Apverskite ir kepkite dar 2 minutes iki auksinės spalvos.",
@@ -73,7 +73,7 @@
     ],
     "tips_lt": [
       "Neplakite tešlos per ilgai – blyneliai bus purūs.",
-      "Obuolį tarkuokite prieš pat maišydami, kad netemptų."
+      "Obuolį tarkuokite prieš pat maišydami, kad netamsėtų."
     ],
     "tags": [
       "vegetarian"
@@ -152,16 +152,16 @@
     "steps_lt": [
       "Sviestą ištirpinkite mažame puode ant mažos ugnies ir šiek tiek atvėsinkite.",
       "Dubenyje sumaišykite miltus, kepimo miltelius, vanilinį cukrų ir druską.",
-      "Kitame inde išplakite kiaušinius su cukrumi, kol cukrus išsiskirs.",
+      "Kitame inde išplakite kiaušinius su cukrumi, kol cukrus ištirps.",
       "Į kiaušinius įmaišykite jogurtą ir atvėsintą sviestą.",
       "Palaipsniui maišydami suberkite miltų mišinį. Tešla turi būti kaip tiršta grietinė.",
       "Palikite tešlą 10–15 minučių, kad ji sutirštėtų.",
-      "Keptuvę įkaitinkite ant vidutinės ugnies su aliejumi. Šaukštu dėkite tešlą ir kepkite 2–3 minutes iš kiekvienos pusės, kol blyneliai nuaugs ir paruduos.",
+      "Keptuvę įkaitinkite ant vidutinės ugnies su aliejumi. Šaukštu dėkite tešlą ir kepkite 2–3 minutes iš kiekvienos pusės, kol blyneliai pakils ir paruduos.",
       "Patiekite su uogomis arba grietine."
     ],
     "tips_lt": [
       "Jei tešla per skysta, įberkite šaukštą miltų, jei per tiršta – šlakelį jogurto.",
-      "Kepkite ant nedidelės ugnies."
+      "Kepkite ant mažos ugnies."
     ],
     "tags": [
       "vegetarian"
@@ -223,11 +223,11 @@
       }
     ],
     "steps_lt": [
-      "Dubenyje išplakite kiaušinius su pieno puse ir žiupsniu druskos.",
+      "Dubenyje išplakite kiaušinius su puse pieno ir žiupsniu druskos.",
       "Pamažu suberkite miltus ir maišykite, kol neliks gumuliukų.",
       "Supilkite likusį pieną ir 1 šaukštą aliejaus. Tešla turi būti skysta kaip riebi grietinėlė. Palikite 10 minučių.",
       "Keptuvę įkaitinkite ant vidutinės ugnies, lengvai patepkite aliejumi.",
-      "Įpilkite puslinkę tešlos ir pakreipdami išskirstykite plonai. Kepkite apie 1 minutę, kol kraštai atsiskirs, apverskite ir kepkite dar 30 sekundžių.",
+      "Įpilkite pusę samčio tešlos ir pakreipdami paskleiskite plonai. Kepkite apie 1 minutę, kol kraštai atsiskirs, apverskite ir kepkite dar 30 sekundžių.",
       "Taip iškepkite visus lietinius, keptuvę retkarčiais patepdami aliejumi.",
       "Bananus nulupkite ir supjaustykite griežinėliais.",
       "Ant kiekvieno lietinio dėkite bananų, susukite ir patiekite."
@@ -312,7 +312,7 @@
       "Įmaišykite miltus su kepimo milteliais. Tešla turi būti tiršta, bet minkšta.",
       "Keptuvę įkaitinkite ant vidutinės ugnies su aliejumi.",
       "Šaukštu dėkite tešlą ir kepkite apie 3–4 minutes, kol apačia gražiai paruduos.",
-      "Apverskite, sumažinkite ugnį ir kepkite dar 3–4 minutes, kad vidus išsikeptų.",
+      "Apverskite, sumažinkite ugnį ir kepkite dar 3–4 minutes, kad vidus iškeptų.",
       "Patiekite šiltus, galima su grietine ar medumi."
     ],
     "tips_lt": [
@@ -404,7 +404,7 @@
     ],
     "tips_lt": [
       "Pienas turi būti drungnas, ne karštas – karštas užmuša mieles.",
-      "Tešla turi pasikelti bent iki pusantro karto."
+      "Tešla turi bent pusantro karto padidėti."
     ],
     "tags": [
       "vegetarian"
@@ -751,7 +751,7 @@
       "Dubenyje išplakite kiaušinius su jogurtu, druska ir pipirais.",
       "Įmaišykite brokolius, svogūnų laiškus, česnaką ir sūrį.",
       "Masę paskirstykite į formeles iki 3/4 aukščio.",
-      "Kepkite 20–25 minutes, kol keksiukai nuaugs ir viduryje nebeliks skystos masės.",
+      "Kepkite 20–25 minutes, kol keksiukai pakils ir viduryje nebeliks skystos masės.",
       "Prieš traukdami iš formų palaukite 5 minutes."
     ],
     "tips_lt": [
@@ -1000,7 +1000,7 @@
     "difficulty_lt": "Lengva",
     "tools_lt": [
       "Peilis",
-      "Pjaustymo lentelė"
+      "Pjaustymo lenta"
     ],
     "ingredients": [
       {
@@ -1226,7 +1226,7 @@
     "steps_lt": [
       "Į didelį mikrobangoms tinkamą indą suberkite dribsnius ir žiupsnelį druskos.",
       "Supilkite pieną ir išmaišykite.",
-      "Šildykite mikrobangų krosnelėje 90 sekundžių ant didžiausios galios.",
+      "Šildykite mikrobangų krosnelėje 90 sekundžių didžiausia galia.",
       "Išimkite, išmaišykite ir šildykite dar 60–90 sekundžių, kol košė sutirštės.",
       "Bananus supjaustykite griežinėliais.",
       "Košę išdalinkite į dubenėlius, papuoškite bananais.",
@@ -1456,7 +1456,7 @@
     "tools_lt": [
       "Dubuo",
       "Peilis",
-      "Pjaustymo lentelė"
+      "Pjaustymo lenta"
     ],
     "ingredients": [
       {
@@ -1500,7 +1500,7 @@
       "Pomidorus supjaustykite stambiais gabalais, agurkus – pusmėnuliais.",
       "Svogūną supjaustykite plonais pusžiedžiais.",
       "Visas daržoves sudėkite į dubenį.",
-      "Fetą sugniaužykite ar supjaustykite kubeliais ir dėkite ant viršaus.",
+      "Fetą sutrupinkite ar supjaustykite kubeliais ir dėkite ant viršaus.",
       "Apšlakstykite aliejumi, lengvai pasūdykite ir pabarstykite pipirais.",
       "Švelniai pamaišykite ir patiekite."
     ],
@@ -1529,7 +1529,7 @@
     "difficulty_lt": "Lengva",
     "tools_lt": [
       "Peilis",
-      "Pjaustymo lentelė"
+      "Pjaustymo lenta"
     ],
     "ingredients": [
       {
@@ -1722,7 +1722,7 @@
     "steps_lt": [
       "Burokėlius, morkas ir bulves nulupkite ir supjaustykite nedideliais kubeliais, svogūną – smulkiai.",
       "Puode ant vidutinės ugnies įkaitinkite aliejų ir kepkite svogūną 4 minutes, kol taps skaidrus.",
-      "Įmaišykite pomidorų pastą, paprikos prieskonį, kmynus ir smulkintą česnaką, pakepinkite 1 minutę.",
+      "Įmaišykite pomidorų pastą, maltą papriką, kmynus ir smulkintą česnaką, pakepinkite 1 minutę.",
       "Sudėkite burokėlius, morkas ir bulves, užpilkite apie 1,2 l vandens ir įmeskite sultinio kubelį.",
       "Užvirinkite, sumažinkite ugnį ir virkite 20 minučių, kol daržovės suminkštės.",
       "Įdėkite nuplautus avinžirnius ir virkite dar 5 minutes.",
@@ -1842,7 +1842,7 @@
       }
     ],
     "steps_lt": [
-      "Faršą išmaišykite su kiaušiniu, tarkuotu sūriu, džiūvėsėliais, pusės česnako kiekiu, druska ir pipirais.",
+      "Faršą išmaišykite su kiaušiniu, tarkuotu sūriu, džiūvėsėliais, puse česnako, druska ir pipirais.",
       "Suformuokite nedidelius kukuliukus ir padėkite į šalį.",
       "Svogūną, morkas, saliero stiebus ir bulves supjaustykite kubeliais.",
       "Puode ant vidutinės ugnies kepkite svogūną, morkas ir salierą su aliejumi 6 minutes.",
@@ -1880,7 +1880,7 @@
     "difficulty_lt": "Lengva",
     "tools_lt": [
       "Puodas",
-      "Panardinamasis blenderis"
+      "Panardinamasis trintuvas"
     ],
     "ingredients": [
       {
@@ -1952,10 +1952,10 @@
     "steps_lt": [
       "Moliūgą nulupkite ir supjaustykite kubeliais, svogūną ir salierą smulkiai supjaustykite.",
       "Puode ant vidutinės ugnies įkaitinkite aliejų ir kepkite svogūną su saleru 5 minutes.",
-      "Dėkite česnaką ir paprikos prieskonį, pakepinkite 1 minutę.",
+      "Dėkite česnaką ir maltą papriką, pakepinkite 1 minutę.",
       "Sudėkite moliūgą, užpilkite 1 l vandens, įmeskite sultinio kubelį ir virkite 15 minučių, kol moliūgas suminkštės.",
       "Įdėkite nusunktas pupeles ir pavirkite 5 minutes.",
-      "Pusę sriubos sutrinkite blenderiu, kad ji taptų tiršta, o dalis pupelių liktų sveikų.",
+      "Pusę sriubos sutrinkite trintuvu, kad ji taptų tiršta, o dalis pupelių liktų sveikų.",
       "Įmaišykite grietinėlę ir špinatus, pavirkite 2 minutes, kol špinatai suglebs.",
       "Patiekite pabarstę tarkuotu sūriu ir pipirais."
     ],
@@ -2058,7 +2058,7 @@
     ],
     "tips_lt": [
       "Žuvį dėkite paskutinę – ji greitai iškepa.",
-      "Pabaigoje paspauskite šiek tiek citrinos."
+      "Pabaigoje išspauskite šiek tiek citrinos sulčių."
     ],
     "tags": [
       "contains_fish"
@@ -2161,7 +2161,7 @@
       "Pasūdykite, patiekite su perpjautu kiaušiniu ir likusia grietine."
     ],
     "tips_lt": [
-      "Rūgštynes dėkite paskutines, kad nepabustų spalva.",
+      "Rūgštynes dėkite paskutines, kad neišblėstų spalva.",
       "Patiekite su kietai virtais kiaušiniais."
     ],
     "tags": [
@@ -2355,7 +2355,7 @@
       "Svogūną, morką ir salierą smulkiai supjaustykite, pievagrybius supjaustykite griežinėliais.",
       "Dideliame puode ištirpinkite sviestą su aliejumi ant vidutinės ugnies ir kepkite svogūną, morką ir salierą 6 minutes.",
       "Dėkite grybus ir kepkite 8 minutes, kol skystis išgaruos ir grybai paruduos.",
-      "Įmaišykite česnaką, paprikos prieskonį, raudonėlį ir miltus, kepkite 1 minutę.",
+      "Įmaišykite česnaką, maltą papriką, raudonėlį ir miltus, kepkite 1 minutę.",
       "Pamažu supilkite 1,3 l vandens, įmeskite sultinio kubelį ir užvirinkite.",
       "Suberkite nuplautus ryžius, sumažinkite ugnį ir virkite 20 minučių, kol ryžiai suminkštės.",
       "Supilkite grietinėlę, pasūdykite, pabarstykite pipirais ir krapais ir pašildykite 2 minutes.",
@@ -2363,7 +2363,7 @@
     ],
     "tips_lt": [
       "Miltai sriubai suteikia kremiškumo.",
-      "Grybus kepkite nesutalpindami keptuvėje."
+      "Grybų nekimškite į keptuvę per tankiai."
     ],
     "tags": [
       "vegetarian"
@@ -2440,7 +2440,7 @@
       }
     ],
     "steps_lt": [
-      "Vištieną užpilkite 2 l šalto vandens ir užvirinkite, nugraibykite putas.",
+      "Vištieną užpilkite 2 l šalto vandens ir užvirinkite, nugriebkite putas.",
       "Įdėkite lauro lapus, nuluptą svogūną ir virkite ant mažos ugnies apie 30 minučių.",
       "Bulves ir morkas nulupkite ir supjaustykite kubeliais.",
       "Išimkite vištieną, atvėsinkite, nuimkite mėsą nuo kaulų.",
@@ -2450,8 +2450,8 @@
       "Patiekite karštą."
     ],
     "tips_lt": [
-      "Putas nugraibykite iš pradžių.",
-      "Ryžiai sriuboje pučia – skystį galima papildyti."
+      "Putas nugriebkite iš pradžių.",
+      "Ryžiai sriuboje išbrinksta – skystį galima papildyti."
     ],
     "tags": [
       "contains_poultry"
@@ -2474,7 +2474,7 @@
     "difficulty_lt": "Lengva",
     "tools_lt": [
       "Puodas",
-      "Panardinamasis blenderis"
+      "Panardinamasis trintuvas"
     ],
     "ingredients": [
       {
@@ -2529,12 +2529,12 @@
       "Dėkite grybus ir kepkite 6 minutes, kol jie paruduos, įmaišykite česnaką.",
       "Sudėkite bulves, užpilkite 800 ml vandens ir įmeskite sultinio kubelį.",
       "Užvirinkite ir virkite apie 12 minučių, kol bulvės suminkštės.",
-      "Sutrinkite sriubą blenderiu iki vientisos masės.",
+      "Sutrinkite sriubą trintuvu iki vientisos masės.",
       "Įpilkite grietinėlę, pasūdykite ir pabarstykite pipirais, pašildykite neleisdami virti.",
       "Patiekite karštą."
     ],
     "tips_lt": [
-      "Grybus kepkite, kol paruduos – bus gardesnė.",
+      "Grybus kepkite, kol paruduos – sriuba bus gardesnė.",
       "Papuoškite keliais pakepintais grybais."
     ],
     "tags": [
@@ -2552,7 +2552,7 @@
   },
   {
     "id": "gaspacho",
-    "name_lt": "Ispaniškas gaspačo",
+    "name_lt": "Ispaniškas gaspačas",
     "meal": "lunch",
     "servings": 4,
     "prep_minutes": 25,
@@ -2560,7 +2560,7 @@
     "total_minutes": 25,
     "difficulty_lt": "Lengva",
     "tools_lt": [
-      "Blenderis",
+      "Trintuvas",
       "Peilis",
       "Dubuo"
     ],
@@ -2634,7 +2634,7 @@
     "steps_lt": [
       "Daržoves nuplaukite, svogūną, papriką, agurką ir salierą stambiai supjaustykite.",
       "Duoną pamirkykite 3 minutes vandenyje ir išspauskite.",
-      "Į blenderį sudėkite pomidorus, pomidorų pastą, daržoves, česnaką, duoną, actą, cukrų, druską ir pipirus.",
+      "Į trintuvą sudėkite pomidorus, pomidorų pastą, daržoves, česnaką, duoną, actą, cukrų, druską ir pipirus.",
       "Sutrinkite iki visiškai vientisos masės, trinkite 1–2 minutes.",
       "Lėtai pilkite aliejų ir dar kartą trumpai sutrinkite.",
       "Paragaukite, pataisykite druską ar actą.",
@@ -2938,7 +2938,7 @@
       "Duoną supjaustykite pailgais lazdelių pavidalo gabalėliais, maždaug 1 cm storio.",
       "Sūrį sutarkuokite, česnaką sutrinkite ar suspauskite.",
       "Dubenyje sumaišykite kreminį sūrį, tarkuotą sūrį, majonezą, česnaką ir 2 šaukštus vandens, kol masė taps lygi.",
-      "Keptuvėje ant vidutinės–didelės ugnies įkaitinkite aliejų.",
+      "Keptuvėje ant vidutinės ar stiprios ugnies įkaitinkite aliejų.",
       "Duonos gabalėlius kepkite partijomis po 2–3 minutes, kol taps traškūs ir auksiniai.",
       "Iškeptus dėkite ant popierinio rankšluosčio, kad nuvarvėtų aliejus.",
       "Patiekite karštus su padažu."
@@ -3035,7 +3035,7 @@
   },
   {
     "id": "traskus-kalafiorai-orkaiteje",
-    "name_lt": "Traškūs kalafiorai orkaitėje",
+    "name_lt": "Traškūs žiediniai kopūstai orkaitėje",
     "meal": "snack",
     "servings": 4,
     "prep_minutes": 20,
@@ -3081,7 +3081,7 @@
     ],
     "steps_lt": [
       "Orkaitę įkaitinkite iki 220 °C, skardą išklokite kepimo popieriumi.",
-      "Kalafiorą nuplaukite ir išskirstykite į nedidelius žiedynus.",
+      "Žiedinį kopūstą nuplaukite ir išskirstykite į nedidelius žiedynus.",
       "Sūrį sutarkuokite ir sumaišykite su džiūvėsėliais, druska ir pipirais.",
       "Kiaušinius išplakite lėkštėje.",
       "Kiekvieną žiedyną pamerkite į kiaušinį, tada apvoliokite džiūvėsėlių mišinyje.",
@@ -3192,7 +3192,7 @@
   },
   {
     "id": "kalafioro-ir-kiausiniu-salotos",
-    "name_lt": "Kalafioro ir kiaušinių salotos",
+    "name_lt": "Žiedinių kopūstų ir kiaušinių salotos",
     "meal": "snack",
     "servings": 4,
     "prep_minutes": 15,
@@ -3258,15 +3258,15 @@
     ],
     "steps_lt": [
       "Kiaušinius virkite 10 minučių kietai, atvėsinkite šaltame vandenyje ir nulupkite.",
-      "Kalafiorą išskirstykite į smulkius žiedynus ir 4 minutes pavirkite pasūdytame vandenyje, nusunkite ir atvėsinkite.",
+      "Žiedinį kopūstą išskirstykite į smulkius žiedynus ir 4 minutes pavirkite pasūdytame vandenyje, nusunkite ir atvėsinkite.",
       "Kiaušinius, raugintus agurkus ir salierą supjaustykite smulkiais kubeliais, svogūnų laiškus – smulkiai.",
-      "Dubenyje sumaišykite majonezą, garstyčias, paprikos prieskonį, druską ir pipirus.",
-      "Sudėkite kalafiorą, kiaušinius, agurkus, salierą ir laiškus.",
+      "Dubenyje sumaišykite majonezą, garstyčias, maltą papriką, druską ir pipirus.",
+      "Sudėkite žiedinį kopūstą, kiaušinius, agurkus, salierą ir laiškus.",
       "Švelniai išmaišykite, kad žiedynai nesubyrėtų.",
       "Palaikykite šaldytuve 15 minučių ir patiekite."
     ],
     "tips_lt": [
-      "Kalafiorą virkite tik kelias minutes, kad liktų traškus.",
+      "Žiedinį kopūstą virkite tik kelias minutes, kad liktų traškus.",
       "Salotos skanios su ruginės duonos riekėmis."
     ],
     "tags": [
@@ -3348,7 +3348,7 @@
     ],
     "tips_lt": [
       "Svogūną trumpai pakepinkite – bus švelnesnis.",
-      "Salotos geriau skonis po 30 minučių šaldytuve."
+      "Salotos skanesnės po 30 minučių šaldytuve."
     ],
     "tags": [
       "contains_poultry"
@@ -3578,10 +3578,10 @@
     ],
     "steps_lt": [
       "Želatiną užpilkite 4 šaukštais šalto vandens ir palikite 10 minučių išbrinkti.",
-      "Brinkusią želatiną pašildykite ant mažos ugnies, kol ištirps, neužvirinkite. Šiek tiek atvėsinkite.",
+      "Brinkusią želatiną pašildykite ant mažos ugnies, kol ištirps, bet neužvirinkite. Šiek tiek atvėsinkite.",
       "Dubenyje sumaišykite kefyrą, cukrų ir vanilinį cukrų.",
       "Plonu srautu įmaišykite želatiną ir gerai išmaišykite.",
-      "Uogas išdėliokite į formeles, saują palikite papuošimui.",
+      "Uogas išdėliokite į formeles, saują palikite papuošti.",
       "Užpilkite kefyro mišiniu.",
       "Atvėsinkite šaldytuve 3–4 valandas, kol sustings.",
       "Prieš patiekdami papuoškite uogomis."
@@ -3608,7 +3608,7 @@
     "total_minutes": 70,
     "difficulty_lt": "Vidutinė",
     "tools_lt": [
-      "Mikseris arba plakiklis",
+      "Plaktuvas arba plakiklis",
       "Kepimo forma",
       "Orkaitė"
     ],
@@ -3733,13 +3733,13 @@
       "Įmaišykite kiaušinį ir pieną, išminkykite birią tešlą.",
       "Tešlą supjaustykite arba sutarkuokite ant skardos ir kepkite 20 minučių, kol paruduos.",
       "Atvėsinkite ir sutrupinkite smulkiais gabalėliais.",
-      "Likusį sviestą išsukite su sutirštintu pienu iki vientisos kreminės masės.",
-      "Sumaišykite trupinius su kremu ir sukapotais riešutais, sukrūvelėkite į kūgį ar paskleiskite.",
+      "Likusį sviestą išplakite su sutirštintu pienu iki vientisos kreminės masės.",
+      "Sumaišykite trupinius su kremu ir sukapotais riešutais, sukrūvinkite į kūgį ar paskleiskite.",
       "Atvėsinkite šaldytuve 2 valandas ir patiekite."
     ],
     "tips_lt": [
       "Sviestas turi būti šaltas.",
-      "Karamelę paskleiskite tolygiai."
+      "Kremą paskleiskite tolygiai."
     ],
     "tags": [
       "vegetarian"

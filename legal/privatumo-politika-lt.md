@@ -18,9 +18,9 @@ Programėlė veikia jūsų įrenginyje. Ji gali saugoti tik tai, ką patys įra�
 - alergijas, netoleravimus ir kitus mitybos apribojimus;
 - mitybos būdą (pavyzdžiui, vegetarinę mitybą) ir nebūtiną tikslą (pavyzdžiui, mesti svorį ar gauti daugiau baltymų);
 - savaitės biudžetą ir plano nustatymus (valgymus, dienas);
-- sudarytą valgiaraštį ir pirkinių sąrašą;
+- sudarytą valgiaraštį ir pirkinių sąrašą.
 
-Paskyros kurti nereikia. Slaptažodžio, mokėjimo duomenų ar tikslaus adreso neprašome ir nesaugome.
+Paskyros kurti nereikia. Slaptažodžio, mokėjimo duomenų ar tikslaus adreso neprašome ir nesaugome. Skiltyje „Šeima“ yra nuoroda į savanoriškos paramos puslapį; ją atidarius, taikoma to puslapio teikėjo privatumo politika.
 
 ## 3. Sveikatos duomenys (alergijos)
 
@@ -40,7 +40,7 @@ Duomenų nenaudojame reklamai, profiliavimui ar rinkodarai.
 
 ## 5. Ar duomenys išsiunčiami
 
-Pirmojoje versijoje niekas neišsiunčiama iš jūsų įrenginio. Nėra paskyros, debesijos sinchronizavimo, analizės įrankių ir reklamų tinklų. Interneto ryšys programėlės veikimui nėra būtinas.
+Pirmojoje versijoje niekas neišsiunčiama iš jūsų įrenginio. Nėra paskyros, debesijos sinchronizavimo, analitikos įrankių ir reklamų tinklų. Interneto ryšys programėlės veikimui nėra būtinas.
 
 Jei vėliau atsirastų funkcijų, kurioms reikia siųsti duomenis, šią politiką atnaujinsime ir paaiškinsime tai prieš pradėdami.
 
@@ -74,7 +74,7 @@ Programėlė skirta suaugusiesiems, planuojantiems šeimos valgius. Jei įrašot
 
 ## 11. Politikos pakeitimai
 
-Jei pasikeis tai, kaip tvarkomi duomenys, atnaujinsime šią politiką ir pakeisime datą puslapio viršuje. Esminius pakeitimus stengsimės pranešti programėlėje.
+Jei pasikeis tai, kaip tvarkomi duomenys, atnaujinsime šią politiką ir pakeisime datą puslapio viršuje. Apie esminius pakeitimus stengsimės pranešti programėlėje.
 
 ## 12. Susisiekite
 

@@ -54,9 +54,9 @@
     "steps_lt": [
       "Paruoškite produktus: 4 bananus nulupkite, o 400 g varškės ir 2 kiaušinius išimkite iš šaldytuvo.",
       "Bananus sudėkite į didelį dubenį ir šakute sutrinkite, kad neliktų didelių gabalų.",
-      "Įmuškite 2 kiaušinius ir įmaišykite varškę. Maišykite, kol masė taps daugmaž vientisa.",
+      "Įmuškite 2 kiaušinius ir įmaišykite varškę. Maišykite, kol masė taps beveik vientisa.",
       "Suberkite 80 g avižinių dribsnių, kepimo miltelius ir vanilinį cukrų. Gerai išmaišykite ir palikite 5 minutes – dribsniai sugers skysčio, tešla sutirštės.",
-      "Keptuvę kaitinkite ant vidutinės ugnies ir įpilkite šiek tiek aliejaus. Aliejus paruoštas, kai ant jo užmesta tešlos lašelis vos čirška.",
+      "Keptuvę kaitinkite ant vidutinės ugnies ir įpilkite šiek tiek aliejaus. Aliejus paruoštas, kai įlašintas tešlos lašelis vos čirška.",
       "Šaukštu dėkite tešlą mažomis krūvelėmis ir šiek tiek paplokškite. Kepkite apie 3 minutes, kol kraštai pasidarys sausi ir apačia gražiai auksinė.",
       "Apverskite mentele ir kepkite dar 2–3 minutes. Blynas iškepęs, kai įsmeigtas dantų krapštukas lieka sausas.",
       "Iškeptus blynus dėkite ant lėkštės, kartokite su likusia tešla, įpildami po lašelį aliejaus. Patiekite šiltus su uogomis ar medumi."
@@ -89,7 +89,7 @@
     "tools_lt": [
       "Dubuo",
       "Peilis",
-      "Pjaustymo lentelė",
+      "Pjaustymo lenta",
       "Šakutė"
     ],
     "ingredients": [
@@ -151,7 +151,7 @@
     ],
     "tips_lt": [
       "Užtepėlė skaniausia po valandos šaldytuve.",
-      "Avokadas turi būti minkštas – pirštu paspaudus šiek tiek paspringsta."
+      "Avokadas turi būti minkštas – pirštu paspaudus šiek tiek pasiduoda."
     ],
     "tags": [
       "vegetarian"
@@ -224,7 +224,7 @@
     "steps_lt": [
       "Dideliame dubenyje išplakite 2 kiaušinius su druska ir pieno puse, pamažu suberkite 180 g miltų ir maišykite, kol neliks gumuliukų.",
       "Pilkite likusį pieną (kartu su apie 100 ml vandens) ir šaukštą aliejaus. Tešla turi būti skysta kaip riebi grietinėlė. Palikite pastovėti 15 minučių.",
-      "Keptuvę įkaitinkite ant vidutinės ugnies ir lengvai patepkite aliejumi. Įpilkite puslinkę tešlos ir pakreipdami išskirstykite plonu sluoksniu.",
+      "Keptuvę įkaitinkite ant vidutinės ugnies ir lengvai patepkite aliejumi. Įpilkite pusę samčio tešlos ir pakreipdami paskleiskite plonu sluoksniu.",
       "Kepkite apie 1 minutę, kol kraštai pradės atsiskirti ir viršus nebeblizgės. Apverskite ir kepkite dar apie 30 sekundžių. Taip iškepkite visus lietinius ir sudėkite į krūvelę.",
       "Žalumynus smulkiai sukapokite, o lašišą supjaustykite plonais gabalėliais.",
       "Antroje keptuvėje ant vidutinės ugnies kepkite likusius 6 kiaušinius (po vieną ar du porcijai). Baltymas turi sustingti, tryniai lieka minkšti – apie 3 minutes.",
@@ -311,17 +311,17 @@
       }
     ],
     "steps_lt": [
-      "Dubenyje kiaušinius išplakite su cukrumi ir druska, kol cukrus išsiskirs.",
+      "Dubenyje kiaušinius išplakite su cukrumi ir druska, kol cukrus ištirps.",
       "Įmaišykite varškę ir grietinę. Jei varškė grumstuota, pirmiausia ją sutrinkite šakute.",
       "Miltus sumaišykite su kepimo milteliais ir suberkite į masę. Maišykite tik tiek, kad nebeliktų sausų miltų.",
-      "Įmaišykite uogas atsargiai, kad jos nesutrūktų. Tešlą palikite 5 minutes.",
-      "Keptuvę įkaitinkite ant vidutinės ugnies, įpilkite aliejaus. Sumažinkite ugnį iki mažos–vidutinės.",
+      "Įmaišykite uogas atsargiai, kad jos nesuirtų. Tešlą palikite 5 minutes.",
+      "Keptuvę įkaitinkite ant vidutinės ugnies, įpilkite aliejaus. Sumažinkite ugnį iki mažos ar vidutinės.",
       "Šaukštu dėkite tešlą ir kepkite apie 3–4 minutes, kol apačia gražiai paruduos, o viršus pasidarys matinis.",
       "Apverskite ir kepkite dar 3 minutes. Blyneliai iškepę, kai paspaudus mentele atšoka ir nesilieja tešla.",
       "Patiekite šiltus su šaukštu grietinės."
     ],
     "tips_lt": [
-      "Šaldytas uogas nenutirpinkite – tešla liks sausesnė.",
+      "Šaldytų uogų neatšildykite – tešla liks sausesnė.",
       "Kepkite ant mažos ugnies, kad vidus spėtų iškepti."
     ],
     "tags": [
@@ -394,14 +394,14 @@
       }
     ],
     "steps_lt": [
-      "Orkaitę įkaitinkite iki 180 °C. Kepimo formą išteplioję sviestu, paruoškite.",
-      "Puode ištirpinkite 50 g sviesto ant vidutinės ugnies. Suberkite 30 g miltų ir maišykite 1 minutę, kol miltai kvepės, bet nepasidarys rudi.",
+      "Orkaitę įkaitinkite iki 180 °C. Kepimo formą ištepkite sviestu.",
+      "Puode ištirpinkite 50 g sviesto ant vidutinės ugnies. Suberkite 30 g miltų ir maišykite 1 minutę, kol miltai pradės kvepėti, bet nepasidarys rudi.",
       "Po truputį pilkite pieną, nuolat maišydami plaktuvu ar šaukštu. Virkite apie 5 minutes, kol padažas sutirštės kaip skysta grietinė. Pasūdykite ir pabarstykite pipirais.",
       "Sūrį sutarkuokite, kumpį supjaustykite plonomis juostelėmis.",
       "Formoje klokite sluoksniais: duonos riekės, kumpis, sūrio dalis. Kartokite, kol baigsis produktai.",
       "Užpilkite padažu ir viršų gausiai apibarstykite likusiu sūriu.",
       "Kepkite apie 20–25 minutes, kol sūris išsilydys ir pasidarys auksinis.",
-      "Prieš pjaustydami palaukite 5 minutes, kad apkepas suspurgtų."
+      "Prieš pjaustydami palaukite 5 minutes, kad apkepas sustandėtų."
     ],
     "tips_lt": [
       "Padažas gali būti šiek tiek skystesnis – duona jį įsigers.",
@@ -506,7 +506,7 @@
       "Keptuvėje ant vidutinės ugnies kepkite plonus lietinius, po vieną, po 1 minutę iš kiekvienos pusės. Sudėkite į krūvą.",
       "Šoninę supjaustykite kubeliais ir kepkite sausoje keptuvėje ant vidutinės ugnies apie 5 minutes, kol išsilydys riebalai.",
       "Į šoninę suberkite pjaustytą porą ir česnaką, kepkite 3 minutes. Dėkite pjaustytus pievagrybius ir kepkite apie 8 minutes, kol skystis išgaruos.",
-      "Įmaišykite špinatus ir pakaitinkite 1–2 minutes, kol sukris. Pasūdykite ir pabarstykite pipirais. Atvėsinkite.",
+      "Įmaišykite špinatus ir pakaitinkite 1–2 minutes, kol suglebs. Pasūdykite ir pabarstykite pipirais. Atvėsinkite.",
       "Orkaitę įkaitinkite iki 180 °C. Ant kiekvieno lietinio dėkite įdarą ir sulankstykite.",
       "Lietinius sudėkite į formą. Likusį kiaušinį išplakite su grietinėle ir užpilkite, apibarstykite sūriu.",
       "Kepkite apie 20 minučių, kol apkepas sustings, o viršus gražiai paruduos."
@@ -662,14 +662,14 @@
       "Nulupkite bulves ir sutarkuokite stambia tarka. Pasūdykite ir lengvai išmaišykite.",
       "Šoninę supjaustykite kubeliais, svogūną smulkiai supjaustykite. Keptuvėje ant vidutinės ugnies kepkite šoninę 4 minutes, tada dėkite svogūną ir kepkite dar 4 minutes, kol suminkštės.",
       "Įmaišykite smulkintą česnaką ir pusę tarkuoto sūrio. Nukelkite įdarą nuo ugnies.",
-      "Švarioje keptuvėje įkaitinkite aliejų ant vidutinės ugnies. Dėkite pusę bulvių ir paskleiskite plonu storu blynu.",
+      "Švarioje keptuvėje įkaitinkite aliejų ant vidutinės ugnies. Dėkite pusę bulvių ir paskleiskite storu blynu.",
       "Viduryje paskleiskite įdarą, dėkite likusias bulves ir lengvai suspauskite mentele.",
       "Kepkite apie 8 minutes, kol apačia taps traški ir auksinė. Apverskite ant lėkštės ar dangčio, grąžinkite į keptuvę ir kepkite dar 8 minutes.",
-      "Pabarstykite likusiu sūriu ir sviestu, uždenkite 2 minutes, kad sūris išsilydytų. Pjaustykite skiltimis."
+      "Pabarstykite likusiu sūriu ir sviesto gabaliukais, uždenkite 2 minutes, kad sūris išsilydytų. Pjaustykite skiltimis."
     ],
     "tips_lt": [
       "Bulvės turi būti visiškai atvėsusios, kitaip blynas byrės.",
-      "Naudokite plačią keptuvę su nepriplekančia danga."
+      "Naudokite plačią keptuvę su neprilimpančia danga."
     ],
     "tags": [
       "contains_pork"
@@ -749,7 +749,7 @@
       }
     ],
     "steps_lt": [
-      "Kukurūzus nupilkite ir paskleiskite ant sieto, kad nuvarvėtų.",
+      "Kukurūzus nusunkite ir paskleiskite ant sieto, kad nuvarvėtų.",
       "Žalumynus ir svogūnų laiškus smulkiai supjaustykite, sūrį sutarkuokite.",
       "Dubenyje išplakite kiaušinius su pienu ir druska.",
       "Suberkite miltus su kepimo milteliais ir išmaišykite iki vientisos tirštos tešlos.",
@@ -860,7 +860,7 @@
       "Orkaitę įkaitinkite iki 180 °C, formą patepkite aliejumi.",
       "Cukiniją ir papriką supjaustykite smulkiais kubeliais, česnaką smulkiai sukapokite.",
       "Keptuvėje ant vidutinės ugnies įkaitinkite aliejų, kepkite daržoves su česnaku 6–7 minutes, kol suminkštės, o skystis išgaruos. Atvėsinkite.",
-      "Dideliame dubenyje varškę sutrinkite su kiaušiniais, manų kruopomis, druska, pipirais ir paprikos prieskoniu.",
+      "Dideliame dubenyje varškę sutrinkite su kiaušiniais, manų kruopomis, druska, pipirais ir malta paprika.",
       "Žalumynus smulkiai sukapokite ir įmaišykite kartu su daržovėmis.",
       "Masę supilkite į formą, išlyginkite ir apibarstykite tarkuotu sūriu.",
       "Kepkite apie 30 minučių, kol viršus pasidarys auksinis, o apkepas nebesidrebės.",
@@ -951,7 +951,7 @@
     ],
     "tips_lt": [
       "Jei tešla lipni, įberkite šaukštą miltų.",
-      "Neverkite per stipriai – ritinėliai gali subyrėti."
+      "Nevirkite per stipriai – ritinėliai gali subyrėti."
     ],
     "tags": [
       "vegetarian"
@@ -1043,7 +1043,7 @@
       }
     ],
     "steps_lt": [
-      "Dubenyje išplakite kiaušinius su pienu ir druska, suberkite miltus ir aliejų. Išmaišykite iki skystos tešlos be gumulėlių. Palikite 10 minučių.",
+      "Dubenyje išplakite kiaušinius su pienu ir druska, suberkite miltus ir aliejų. Išmaišykite iki skystos tešlos be gumuliukų. Palikite 10 minučių.",
       "Keptuvę įkaitinkite ant vidutinės ugnies, lengvai patepkite aliejumi. Kepkite plonus lietinius po 1 minutę iš kiekvienos pusės.",
       "Iškeptus lietinius išdėliokite atskirai ir visiškai atvėsinkite.",
       "Fetą šakute sutrinkite su jogurtu, medumi, citrinos sultimis ir smulkintais krapais, kol gausis kremas.",
@@ -1081,7 +1081,7 @@
     "tools_lt": [
       "Puodas",
       "Peilis",
-      "Panardinamasis blenderis"
+      "Panardinamasis trintuvas"
     ],
     "ingredients": [
       {
@@ -1146,9 +1146,9 @@
       "Šoninę supjaustykite mažais kubeliais ir kepkite dideliame puode su šlakeliu aliejaus ant vidutinės ugnies 5 minutes, kol taps traški. Išimkite pusę šoninės papuošimui.",
       "Į puodą dėkite svogūną ir česnaką, kepkite 3 minutes, kol suminkštės.",
       "Suberkite moliūgą, morkas ir bulves, užpilkite apie 1,2 l vandens ir įmeskite sultinio kubelį. Užvirinkite, sumažinkite ugnį iki mažos ir virkite apie 25 minutes, kol daržovės visiškai minkštos.",
-      "Nukelkite nuo ugnies. Blenderiu sutrinkite sriubą iki vientisos tekstūros.",
+      "Nukelkite nuo ugnies. Trintuvu sutrinkite sriubą iki vientisos konsistencijos.",
       "Įpilkite grietinėlę, pasūdykite ir pabarstykite pipirais. Pašildykite ant mažos ugnies (neleiskite virti).",
-      "Supilstykite į lėkštes, ant viršaus pabarstykite apkeptą šoninę."
+      "Supilkite į lėkštes, ant viršaus pabarstykite apkepta šonine."
     ],
     "tips_lt": [
       "Moliūgą lengviau nulupti, jei prieš tai pakaitinsite mikrobangų krosnelėje 2 minutes.",
@@ -1244,7 +1244,7 @@
       }
     ],
     "steps_lt": [
-      "Batono gabalą pamirkykite vandenyje. Bulves ir morkas nulupkite ir supjaustykite kubeliais, kopūstus išskirstykite į nedidelius žiedynus.",
+      "Batono gabalą pamirkykite vandenyje. Bulves ir morkas nulupkite ir supjaustykite kubeliais, žiedinius kopūstus išskirstykite į nedidelius žiedynus.",
       "Apie 250 g žuvies filė sutrinkite arba labai smulkiai sukapokite. Sumaišykite su kiaušiniu, krakmolu, išspausta duona, druska ir pipirais.",
       "Likusią žuvį supjaustykite kąsnio dydžio gabalėliais.",
       "Puode užvirinkite apie 1,5 l vandens su lauro lapais ir druska. Suberkite bulves ir morkas, virkite 10 minučių ant vidutinės ugnies.",
@@ -1254,7 +1254,7 @@
       "Pabarstykite smulkintais krapais ir patiekite."
     ],
     "tips_lt": [
-      "Šlapias rankas lengviau formuoti kukulius.",
+      "Su šlapiomis rankomis kukulius formuoti lengviau.",
       "Virkite ramiai – stipriai verdant kukuliai gali subyrėti."
     ],
     "tags": [
@@ -1342,7 +1342,7 @@
       }
     ],
     "steps_lt": [
-      "Vištieną užpilkite apie 1,5 l šalto vandens, užvirinkite ant vidutinės–didelės ugnies ir nugraibykite putas.",
+      "Vištieną užpilkite apie 1,5 l šalto vandens, užvirinkite ant vidutinės ar stiprios ugnies ir nugriebkite putas.",
       "Sumažinkite ugnį, įdėkite lauro lapus ir virkite apie 25 minutes, kol mėsa lengvai plyšta.",
       "Svogūną ir morkas smulkiai supjaustykite ir pakepinkite keptuvėje su aliejumi ant vidutinės ugnies 6 minutes.",
       "Bulves nulupkite ir supjaustykite kubeliais.",
@@ -1352,8 +1352,8 @@
       "Pasūdykite, pabarstykite pipirais ir žaluma, patiekite karštą."
     ],
     "tips_lt": [
-      "Putas nugraibykite iš pradžių – sultinys bus skaidresnis.",
-      "Makaronus pridėkite paskutinius, kad neperviršytų."
+      "Putas nugriebkite iš pradžių – sultinys bus skaidresnis.",
+      "Makaronus pridėkite paskutinius, kad neperviktų."
     ],
     "tags": [
       "contains_poultry"
@@ -1439,7 +1439,7 @@
     ],
     "steps_lt": [
       "Džiovintus baravykus užpilkite 200 ml karšto vandens ir palikite 30 minučių. Kruopas gerai nuplaukite.",
-      "Šonkaulius užpilkite apie 2,5 l šalto vandens, užvirinkite ir nugraibykite putas.",
+      "Šonkaulius užpilkite apie 2,5 l šalto vandens, užvirinkite ir nugriebkite putas.",
       "Sumažinkite ugnį ir virkite 40 minučių. Įmeskite lauro lapus.",
       "Išimkite baravykus, smulkiai supjaustykite ir kartu su jų vandeniu (be nuosėdų) supilkite į sriubą. Suberkite kruopas ir virkite dar 25 minutes.",
       "Bulves nulupkite ir supjaustykite kubeliais, morkas – skiltelėmis. Šoninę ir svogūną supjaustykite ir pakepinkite 6–8 minutes ant vidutinės ugnies.",
@@ -1555,7 +1555,7 @@
     ],
     "tips_lt": [
       "Kukulius formuokite drėgnomis rankomis.",
-      "Kruopos pučia – sriubai skirkite pakankamai skysčio."
+      "Kruopos išbrinksta – sriubai skirkite pakankamai skysčio."
     ],
     "tags": [
       "contains_pork",
@@ -1653,7 +1653,7 @@
       "Pabarstykite petražolėmis ir patiekite."
     ],
     "tips_lt": [
-      "Rūgštingumą suvaldo trupinėlis cukraus.",
+      "Rūgštumą sušvelnina žiupsnelis cukraus.",
       "Ryžius nuplaukite iki skaidraus vandens."
     ],
     "tags": [
@@ -1876,7 +1876,7 @@
     "difficulty_lt": "Lengva",
     "tools_lt": [
       "Puodas",
-      "Panardinamasis blenderis",
+      "Panardinamasis trintuvas",
       "Tarka"
     ],
     "ingredients": [
@@ -1936,14 +1936,14 @@
       "Svogūną, česnaką ir morką smulkiai supjaustykite.",
       "Puode ištirpinkite sviestą ant vidutinės ugnies, kepkite svogūną, česnaką ir morką 5 minutes, kol suminkštės.",
       "Dėkite brokolius, užpilkite apie 1 l vandens, įmeskite sultinio kubelį ir virkite 12–15 minučių, kol brokoliai suminkštės.",
-      "Nukelkite nuo ugnies ir blenderiu sutrinkite iki vientisos masės.",
+      "Nukelkite nuo ugnies ir trintuvu sutrinkite iki vientisos masės.",
       "Grąžinkite ant mažos ugnies, supilkite grietinėlę ir suberkite tarkuotą sūrį. Maišykite 2–3 minutes, kol sūris išsilydys.",
       "Pasūdykite ir pabarstykite pipirais.",
       "Patiekite iš karto."
     ],
     "tips_lt": [
-      "Sūrį dėkite tik nukėlę nuo stiprios ugnies, kad nesugrūmėtų.",
-      "Gali tikti ir su paskrudinta duona."
+      "Sūrį dėkite tik nukėlę nuo ugnies, kad nesusidarytų gumulų.",
+      "Tinka ir su paskrudinta duona."
     ],
     "tags": [
       "vegetarian"
@@ -2140,13 +2140,13 @@
       "Puode ant vidutinės ugnies pakepinkite svogūną ir morkas su aliejumi 5 minutes.",
       "Dėkite cukiniją, nuplautus avinžirnius, kmynus ir sultinio kubelį. Užpilkite 1,5 l vandens ir užvirinkite.",
       "Sumažinkite ugnį ir įleiskite kukulius. Virkite apie 15 minučių, kol jie iškils, o daržovės suminkštės.",
-      "Suberkite špinatus ir virkite 2 minutes, kol sukris.",
+      "Suberkite špinatus ir virkite 2 minutes, kol suglebs.",
       "Pasūdykite ir pabarstykite pipirais.",
       "Patiekite pabarstę petražolėmis."
     ],
     "tips_lt": [
       "Dešrelių faršas jau pagardintas – druską dėkite atsargiai.",
-      "Špinatus dėkite paskutinius, kad nepablogtų spalva."
+      "Špinatus dėkite paskutinius, kad neišblėstų spalva."
     ],
     "tags": [
       "contains_pork"
@@ -2244,7 +2244,7 @@
     ],
     "steps_lt": [
       "Baravykus užpilkite karštu vandeniu ir palaikykite 30 minučių.",
-      "Jautieną užpilkite apie 2 l šalto vandens, užvirinkite, nugraibykite putas ir virkite ant mažos ugnies 50 minučių su lauro lapais.",
+      "Jautieną užpilkite apie 2 l šalto vandens, užvirinkite, nugriebkite putas ir virkite ant mažos ugnies 50 minučių su lauro lapais.",
       "Burokėlius ir morkas sutarkuokite, svogūną smulkiai supjaustykite, pievagrybius supjaustykite griežinėliais.",
       "Keptuvėje su aliejumi pakepinkite svogūną, morkas ir burokėlius ant vidutinės ugnies 8 minutes. Sudėkite pievagrybius ir kepkite dar 6 minutes.",
       "Išimkite jautieną, supjaustykite gabalėliais. Į sultinį supilkite pakepintas daržoves, baravykus su vandeniu ir actą.",
@@ -2377,7 +2377,7 @@
     "difficulty_lt": "Lengva",
     "tools_lt": [
       "Puodas",
-      "Panardinamasis blenderis"
+      "Panardinamasis trintuvas"
     ],
     "ingredients": [
       {
@@ -2436,13 +2436,13 @@
       "Morkas, svogūną ir bulves taip pat supjaustykite stambiai.",
       "Viską sudėkite į puodą, užpilkite 1,2 l vandens ir įmeskite sultinio kubelį.",
       "Užvirinkite, sumažinkite ugnį ir virkite apie 20–25 minutes, kol daržovės minkštos.",
-      "Nukelkite puodą nuo ugnies ir blenderiu sutrinkite iki vientisos masės.",
+      "Nukelkite puodą nuo ugnies ir trintuvu sutrinkite iki vientisos masės.",
       "Įpilkite pieną ir įdėkite sviestą. Pašildykite ant mažos ugnies 2–3 minutes (neleiskite virti).",
       "Pasūdykite ir pabarstykite pipirais, atskieskite vandeniu, jei per tiršta.",
       "Patiekite karštą."
     ],
     "tips_lt": [
-      "Pieną pilkite tik pabaigoje ir nevirkite, kad nesusvilintų.",
+      "Pieną pilkite tik pabaigoje ir nevirkite, kad neprisviltų.",
       "Sriubą papuoškite sėklomis ar skrebučiais."
     ],
     "tags": [
@@ -2511,8 +2511,8 @@
       }
     ],
     "steps_lt": [
-      "Kiaušinius atsargiai sudėkite į puodą, užpilkite šaltu vandeniu, kad apsemtų 2 cm.",
-      "Užvirinkite ant vidutinės–didelės ugnies ir virkite 10 minučių nuo užvirimo, kad tryniai būtų kieti.",
+      "Kiaušinius atsargiai sudėkite į puodą, užpilkite šaltu vandeniu, kad jis dengtų kiaušinius 2 cm.",
+      "Užvirinkite ant vidutinės ar stiprios ugnies ir virkite 10 minučių nuo užvirimo, kad tryniai būtų kieti.",
       "Nusunkite karštą vandenį ir užpilkite šaltu. Palaikykite 5 minutes.",
       "Nulupkite kiaušinius ir peiliu perpjaukite pusiau išilgai.",
       "Trynius išimkite šaukšteliu į dubenį ir šakute sutrinkite.",
@@ -2521,7 +2521,7 @@
       "Pabarstykite krapais ir atvėsinkite šaldytuve bent 15 minučių."
     ],
     "tips_lt": [
-      "Kiaušinius nuvėsinkite šaltame vandenyje – lengviau nusilups.",
+      "Kiaušinius atvėsinkite šaltame vandenyje – lengviau nusilups.",
       "Įdarą galima įspausti per maišelį su nupjautu kampeliu."
     ],
     "tags": [
@@ -2678,7 +2678,7 @@
       "Kiaušinius virkite 10 minučių, atvėsinkite šaltame vandenyje.",
       "Viską atvėsinkite bent 20 minučių.",
       "Bulves ir morkas nulupkite ir supjaustykite 1 cm kubeliais, kiaušinius nulupkite ir sukapokite.",
-      "Raugintus agurkus sukubeliuokite, žirnelius nusunkite.",
+      "Raugintus agurkus supjaustykite kubeliais, žirnelius nusunkite.",
       "Viską sudėkite į didelį dubenį.",
       "Įmaišykite majonezą, pagardinkite druska ir pipirais.",
       "Atvėsinkite šaldytuve bent valandą ir patiekite."
