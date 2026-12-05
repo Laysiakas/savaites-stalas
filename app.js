@@ -9,6 +9,30 @@ const money = new Intl.NumberFormat('lt-LT', { style: 'currency', currency: 'EUR
 const eur = x => money.format(x || 0);
 const num = (x, d = 0) => new Intl.NumberFormat('lt-LT', { maximumFractionDigits: d }).format(x);
 
+const PLAY_TWA_KEY = 'sst_play_twa';
+const PLAY_TWA_REF = 'android-app://lt.laysiakas.savaitesstalas';
+function detectPlayTwa() {
+  try {
+    if (new URLSearchParams(location.search).get('src') === 'play') {
+      sessionStorage.setItem(PLAY_TWA_KEY, '1');
+      localStorage.setItem(PLAY_TWA_KEY, '1');
+    }
+    if (String(document.referrer || '').startsWith(PLAY_TWA_REF)) {
+      sessionStorage.setItem(PLAY_TWA_KEY, '1');
+      localStorage.setItem(PLAY_TWA_KEY, '1');
+    }
+  } catch (e) { /* inkognito ar uždrausta saugykla */ }
+}
+function isPlayTwa() {
+  detectPlayTwa();
+  try {
+    return sessionStorage.getItem(PLAY_TWA_KEY) === '1' || localStorage.getItem(PLAY_TWA_KEY) === '1';
+  } catch (e) {
+    return false;
+  }
+}
+detectPlayTwa();
+
 const MEALS = [
   { id: 'pusryciai', name: 'Pusryčiai', alias: ['breakfast', 'pusryciai', 'pusryčiai'] },
   { id: 'pietus', name: 'Pietūs', alias: ['lunch', 'pietus', 'pietūs'] },
@@ -55,7 +79,7 @@ const EMOJI = [[/saltibar/, '🩷'], [/kose|kosė/, '🥣'], [/blyn|varskeciai|l
 
 /* ---------- Saugykla ---------- */
 const KEY = 'savaites-stalas-v1';
-const defaults = () => ({ started: false, members: [], budget: 80, meals: ['pusryciai', 'pietus', 'vakariene'], days: [0, 1, 2, 3, 4, 5, 6], plan: null, ticks: {}, home: {}, stale: false, quick: { bf: false, dn: false }, theme: '', favs: [], custom: [], hide: {}, hideFor: '', hideWeek: '' });
+const defaults = () => ({ started: false, onboarded: false, members: [], budget: 80, meals: ['pusryciai', 'pietus', 'vakariene'], days: [0, 1, 2, 3, 4, 5, 6], plan: null, ticks: {}, home: {}, stale: false, quick: { bf: false, dn: false }, theme: '', favs: [], custom: [], hide: {}, hideFor: '', hideWeek: '' });
 let S;
 try { S = Object.assign(defaults(), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { S = defaults(); }
 if (!Array.isArray(S.custom)) S.custom = [];
@@ -996,7 +1020,8 @@ function viewFamily() {
   <div class="card fade"><h2>Apie</h2><p class="small muted" style="margin:0 0 10px">Receptų: ${DB.recipes.length}, produktų: ${Object.keys(DB.ings).length}. Planas sudaromas jūsų telefone pagal taisykles – be registracijos ir be mokesčių. Duomenys saugomi tik šiame įrenginyje.</p>
   <a class="linkrow" href="#/privatumas"><span>🔒 Privatumo politika</span><span class="muted">›</span></a>
   <a class="linkrow" href="#/licencijos"><span>🖼️ Nuotraukų licencijos</span><span class="muted">›</span></a>
-  <div class="support"><p class="tiny muted" style="margin:14px 0 8px">Programėlė nemokama ir be reklamų. Jei ji jums naudinga, galite savanoriškai paremti jos išlaikymą.</p><a class="btn ghost sm" href="https://revolut.me/laysiakas" target="_blank" rel="noopener">💛 Paremti projektą</a></div>
+  <button type="button" class="btn ghost block" style="margin-top:14px" data-act="onboard-start">Pakartoti pradžios vedlį</button>
+  ${isPlayTwa() ? '' : '<div class="support"><p class="tiny muted" style="margin:14px 0 8px">Programėlė nemokama ir be reklamų. Jei ji jums naudinga, galite savanoriškai paremti jos išlaikymą.</p><a class="btn ghost sm" href="https://revolut.me/laysiakas" target="_blank" rel="noopener">💛 Paremti projektą</a></div>'}
   <div class="backup">
     <h3 class="sec-title" style="margin:18px 0 8px">Atsarginė kopija</h3>
     <p class="tiny muted" style="margin:0 0 10px">Atsisiųskite visus programėlės duomenis į failą arba atkurkite juos iš anksčiau išsaugotos kopijos.</p>
@@ -1179,6 +1204,7 @@ function render() {
   const bf = $('#backupfile'); if (bf) bf.addEventListener('change', e => { const f = e.target.files && e.target.files[0]; if (!f) return; const rd = new FileReader(); rd.onload = () => importBackupText(String(rd.result || '')); rd.readAsText(f); e.target.value = ''; });
   if (p === 'gaminti') { wlAcquire(); updateWlNote(); } else if (wlWanted || WL) wlRelease();
   const qb = $('#qbudget'); if (qb) qb.addEventListener('input', e => { const v = Number(e.target.value); if (v > 0) S.budget = v; });
+  if (window.__vedlys) window.__vedlys.sync();
 }
 let lastRoute = '';
 window.addEventListener('hashchange', () => { const r = location.hash; if (!r.startsWith('#/receptas')) window.scrollTo(0, 0); else window.scrollTo(0, 0); lastRoute = r; closeSheet(); render(); });
@@ -1255,6 +1281,7 @@ document.addEventListener('click', e => {
     case 'day': { const d = Number(el.dataset.d); S.days = S.days.includes(d) ? S.days.filter(x => x !== d) : [...S.days, d].sort(); markStale(); render(); break; }
     case 'days-preset': S.days = el.dataset.v === 'work' ? [0, 1, 2, 3, 4] : el.dataset.v === 'wknd' ? [5, 6] : [0, 1, 2, 3, 4, 5, 6]; markStale(); render(); break;
     case 'meal': { const m = el.dataset.m; S.meals = S.meals.includes(m) ? S.meals.filter(x => x !== m) : [...S.meals, m]; markStale(); render(); break; }
+    case 'onboard-start': if (window.__vedlys) window.__vedlys.start({ rerun: true }); break;
     case 'reset': if (confirm('Ištrinti visus duomenis ir pradėti iš naujo?')) { localStorage.removeItem(KEY); S = defaults(); location.hash = '#/planas'; render(); } break;
   }
 });
@@ -1279,5 +1306,5 @@ function cuisineCounts() {
   });
   return c;
 }
-window.__stalas = { norm, stemsOf, termHits, sameFood, whyNot, fits, familyFilters, recipeSourceUrl, bannedOf, DISLIKES, chipHits, chipOfTerm, adaptRecipe, adaptIngredient, build, parseCuisineMap, quickBonus, quickLimit, addCustom, addRecipeToList, guessCat, listText, QUICK_LIMITS, minTotal, needs, servings, generate, recipePasses, inferCuisine, parseCuisine, themeBonus, themeOfMeal, imageSrc, creditHtml, safeHttp, cuisineCounts, CUISINES, cuisineName, applyPriceOverrides, isFav, toggleFav, exportBackup, importBackupText, validBackup, get S() { return S; }, get DB() { return DB; }, get WL() { return WL; } };
+window.__stalas = { isPlayTwa, detectPlayTwa, norm, stemsOf, termHits, sameFood, whyNot, fits, familyFilters, recipeSourceUrl, bannedOf, DISLIKES, chipHits, chipOfTerm, adaptRecipe, adaptIngredient, build, parseCuisineMap, quickBonus, quickLimit, addCustom, addRecipeToList, guessCat, listText, QUICK_LIMITS, minTotal, needs, servings, generate, recipePasses, inferCuisine, parseCuisine, themeBonus, themeOfMeal, imageSrc, creditHtml, safeHttp, cuisineCounts, CUISINES, cuisineName, applyPriceOverrides, isFav, toggleFav, exportBackup, importBackupText, validBackup, save, seedFamily, render, toast, markStale, migrateMembers, ALLERGENS, uid, KEY, get S() { return S; }, get DB() { return DB; }, get WL() { return WL; } };
 })();

@@ -195,7 +195,7 @@ body.cooking .app{padding-bottom:150px;padding-top:12px}
 /* v1.6: mėgstami, spausdinimas, atsarginė kopija */
 .fav-btn{border:0;background:transparent;font-size:28px;line-height:1;min-width:44px;min-height:44px;cursor:pointer;padding:4px;flex:none}
 @media print{
-  .tabs,.topbar,.toast,.overlay,.sheet,.swap,.addform,.no-print,.start-link,
+  .tabs,.topbar,.toast,.overlay,.sheet,.swap,.addform,.no-print,.start-link,#vedlys,
   .cook-nav,.fav-btn,[data-act="regen"],[data-act="print"],[data-act="share-list"],
   [data-act="clear-bought"],[data-act="toggle-hidden"],[data-act="backup-export"],
   [data-act="backup-import"],.allergy-btn,.homebtn,button.btn,.check,.xbtn{display:none!important}
@@ -203,4 +203,46 @@ body.cooking .app{padding-bottom:150px;padding-top:12px}
   body,.card,html{background:#fff!important;box-shadow:none!important}
   a{text-decoration:none}
   .theme-banner{border:1px solid #ccc}
+}
+
+/* Pradžios vedlys */
+body.vedlys-on{overflow:hidden}
+.vedlys{position:fixed;inset:0;z-index:80;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
+.vedlys[hidden]{display:none!important}
+.vedlys-in{flex:1;display:flex;flex-direction:column;max-width:640px;width:100%;margin:0 auto;min-height:0}
+.vedlys-top{display:flex;flex-direction:column;gap:10px;padding:12px 16px 0}
+.vedlys-bar{height:6px;border-radius:6px;background:#f1e7da;overflow:hidden}
+.vedlys-bar i{display:block;height:100%;border-radius:6px;background:var(--brand);transition:width .25s ease}
+.vedlys-dots{display:flex;justify-content:center;gap:6px}
+.vedlys-dots span{width:8px;height:8px;border-radius:50%;background:#e0d0bc;transition:background .2s,transform .2s}
+.vedlys-dots span.done{background:#e2b89a}
+.vedlys-dots span.on{background:var(--brand);transform:scale(1.25)}
+.vedlys-skip,.vedlys-skip-ph{align-self:flex-end;border:0;background:transparent;color:var(--brand-d);font-weight:700;font-size:15px;min-height:44px;padding:8px 4px;cursor:pointer;margin-top:-4px}
+.vedlys-skip-ph{visibility:hidden;pointer-events:none}
+.vedlys-body{flex:1;overflow:auto;padding:8px 20px 16px;-webkit-overflow-scrolling:touch}
+.vedlys-h{font-family:Georgia,"Times New Roman",serif;font-size:28px;line-height:1.2;letter-spacing:-.02em;margin:8px 0 10px;font-weight:700;outline:none}
+.vedlys-lead{margin:0 0 18px;color:var(--muted);font-size:15.5px}
+.vedlys-hero{background:linear-gradient(140deg,#a94e2a,#cf7a45);color:#fff;border-radius:24px;padding:28px 22px 24px;margin:8px 0 12px;box-shadow:0 10px 26px rgba(194,86,43,.28)}
+.vedlys-hero .vedlys-h{color:#fff;margin:4px 0 10px;font-size:32px}
+.vedlys-hero p{margin:0;opacity:.94;font-size:16.5px}
+.vedlys-kicker{margin:0 0 2px;font-size:13px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+.vedlys-emoji{font-size:48px;line-height:1;margin-bottom:8px}
+.vedlys-hero.done{background:linear-gradient(140deg,#3f7a32,#6aa85a);box-shadow:0 10px 26px rgba(78,138,62,.25)}
+.vedlys-row{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:14px 16px;margin:10px 0}
+.vedlys-row .stepper button{width:44px;height:44px}
+.vedlys-choices{display:flex;flex-direction:column;gap:10px}
+.vedlys-choice{display:block;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:16px;padding:14px 16px;min-height:64px;cursor:pointer;box-shadow:var(--shadow);transition:border .12s,background .12s,color .12s}
+.vedlys-choice b{display:block;font-size:16px;margin-bottom:2px}
+.vedlys-choice span{display:block;font-size:13px;color:var(--muted);font-weight:500;line-height:1.35}
+.vedlys-choice.on{border-color:var(--brand);background:var(--brand-soft)}
+.vedlys-choice.on span{color:var(--brand-d)}
+.vedlys-nav{display:flex;gap:10px;padding:12px 16px calc(16px + var(--safe-b));border-top:1px solid var(--line);background:rgba(246,238,225,.96);backdrop-filter:blur(10px)}
+.vedlys-nav .btn{min-height:48px}
+.vedlys-nav .btn[disabled]{opacity:.4;cursor:default;transform:none}
+.vedlys-sum{list-style:none;margin:4px 0 0;padding:0}
+.vedlys-sum li{background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:12px 14px;margin:8px 0;font-weight:650}
+.vedlys-body .chips{margin-top:4px}
+.vedlys-body .chip{min-height:44px}
+@media (prefers-reduced-motion:reduce){
+  .vedlys-bar i,.vedlys-dots span,.vedlys-choice{transition:none}
 }
