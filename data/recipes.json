@@ -4,7 +4,7 @@
   "name_lt": "Avižinė košė",
   "meal": "breakfast",
   "servings": 4,
-  "prep_minutes": 15,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "avizos",
@@ -66,14 +66,16 @@
   "tips_lt": [
    "Jei košė per tiršta, įpilkite šlakelį karšto pieno ar vandens.",
    "Naudokite storadugnį puodą – taip pienas mažiau prisvyla."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "blynai",
   "name_lt": "Blynai",
   "meal": "breakfast",
   "servings": 4,
-  "prep_minutes": 30,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "kvietiniai-miltai",
@@ -126,9 +128,9 @@
    "vegetarian"
   ],
   "allergens": [
+   "eggs",
    "gluten",
-   "milk",
-   "eggs"
+   "milk"
   ],
   "kcal": 380,
   "protein_g": 12,
@@ -145,14 +147,16 @@
   "tips_lt": [
    "Pirmas blynas dažnai nepavyksta – tai normalu, jis tik pasitikrina keptuvės karštį.",
    "Jei blynai plyšta, į tešlą įmaišykite šaukštą miltų; jei per stori – įpilkite pieno."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "grikiu-kose",
   "name_lt": "Grikių košė",
   "meal": "breakfast",
   "servings": 4,
-  "prep_minutes": 25,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "grikiai",
@@ -208,14 +212,16 @@
   "tips_lt": [
    "Grikius iškepinus sausoje keptuvėje ar puode, košė gaunasi aromatingesnė.",
    "Jei košė per tiršta, įpilkite karšto pieno."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "kefyro-blynai",
   "name_lt": "Kefyro blynai",
   "meal": "breakfast",
   "servings": 4,
-  "prep_minutes": 30,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "kefyras",
@@ -273,9 +279,9 @@
    "vegetarian"
   ],
   "allergens": [
+   "eggs",
    "gluten",
-   "milk",
-   "eggs"
+   "milk"
   ],
   "kcal": 400,
   "protein_g": 12,
@@ -292,14 +298,17 @@
   "tips_lt": [
    "Pirmą blyną iškepkite mažesnį – pamatysite, ar ugnis tinkama.",
    "Nespauskite blynų mentele kepdami – jie prarastų purumą."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": false,
+  "check_label": true
  },
  {
   "id": "kiausiniene",
   "name_lt": "Kiaušinienė",
   "meal": "breakfast",
   "servings": 4,
-  "prep_minutes": 10,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "kiausiniai",
@@ -345,13 +354,13 @@
    "vegetarian"
   ],
   "allergens": [
-   "milk",
-   "eggs"
+   "eggs",
+   "milk"
   ],
   "kcal": 260,
   "protein_g": 16,
   "total_minutes": 10,
-  "cook_minutes": 7,
+  "cook_minutes": 5,
   "difficulty_lt": "Lengva",
   "tools_lt": [
    "Keptuvė",
@@ -362,14 +371,16 @@
   "tips_lt": [
    "Kiaušinienė greitai pasidaro guminė – geriau nuimkite per anksti nei per vėlai.",
    "Druską geriau berti prieš pat kepant, ne per ilgai prieš tai."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "kiausiniene-su-sonine",
   "name_lt": "Kiaušinienė su šonine",
   "meal": "breakfast",
   "servings": 4,
-  "prep_minutes": 15,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "kiausiniai",
@@ -421,7 +432,7 @@
   "kcal": 380,
   "protein_g": 24,
   "total_minutes": 15,
-  "cook_minutes": 13,
+  "cook_minutes": 10,
   "difficulty_lt": "Lengva",
   "tools_lt": [
    "Keptuvė",
@@ -433,14 +444,20 @@
   "tips_lt": [
    "Šoninė jau sūri, todėl druskos berkite atsargiai ir paragaukite.",
    "Per riebią keptuvę galite šiek tiek nupilti riebalų."
-  ]
+  ],
+  "may_contain": [
+   "milk",
+   "soy"
+  ],
+  "allergens_verified": false,
+  "check_label": true
  },
  {
   "id": "lietiniai-su-varskes",
   "name_lt": "Lietiniai su varške",
   "meal": "breakfast",
   "servings": 4,
-  "prep_minutes": 40,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "kvietiniai-miltai",
@@ -498,9 +515,9 @@
    "vegetarian"
   ],
   "allergens": [
+   "eggs",
    "gluten",
-   "milk",
-   "eggs"
+   "milk"
   ],
   "kcal": 450,
   "protein_g": 22,
@@ -518,14 +535,16 @@
   "tips_lt": [
    "Varškę prieš naudodami sutrinkite šakute, kad nebūtų gumuliukų.",
    "Lietinius galima iškepti iš vakaro ir pildyti ryte."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "manine-kose",
   "name_lt": "Maninė košė",
   "meal": "breakfast",
   "servings": 4,
-  "prep_minutes": 15,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "manu-kruopos",
@@ -586,14 +605,16 @@
   "tips_lt": [
    "Jei atsirado gumuliukų, košę trumpam išplakite plaktuvu.",
    "Kruopas berkite lėtai – tai svarbiausia."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "omletas",
   "name_lt": "Omletas",
   "meal": "breakfast",
   "servings": 4,
-  "prep_minutes": 15,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "kiausiniai",
@@ -645,8 +666,8 @@
    "vegetarian"
   ],
   "allergens": [
-   "milk",
-   "eggs"
+   "eggs",
+   "milk"
   ],
   "kcal": 310,
   "protein_g": 22,
@@ -663,7 +684,9 @@
   "tips_lt": [
    "Nenaudokite per didelės keptuvės – omletas bus plonas ir greitai iškeps.",
    "Nuimkite nuo ugnies kiek per anksti – jis „pribręsta“ pats."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "sumaustiniai-su-suriu",
@@ -727,14 +750,20 @@
   "tips_lt": [
    "Pomidorus dėkite paskutinius, kad duona nesuminkštėtų.",
    "Sumuštinius galima pasidaryti į kelionę – suvyniokite į pergamentą."
-  ]
+  ],
+  "may_contain": [
+   "sesame",
+   "soy"
+  ],
+  "allergens_verified": false,
+  "check_label": true
  },
  {
   "id": "varskeciai",
   "name_lt": "Varškėčiai",
   "meal": "breakfast",
   "servings": 4,
-  "prep_minutes": 35,
+  "prep_minutes": 15,
   "ingredients": [
    {
     "ingredient_id": "varske",
@@ -786,9 +815,9 @@
    "vegetarian"
   ],
   "allergens": [
+   "eggs",
    "gluten",
-   "milk",
-   "eggs"
+   "milk"
   ],
   "kcal": 390,
   "protein_g": 22,
@@ -804,14 +833,16 @@
   "tips_lt": [
    "Jei varškė labai drėgna, ją prieš tai palaikykite ant sieto, kad nuvarvėtų.",
    "Nespauskite varškėčių mentele – liks minkšti."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "varskes-apkepas",
   "name_lt": "Varškės apkepas",
   "meal": "breakfast",
   "servings": 4,
-  "prep_minutes": 55,
+  "prep_minutes": 15,
   "ingredients": [
    {
     "ingredient_id": "varske",
@@ -855,7 +886,7 @@
    }
   ],
   "steps_lt": [
-   "Įjunkite orkaitę 180 °C. Orkaitės formą ištepkite sviestu ir pabarstykite manų kruopų.",
+   "Orkaitę įkaitinkite iki 180 °C. Orkaitės formą ištepkite sviestu ir pabarstykite manų kruopų.",
    "Varškę sutrinkite šakute arba trintuvu, kad neliktų gumuliukų.",
    "Atskirame dubenyje išplakite kiaušinius su cukrumi ir vaniliniu cukrumi iki šviesios, vientisos masės.",
    "Sumaišykite kiaušinių masę su varške, įberkite manų kruopas ir razinas. Palikite 10 minučių, kad manų kruopos išbrinktų.",
@@ -868,9 +899,9 @@
    "vegetarian"
   ],
   "allergens": [
+   "eggs",
    "gluten",
-   "milk",
-   "eggs"
+   "milk"
   ],
   "kcal": 410,
   "protein_g": 24,
@@ -887,14 +918,16 @@
   "tips_lt": [
    "Razinas prieš dėdami užpilkite karštu vandeniu 5 minutėms – bus sultingesnės.",
    "Tuoj pat iš orkaitės išėmus, apkepas gali šiek tiek nusėsti – tai normalu."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "balti-barsciai",
   "name_lt": "Balti barščiai",
   "meal": "lunch",
   "servings": 4,
-  "prep_minutes": 40,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "rugstyne",
@@ -945,6 +978,11 @@
     "ingredient_id": "petrazoles",
     "qty": 15,
     "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
    }
   ],
   "steps_lt": [
@@ -961,8 +999,8 @@
    "vegetarian"
   ],
   "allergens": [
-   "milk",
-   "eggs"
+   "eggs",
+   "milk"
   ],
   "kcal": 260,
   "protein_g": 12,
@@ -979,14 +1017,16 @@
   "tips_lt": [
    "Rūgštynių nevirkite ilgai, kitaip sriuba bus per rūgšti ir prarastų spalvą.",
    "Sriuba skaniausia kitą dieną."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "burokeliu-sriuba",
   "name_lt": "Burokėlių sriuba",
   "meal": "lunch",
   "servings": 4,
-  "prep_minutes": 50,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "burokeliai",
@@ -1052,7 +1092,7 @@
   "steps_lt": [
    "Burokėlius nulupkite ir sutarkuokite stambia tarka. Bulves supjaustykite kubeliais, kopūstus – plonais šiaudeliais.",
    "Svogūną smulkiai supjaustykite, morką sutarkuokite.",
-   "Keptuvėje ant vidutinės ugnies pakepinkite svogūną ir morką 4 minutes, sudėkite burokėlius ir pomidorų pastą.",
+   "Keptuvėje su aliejumi ant vidutinės ugnies pakepinkite svogūną ir morką 4 minutes, sudėkite burokėlius ir pomidorų pastą.",
    "Supilkite actą (jis išlaiko ryškią spalvą), šlakelį vandens ir troškinkite uždengę 10 minučių, retkarčiais pamaišydami.",
    "Puode užvirinkite apie 2 litrus pasūdyto vandens, sudėkite bulves ir lauro lapus.",
    "Po 10 minučių dėkite kopūstus. Virkite dar 8–10 minučių, kol bulvės suminkštės.",
@@ -1081,14 +1121,16 @@
   "tips_lt": [
    "Nevirkite burokėlių kartu su vandeniu per ilgai – sriuba taps rusva.",
    "Skonis pagerėja, kai sriuba pastovi valandą."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "darzoviu-sriuba",
   "name_lt": "Daržovių sriuba",
   "meal": "lunch",
   "servings": 4,
-  "prep_minutes": 40,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "bulves",
@@ -1144,6 +1186,11 @@
     "ingredient_id": "petrazoles",
     "qty": 15,
     "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
    }
   ],
   "steps_lt": [
@@ -1153,7 +1200,7 @@
    "Sumažinkite ugnį ir virkite 10 minučių.",
    "Sudėkite kopūstus ir virkite dar 8 minutes.",
    "Įdėkite pomidorų kubelius ir žirnelius, virkite 5 minutes, kol viskas suminkštės.",
-   "Nuimkite lauro lapus, pasūdykite ir pipirais pagal skonį.",
+   "Nuimkite lauro lapus, pasūdykite, pagal skonį pabarstykite pipirais.",
    "Patiekite pabarstę petražolėmis."
   ],
   "tags": [
@@ -1177,14 +1224,16 @@
   "tips_lt": [
    "Daržoves galite keisti pagal sezoną.",
    "Jei norite sodresnės sriubos, įdėkite sultinio kubelį."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "grikiai-su-grybais",
   "name_lt": "Grikiai su grybais",
   "meal": "lunch",
   "servings": 4,
-  "prep_minutes": 35,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "grikiai",
@@ -1234,7 +1283,7 @@
    "Svogūną supjaustykite smulkiai, morką sutarkuokite.",
    "Keptuvėje įkaitinkite aliejų ant vidutinės ugnies, pakepinkite svogūną ir morką 4 minutes.",
    "Sudėkite grybus, padidinkite ugnį ir kepkite 8–10 minučių, kol išgaruos skystis ir grybai gražiai paruduos.",
-   "Pasūdykite ir pipirais, sumaišykite su grikiais.",
+   "Pasūdykite, pabarstykite pipirais, sumaišykite su grikiais.",
    "Patiekite pabarstę petražolėmis."
   ],
   "tags": [
@@ -1256,14 +1305,16 @@
   "tips_lt": [
    "Grybų nedėkite į per mažą keptuvę – jie tada tiesiog išvirs.",
    "Grybus sūdykite gale, tada jie neišleidžia per daug vandens."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "grybu-sriuba",
   "name_lt": "Grybų sriuba",
   "meal": "lunch",
   "servings": 4,
-  "prep_minutes": 40,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "pievagrybiai",
@@ -1311,7 +1362,7 @@
     "unit": "g"
    },
    {
-    "ingredient_id": "sultinio-kubeliai",
+    "ingredient_id": "darzoviu-sultinio-kubeliai",
     "qty": 1,
     "unit": "vnt"
    }
@@ -1320,7 +1371,7 @@
    "Grybus nuvalykite ir supjaustykite griežinėliais. Bulves supjaustykite kubeliais, svogūną ir morką – smulkiai.",
    "Puode ištirpinkite sviestą vidutine ugnimi, pakepinkite svogūną ir morką 4 minutes.",
    "Sudėkite grybus ir kepkite 7–8 minutes, kol išgaruos skystis ir jie šiek tiek paruduos.",
-   "Užpilkite apie 1,5 litro vandens, sudėkite bulves ir sultinio kubelį. Užvirinkite.",
+   "Užpilkite apie 1,5 litro vandens, sudėkite bulves ir daržovių sultinio kubelį. Užvirinkite.",
    "Sumažinkite ugnį ir virkite 15 minučių, kol bulvės suminkštės.",
    "Įpilkite grietinėlės ir pakaitinkite 3 minutes. Nevirkite smarkiai, kitaip grietinėlė gali sukrekti.",
    "Pagal skonį pasūdykite ir įberkite pipirų.",
@@ -1330,10 +1381,10 @@
    "vegetarian"
   ],
   "allergens": [
+   "celery",
    "gluten",
    "milk",
-   "soy",
-   "celery"
+   "soy"
   ],
   "kcal": 270,
   "protein_g": 8,
@@ -1349,15 +1400,18 @@
   ],
   "tips_lt": [
    "Norėdami kreminės sriubos, dalį sriubos sutrinkite trintuvu.",
-   "Sultinio kubelis jau sūrus – druską dėkite gale."
-  ]
+   "Daržovių sultinio kubelis jau sūrus – druską dėkite gale."
+  ],
+  "may_contain": [],
+  "allergens_verified": false,
+  "check_label": true
  },
  {
   "id": "koldunai",
   "name_lt": "Koldūnai",
   "meal": "lunch",
   "servings": 4,
-  "prep_minutes": 70,
+  "prep_minutes": 80,
   "ingredients": [
    {
     "ingredient_id": "kvietiniai-miltai",
@@ -1420,13 +1474,13 @@
    "contains_beef"
   ],
   "allergens": [
+   "eggs",
    "gluten",
-   "milk",
-   "eggs"
+   "milk"
   ],
   "kcal": 560,
   "protein_g": 26,
-  "total_minutes": 70,
+  "total_minutes": 110,
   "cook_minutes": 30,
   "difficulty_lt": "Sudėtinga",
   "tools_lt": [
@@ -1440,14 +1494,16 @@
   "tips_lt": [
    "Padarykite daugiau – koldūnus galima užšaldyti sudėtus ant lentelės, o paskui sudėti į maišelį.",
    "Tešla džiūva – nesuvoliotos tešlos nepalikite atviros."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "kopustu-sriuba",
   "name_lt": "Kopūstų sriuba",
   "meal": "lunch",
   "servings": 4,
-  "prep_minutes": 55,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "kopustai",
@@ -1533,14 +1589,16 @@
   "tips_lt": [
    "Sriuba tampa skanesnė pastovėjusi.",
    "Jei sriuba per riebi, nugriebkite riebalų su šaukštu."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "makaronai-su-suriu",
   "name_lt": "Makaronai su sūriu",
   "meal": "lunch",
   "servings": 4,
-  "prep_minutes": 20,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "makaronai",
@@ -1604,14 +1662,19 @@
   "tips_lt": [
    "Makaronus virkite „al dente“ – truputį standžius, jie dar mažai pasiduos padaže.",
    "Sūrį dėkite ant mažos ugnies, kad jis nesusiraukšlėtų."
-  ]
+  ],
+  "may_contain": [
+   "eggs"
+  ],
+  "allergens_verified": false,
+  "check_label": true
  },
  {
   "id": "raugintu-kopustu-sriuba",
   "name_lt": "Raugintų kopūstų sriuba",
   "meal": "lunch",
   "servings": 4,
-  "prep_minutes": 60,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "rauginti-kopustai",
@@ -1699,14 +1762,16 @@
   "tips_lt": [
    "Per rūgščius kopūstus būtinai perplaukite.",
    "Druskos dėkite atsargiai – rauginti kopūstai jau sūrūs."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "saltibarsciai",
   "name_lt": "Šaltibarščiai",
   "meal": "lunch",
   "servings": 4,
-  "prep_minutes": 25,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "kefyras",
@@ -1768,8 +1833,8 @@
    "vegetarian"
   ],
   "allergens": [
-   "milk",
-   "eggs"
+   "eggs",
+   "milk"
   ],
   "kcal": 280,
   "protein_g": 13,
@@ -1786,14 +1851,20 @@
   "tips_lt": [
    "Skanesni būna, kai pastovi šaldytuve kelias valandas.",
    "Burokėlius galite išvirti iš vakaro."
-  ]
+  ],
+  "may_contain": [
+   "mustard"
+  ],
+  "allergens_verified": false,
+  "check_label": true,
+  "season": "vasara"
  },
  {
   "id": "silke-su-bulvemis",
   "name_lt": "Silkė su bulvėmis",
   "meal": "lunch",
   "servings": 4,
-  "prep_minutes": 30,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "silkiu-file",
@@ -1860,14 +1931,20 @@
   "tips_lt": [
    "Silkė labai sūri, todėl bulves virkite beveik be druskos.",
    "Per sūrią silkę galite pamirkyti piene ar vandenyje 30 minučių."
-  ]
+  ],
+  "may_contain": [
+   "mustard",
+   "soy"
+  ],
+  "allergens_verified": false,
+  "check_label": true
  },
  {
   "id": "virtiniai-su-varskes",
   "name_lt": "Virtiniai su varške",
   "meal": "lunch",
   "servings": 4,
-  "prep_minutes": 50,
+  "prep_minutes": 25,
   "ingredients": [
    {
     "ingredient_id": "kvietiniai-miltai",
@@ -1919,9 +1996,9 @@
    "vegetarian"
   ],
   "allergens": [
+   "eggs",
    "gluten",
-   "milk",
-   "eggs"
+   "milk"
   ],
   "kcal": 480,
   "protein_g": 24,
@@ -1938,14 +2015,16 @@
   "tips_lt": [
    "Gerai prispauskite kraštus – virdami virtiniai neatsivers.",
    "Galite pagaminti daugiau ir užšaldyti."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "vistienos-sriuba",
   "name_lt": "Vištienos sriuba",
   "meal": "lunch",
   "servings": 4,
-  "prep_minutes": 70,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "vistiena",
@@ -2012,9 +2091,9 @@
    "contains_poultry"
   ],
   "allergens": [
+   "celery",
    "gluten",
-   "soy",
-   "celery"
+   "soy"
   ],
   "kcal": 320,
   "protein_g": 28,
@@ -2031,14 +2110,19 @@
   "tips_lt": [
    "Vištiena iškepusi, kai sultys prie kaulo skaidrios, ne rausvos.",
    "Sriuba skanesnė, jei sultinį verdate ilgiau."
-  ]
+  ],
+  "may_contain": [
+   "milk"
+  ],
+  "allergens_verified": false,
+  "check_label": true
  },
  {
   "id": "zirniu-sriuba",
   "name_lt": "Žirnių sriuba",
   "meal": "lunch",
   "servings": 4,
-  "prep_minutes": 90,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "zirniai",
@@ -2107,8 +2191,8 @@
   "allergens": [
    "celery"
   ],
-  "kcal": 430,
-  "protein_g": 24,
+  "kcal": 650,
+  "protein_g": 30,
   "total_minutes": 90,
   "cook_minutes": 80,
   "difficulty_lt": "Vidutinė",
@@ -2121,14 +2205,20 @@
   "tips_lt": [
    "Druską dėkite gale – per anksti pasūdyti žirniai kietėja.",
    "Mirkymas sutrumpina virimą ir lengvina virškinimą."
-  ]
+  ],
+  "may_contain": [
+   "milk",
+   "soy"
+  ],
+  "allergens_verified": false,
+  "check_label": true
  },
  {
   "id": "zuvies-sriuba",
   "name_lt": "Žuvies sriuba",
   "meal": "lunch",
   "servings": 4,
-  "prep_minutes": 40,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "zuvies-file",
@@ -2200,8 +2290,8 @@
    "contains_fish"
   ],
   "allergens": [
-   "fish",
-   "celery"
+   "celery",
+   "fish"
   ],
   "kcal": 240,
   "protein_g": 24,
@@ -2217,14 +2307,16 @@
   "tips_lt": [
    "Žuvies nevirkite ilgai, kitaip subyrės ir taps sausa.",
    "Kaulų ieškokite pirštu – net filė gali turėti smulkių kauliukų."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "balandeliai",
   "name_lt": "Balandėliai",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 90,
+  "prep_minutes": 40,
   "ingredients": [
    {
     "ingredient_id": "kopustai",
@@ -2301,7 +2393,7 @@
   ],
   "kcal": 540,
   "protein_g": 26,
-  "total_minutes": 90,
+  "total_minutes": 110,
   "cook_minutes": 70,
   "difficulty_lt": "Sudėtinga",
   "tools_lt": [
@@ -2315,14 +2407,16 @@
   "tips_lt": [
    "Kopūsto galvą iš anksto užšaldykite ir atitirpinkite – lapai lengviau atsiskirs.",
    "Balandėlius galima troškinti ir orkaitėje 180 °C."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "bulviniai-blynai",
   "name_lt": "Bulviniai blynai",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 40,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "bulves",
@@ -2366,7 +2460,7 @@
    }
   ],
   "steps_lt": [
-   "Bulves nulupkite, svogūną nulupkite. Smulkia tarka sutarkuokite bulves ir svogūną į dubenį.",
+   "Bulves ir svogūną nulupkite. Smulkia tarka sutarkuokite bulves ir svogūną į dubenį.",
    "Greitai suspauskite masę per marlę ar sietą, kad pašalintumėte skystį. Krakmolą, nusėdusį dugne, palikite.",
    "Išspaustą masę grąžinkite į dubenį, įmuškite kiaušinius, suberkite miltus, druską ir pipirus, išmaišykite.",
    "Keptuvėje įkaitinkite gausiai aliejaus ant vidutinės ar stiprios ugnies – turi dengti dugną.",
@@ -2380,9 +2474,9 @@
    "vegetarian"
   ],
   "allergens": [
+   "eggs",
    "gluten",
-   "milk",
-   "eggs"
+   "milk"
   ],
   "kcal": 480,
   "protein_g": 11,
@@ -2399,14 +2493,16 @@
   "tips_lt": [
    "Kepkite iškart po tarkavimo, nes bulvių masė greitai tamsėja.",
    "Jei blynai skyla, pridėkite šaukštą miltų."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "cepelinai",
   "name_lt": "Cepelinai",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 90,
+  "prep_minutes": 45,
   "ingredients": [
    {
     "ingredient_id": "bulves",
@@ -2473,9 +2569,9 @@
    "gluten",
    "milk"
   ],
-  "kcal": 720,
-  "protein_g": 28,
-  "total_minutes": 90,
+  "kcal": 950,
+  "protein_g": 38,
+  "total_minutes": 120,
   "cook_minutes": 75,
   "difficulty_lt": "Sudėtinga",
   "tools_lt": [
@@ -2489,14 +2585,19 @@
   "tips_lt": [
    "Pirmą cepeliną išvirkite kaip bandomąjį – jei skyla, į tešlą įmaišykite daugiau krakmolo.",
    "Stipriai verdant cepelinai gali subyrėti – vanduo turi tik vos judėti."
-  ]
+  ],
+  "may_contain": [
+   "soy"
+  ],
+  "allergens_verified": false,
+  "check_label": true
  },
  {
   "id": "darzoviu-trosinys",
   "name_lt": "Daržovių troškinys",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 45,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "bulves",
@@ -2593,14 +2694,16 @@
   "tips_lt": [
    "Jei skysčio per daug, kelias minutes pavirkite neuždengę.",
    "Troškinys tinka ir su ryžiais ar grikiais."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "grikiai-su-vistiena",
   "name_lt": "Grikiai su vištiena",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 45,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "grikiai",
@@ -2676,14 +2779,16 @@
   "tips_lt": [
    "Vištiena iškepusi, kai pjaunant viduje balta, be rausvos spalvos.",
    "Nekepkite per ilgai – krūtinėlė greitai išdžiūsta."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "jautienos-trosinys",
   "name_lt": "Jautienos troškinys",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 90,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "jautiena",
@@ -2772,14 +2877,16 @@
   "tips_lt": [
    "Mėsa paruošta, kai ją galima lengvai suplėšyti šakute.",
    "Kuo ilgiau troškinama ant mažos ugnies, tuo minkštesnė."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "kepta-vistiena",
   "name_lt": "Kepta vištiena",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 70,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "vistiena",
@@ -2828,7 +2935,7 @@
    }
   ],
   "steps_lt": [
-   "Įjunkite orkaitę 200 °C. Vištieną nuplaukite ir gerai nusausinkite popieriniu rankšluosčiu – taip oda taps traški.",
+   "Orkaitę įkaitinkite iki 200 °C. Vištieną nuplaukite ir gerai nusausinkite popieriniu rankšluosčiu – taip oda taps traški.",
    "Dubenyje sumaišykite aliejų, sutrintą česnaką, papriką, druską, pipirus ir mairūną.",
    "Vištieną ištrinkite prieskonių mišiniu iš visų pusių.",
    "Bulves ir morkas nulupkite, supjaustykite stambiais gabalais ir sudėkite į formą. Pabarstykite druska ir apšlakstykite aliejumi.",
@@ -2855,14 +2962,16 @@
   "tips_lt": [
    "Jei oda per greitai rudėja, uždenkite folija.",
    "Vištienos nedėkite tiesiai iš šaldytuvo – 20 minučių palaikykite kambario temperatūroje."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "kepta-zuvis",
   "name_lt": "Kepta žuvis",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 35,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "zuvies-file",
@@ -2924,8 +3033,8 @@
    "contains_fish"
   ],
   "allergens": [
-   "gluten",
    "fish",
+   "gluten",
    "mustard"
   ],
   "kcal": 430,
@@ -2942,14 +3051,19 @@
   "tips_lt": [
    "Nespauskite žuvies ir neverskite jos nuolat – plutelė nesusiformuos.",
    "Į keptuvę nedėkite per daug filė vienu metu."
-  ]
+  ],
+  "may_contain": [
+   "celery"
+  ],
+  "allergens_verified": false,
+  "check_label": true
  },
  {
   "id": "keptas-upetakis",
   "name_lt": "Keptas upėtakis",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 40,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "upetakis",
@@ -2993,7 +3107,7 @@
    }
   ],
   "steps_lt": [
-   "Įjunkite orkaitę 200 °C. Kepimo skardą išklokite kepimo popieriumi.",
+   "Orkaitę įkaitinkite iki 200 °C. Kepimo skardą išklokite kepimo popieriumi.",
    "Upėtakį nuplaukite, nusausinkite. Kelis kartus įpjaukite šonus (neperpjaudami iki kaulo), kad prieskoniai įsigertų.",
    "Sumaišykite aliejų, sutrintą česnaką, druską ir pipirus. Ištrinkite žuvį iš visų pusių ir viduje.",
    "Į vidų sudėkite citrinos griežinėlius ir krapų.",
@@ -3022,14 +3136,16 @@
   "tips_lt": [
    "Kepimo laikas priklauso nuo žuvies dydžio – didesnei prireiks 5–10 minučių daugiau.",
    "Odą galima pašalinti jau po kepimo."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "kiaulienos-trosinys",
   "name_lt": "Kiaulienos troškinys",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 70,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "kiauliena",
@@ -3115,14 +3231,16 @@
   "tips_lt": [
    "Gabalėlius kepkite dalimis, kitaip mėsa išleis sultis ir ims virti, o ne kepti.",
    "Skystis turi būti tirštas kaip padažas."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "kotletai",
   "name_lt": "Kiaulienos kotletai",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 45,
+  "prep_minutes": 15,
   "ingredients": [
    {
     "ingredient_id": "kiaulienos-farsas",
@@ -3190,8 +3308,8 @@
    "contains_pork"
   ],
   "allergens": [
-   "gluten",
    "eggs",
+   "gluten",
    "mustard"
   ],
   "kcal": 620,
@@ -3208,14 +3326,21 @@
   "tips_lt": [
    "Nespauskite kotletų mentele – sultys ištekės.",
    "Pirmą mažą kotletą iškepkite kaip bandomąjį – galėsite pataisyti skonį."
-  ]
+  ],
+  "may_contain": [
+   "celery",
+   "milk",
+   "soy"
+  ],
+  "allergens_verified": false,
+  "check_label": true
  },
  {
   "id": "kugelis",
   "name_lt": "Kugelis",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 90,
+  "prep_minutes": 20,
   "ingredients": [
    {
     "ingredient_id": "bulves",
@@ -3269,7 +3394,7 @@
    }
   ],
   "steps_lt": [
-   "Įjunkite orkaitę 190 °C. Formą ištepkite aliejumi.",
+   "Orkaitę įkaitinkite iki 190 °C. Formą ištepkite aliejumi.",
    "Šoninę supjaustykite mažais kubeliais ir pakepinkite keptuvėje vidutine ugnimi, kol išsilydys riebalai ir šoninė taps traški. Svogūną supjaustykite ir pakepinkite kartu 3 minutes.",
    "Bulves nulupkite ir smulkia tarka sutarkuokite. Masę šiek tiek nusunkite, bet nespauskite per stipriai.",
    "Įmuškite kiaušinius, supilkite šiltą pieną, įberkite druskos, pipirų ir kmynų, gerai išmaišykite.",
@@ -3282,8 +3407,8 @@
    "contains_pork"
   ],
   "allergens": [
-   "milk",
-   "eggs"
+   "eggs",
+   "milk"
   ],
   "kcal": 680,
   "protein_g": 20,
@@ -3300,14 +3425,19 @@
   "tips_lt": [
    "Bulves tarkuokite paskutines – jos greitai tamsėja.",
    "Šiltas pienas neleidžia bulvėms tamsėti."
-  ]
+  ],
+  "may_contain": [
+   "soy"
+  ],
+  "allergens_verified": false,
+  "check_label": true
  },
  {
   "id": "makaronai-su-farsu",
   "name_lt": "Makaronai su faršu",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 35,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "makaronai",
@@ -3391,14 +3521,19 @@
   "tips_lt": [
    "Faršą kepkite ant stipresnės ugnies, kad jis apskrustų, o ne virtų.",
    "Makaronus virkite „al dente“ – jie dar suminkštės padaže."
-  ]
+  ],
+  "may_contain": [
+   "eggs"
+  ],
+  "allergens_verified": false,
+  "check_label": true
  },
  {
   "id": "plovas",
   "name_lt": "Plovas",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 55,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "ryziai",
@@ -3480,14 +3615,16 @@
   "tips_lt": [
    "Nemaišykite ryžių virdami – plovas virs koše.",
    "Vištiena turi būti iškepusi iki vidurio, bet sultinga."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "troskinti-kopustai-su-kiauliena",
   "name_lt": "Troškinti kopūstai su kiauliena",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 70,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "kopustai",
@@ -3568,14 +3705,16 @@
   "tips_lt": [
    "Kopūstus sūdykite gale, kad jie netaptų per daug vandeningi.",
    "Skanesni būna pastovėję ir pašildyti."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "vedarai",
   "name_lt": "Vėdarai",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 110,
+  "prep_minutes": 70,
   "ingredients": [
    {
     "ingredient_id": "bulves",
@@ -3642,7 +3781,7 @@
   ],
   "kcal": 700,
   "protein_g": 18,
-  "total_minutes": 110,
+  "total_minutes": 150,
   "cook_minutes": 80,
   "difficulty_lt": "Sudėtinga",
   "tools_lt": [
@@ -3656,14 +3795,20 @@
   "tips_lt": [
    "Tai sudėtingas patiekalas – pirmą kartą geriau gaminti kartu su kuo nors.",
    "Pradurkite žarnas, kitaip jos gali sprogti."
-  ]
+  ],
+  "may_contain": [
+   "milk",
+   "soy"
+  ],
+  "allergens_verified": false,
+  "check_label": true
  },
  {
   "id": "vistienos-kukuliai",
   "name_lt": "Vištienos kukuliai",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 45,
+  "prep_minutes": 15,
   "ingredients": [
    {
     "ingredient_id": "vistienos-farsas",
@@ -3735,9 +3880,9 @@
    "contains_poultry"
   ],
   "allergens": [
+   "eggs",
    "gluten",
-   "milk",
-   "eggs"
+   "milk"
   ],
   "kcal": 540,
   "protein_g": 34,
@@ -3753,14 +3898,19 @@
   "tips_lt": [
    "Vištienos faršas drėgnas – jei per lipnus, įdėkite daugiau džiūvėsėlių.",
    "Rutuliukus formuokite panašaus dydžio, kad vienodai iškeptų."
-  ]
+  ],
+  "may_contain": [
+   "soy"
+  ],
+  "allergens_verified": false,
+  "check_label": true
  },
  {
   "id": "zirniu-kose-su-spirguciais",
   "name_lt": "Žirnių košė su spirgučiais",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 80,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "zirniai",
@@ -3821,14 +3971,20 @@
   "tips_lt": [
    "Druskos berkite pabaigoje – anksti pasūdyti žirniai ilgiau neminkštėja.",
    "Košė stingsta atvėsusi – pašildykite su šlakeliu vandens."
-  ]
+  ],
+  "may_contain": [
+   "milk",
+   "soy"
+  ],
+  "allergens_verified": false,
+  "check_label": true
  },
  {
   "id": "avizine-kose-su-vandeniu-ir-uogomis",
   "name_lt": "Avižinė košė su vandeniu ir uogomis",
   "meal": "breakfast",
   "servings": 4,
-  "prep_minutes": 15,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "avizos",
@@ -3884,14 +4040,16 @@
   "tips_lt": [
    "Košė be pieno tinka ir tiems, kurie vengia pieno produktų.",
    "Šaldytos uogos išleidžia daugiau sulčių – košė gaunasi spalvota."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "grikiu-kose-su-obuoliais",
   "name_lt": "Grikių košė su obuoliais",
   "meal": "breakfast",
   "servings": 4,
-  "prep_minutes": 25,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "grikiai",
@@ -3952,7 +4110,9 @@
   "tips_lt": [
    "Saldesniems obuoliams cukraus gali neprireikti.",
    "Obuolius nelupkite – oda suteikia skaidulų ir spalvos."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "rugine-duona-su-avokadu",
@@ -4032,14 +4192,21 @@
   "tips_lt": [
    "Avokadas subrendęs, kai šiek tiek pasiduoda paspaudus.",
    "Likusį avokadą laikykite su citrinos sultimis, uždengtą."
-  ]
+  ],
+  "may_contain": [
+   "milk",
+   "sesame",
+   "soy"
+  ],
+  "allergens_verified": false,
+  "check_label": true
  },
  {
   "id": "bulviniai-blynai-be-pieno",
   "name_lt": "Bulviniai blynai be pieno",
   "meal": "breakfast",
   "servings": 4,
-  "prep_minutes": 40,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "bulves",
@@ -4078,9 +4245,9 @@
    }
   ],
   "steps_lt": [
-   "Bulves nulupkite, svogūną nulupkite. Smulkia tarka sutarkuokite bulves ir svogūną į dubenį.",
+   "Bulves ir svogūną nulupkite. Smulkia tarka sutarkuokite bulves ir svogūną į dubenį.",
    "Masę greitai suspauskite per marlę ar sietą, nusunkite skystį. Dubens dugne liks krakmolo – skystį atsargiai nupilkite, krakmolą palikite.",
-   "Išspaustas bulves grąžinkite į dubenį, įmuškite kiaušinius, suberkite krakmolo, druskos ir pipirų, išmaišykite.",
+   "Išspaustas bulves grąžinkite į dubenį, įmuškite kiaušinius, suberkite nusėdusį krakmolą, dar 30 g bulvių krakmolo, druskos ir pipirų, išmaišykite.",
    "Keptuvėje įkaitinkite pakankamai aliejaus, kad apdengtų dugną. Ugnis – vidutinė iki stiprios.",
    "Šaukštu dėkite masę ir paspauskite, kad susidarytų plonesni paplotėliai.",
    "Kepkite 3–4 minutes, kol apačia taps auksiškai ruda ir traški.",
@@ -4109,14 +4276,16 @@
   "tips_lt": [
    "Bulvių masė greitai tamsėja, todėl kepkite iškart po tarkavimo.",
    "Gerai išspausta masė – traškesni blynai."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "sumustiniai-su-humusu",
   "name_lt": "Sumuštiniai su humusu",
   "meal": "breakfast",
   "servings": 4,
-  "prep_minutes": 15,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "rugins-duona",
@@ -4190,14 +4359,21 @@
   "tips_lt": [
    "Humusas laikosi šaldytuve uždengtame inde 3–4 dienas.",
    "Česnako nedėkite per daug – jis stiprėja stovėdamas."
-  ]
+  ],
+  "may_contain": [
+   "milk",
+   "sesame",
+   "soy"
+  ],
+  "allergens_verified": false,
+  "check_label": true
  },
  {
   "id": "kiausiniene-su-darzovemis",
   "name_lt": "Kiaušinienė su daržovėmis",
   "meal": "breakfast",
   "servings": 4,
-  "prep_minutes": 15,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "kiausiniai",
@@ -4259,7 +4435,7 @@
   "kcal": 280,
   "protein_g": 16,
   "total_minutes": 15,
-  "cook_minutes": 12,
+  "cook_minutes": 10,
   "difficulty_lt": "Lengva",
   "tools_lt": [
    "Keptuvė",
@@ -4271,14 +4447,16 @@
   "tips_lt": [
    "Jei pomidorai labai sultingi, palaikykite keptuvę ilgiau, kol skystis išgaruos.",
    "Galite pridėti daržovių, kurių turite šaldytuve."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "ryzine-kose-su-uogomis",
   "name_lt": "Ryžių košė su uogomis",
   "meal": "breakfast",
   "servings": 4,
-  "prep_minutes": 25,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "ryziai",
@@ -4323,7 +4501,7 @@
   "kcal": 280,
   "protein_g": 5,
   "total_minutes": 25,
-  "cook_minutes": 22,
+  "cook_minutes": 20,
   "difficulty_lt": "Lengva",
   "tools_lt": [
    "Puodas su dangčiu",
@@ -4333,14 +4511,16 @@
   "tips_lt": [
    "Jei košė per tiršta, įpilkite šiek tiek karšto vandens.",
    "Skystesnei košei vandens imkite daugiau."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "kiausiniene-su-bulvemis",
   "name_lt": "Kiaušinienė su bulvėmis",
   "meal": "breakfast",
   "servings": 4,
-  "prep_minutes": 25,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "kiausiniai",
@@ -4409,14 +4589,16 @@
   "tips_lt": [
    "Naudokite likusias virtas bulves – užteks tik pakepinti.",
    "Neperkaitinkite keptuvės – bulvės ims degti."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "pupeliu-sriuba",
   "name_lt": "Pupelių sriuba",
   "meal": "lunch",
   "servings": 4,
-  "prep_minutes": 40,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "pupeles",
@@ -4508,14 +4690,16 @@
   "tips_lt": [
    "Konservuotas pupeles perplaukite po tekančiu vandeniu, kad nebūtų per sūrios.",
    "Sriuba tirštėja stovėdama – atskieskite vandeniu."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "lesiu-sriuba",
   "name_lt": "Lęšių sriuba",
   "meal": "lunch",
   "servings": 4,
-  "prep_minutes": 45,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "lesiai",
@@ -4607,14 +4791,16 @@
   "tips_lt": [
    "Raudoni lęšiai greitai suirsta ir sutirština sriubą – tai gerai.",
    "Druskos berkite į pabaigą."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "burokeliu-sriuba-be-grietines",
   "name_lt": "Burokėlių sriuba be grietinės",
   "meal": "lunch",
   "servings": 4,
-  "prep_minutes": 45,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "burokeliai",
@@ -4702,16 +4888,17 @@
    "Samtis"
   ],
   "tips_lt": [
-   "Rauginti kopūstai prideda rūgštumo, todėl grietinės nereikia.",
    "Burokėlius galima iš anksto išvirti, tada sriuba iškeps greičiau."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "kopustu-trosinys",
   "name_lt": "Kopūstų troškinys",
-  "meal": "dinner",
+  "meal": "snack",
   "servings": 4,
-  "prep_minutes": 50,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "kopustai",
@@ -4771,7 +4958,8 @@
   ],
   "tags": [
    "vegetarian",
-   "vegan"
+   "vegan",
+   "garnyras"
   ],
   "allergens": [],
   "kcal": 220,
@@ -4788,14 +4976,17 @@
   "tips_lt": [
    "Kopūstus sūdykite gale, kad jie neišleistų per daug vandens.",
    "Tinka kaip garnyras prie mėsos ar bulvių."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true,
+  "side_dish": true
  },
  {
   "id": "darzoviu-plovas",
   "name_lt": "Daržovių plovas",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 45,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "ryziai",
@@ -4883,14 +5074,16 @@
   "tips_lt": [
    "Nemaišykite plovo virimo metu.",
    "Žirnelius galite dėti šaldytus, jų atšildyti nereikia."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "lesiai-su-ryziais",
   "name_lt": "Lęšiai su ryžiais",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 45,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "lesiai",
@@ -4977,14 +5170,16 @@
   "tips_lt": [
    "Jei lęšiai dar kieti, įpilkite šiek tiek vandens ir pavirkite dar kelias minutes.",
    "Patiekalas tinka ir kitą dieną, pašildytas."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "kepta-zuvis-su-bulvemis",
   "name_lt": "Kepta žuvis su bulvėmis",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 40,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "zuvies-file",
@@ -5028,7 +5223,7 @@
    }
   ],
   "steps_lt": [
-   "Įjunkite orkaitę 200 °C. Skardą išklokite kepimo popieriumi.",
+   "Orkaitę įkaitinkite iki 200 °C. Skardą išklokite kepimo popieriumi.",
    "Bulves nulupkite ir supjaustykite maždaug 1,5 cm griežinėliais. Sumaišykite su puse aliejaus, druska ir pipirais.",
    "Bulves išdėliokite ant skardos vienu sluoksniu ir kepkite 15 minučių.",
    "Žuvies filė nusausinkite, pabarstykite druska, pipirais, sutrintu česnaku.",
@@ -5057,14 +5252,16 @@
   "tips_lt": [
    "Jei filė labai plona, dėkite ją į orkaitę vėliau.",
    "Bulves supjaustykite vienodo storio, kad tolygiai iškeptų."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "vistiena-su-ryziais-ir-darzovemis",
   "name_lt": "Vištiena su ryžiais ir daržovėmis",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 45,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "vistienos-krutineles",
@@ -5155,14 +5352,16 @@
   "tips_lt": [
    "Vištiena iškepusi, kai viduje balta, be rausvos.",
    "Nekelkite dangčio virimo metu."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "troskinta-kiauliena-su-bulvemis",
   "name_lt": "Troškinta kiauliena su bulvėmis",
   "meal": "dinner",
   "servings": 4,
-  "prep_minutes": 75,
+  "prep_minutes": 15,
   "ingredients": [
    {
     "ingredient_id": "kiauliena",
@@ -5249,14 +5448,16 @@
   "tips_lt": [
    "Jei skysčio per mažai, įpilkite karšto vandens.",
    "Mėsos nevirkite ant stiprios ugnies – ji taps kieta."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "morku-lazdeles-su-humusu",
   "name_lt": "Morkų lazdelės su humusu",
   "meal": "snack",
   "servings": 4,
-  "prep_minutes": 15,
+  "prep_minutes": 10,
   "ingredients": [
    {
     "ingredient_id": "morkos",
@@ -5321,14 +5522,16 @@
   "tips_lt": [
    "Humusas šaldytuve išsilaiko 3–4 dienas.",
    "Morkas galite pamirkyti šaltame vandenyje, kad taptų traškesnės."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "kepti-obuoliai-su-cinamonu",
   "name_lt": "Kepti obuoliai su cinamonu",
   "meal": "snack",
   "servings": 4,
-  "prep_minutes": 35,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "obuoliai",
@@ -5352,7 +5555,7 @@
    }
   ],
   "steps_lt": [
-   "Įjunkite orkaitę 180 °C.",
+   "Orkaitę įkaitinkite iki 180 °C.",
    "Obuolius nuplaukite, išpjaukite sėklalizdžius. Jei norite, nulupkite arba palikite su žieve.",
    "Obuolius supjaustykite skiltelėmis ar griežinėliais ir sudėkite į aliejumi pateptą formą.",
    "Pabarstykite cukrumi ir cinamonu, pavartykite, kad apsitrauktų visi gabalėliai.",
@@ -5378,8 +5581,10 @@
   ],
   "tips_lt": [
    "Saldesni obuoliai reikalauja mažiau cukraus.",
-   "Tinka ir su grietinėle ar jogurtu."
-  ]
+   "Tinka ir su augaliniu jogurtu."
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  },
  {
   "id": "pomidoru-agurku-salotos",
@@ -5455,14 +5660,17 @@
   "tips_lt": [
    "Salotas pasūdykite prieš pat patiekdami, kad neišleistų per daug sulčių.",
    "Rinkitės sunokusius pomidorus."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true,
+  "season": "vasara"
  },
  {
   "id": "virti-kiausiniai-su-agurkais",
   "name_lt": "Virti kiaušiniai su raugintais agurkais",
   "meal": "snack",
   "servings": 4,
-  "prep_minutes": 15,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "kiausiniai",
@@ -5518,14 +5726,19 @@
   "tips_lt": [
    "Šviežiems kiaušiniams lupti sunkiau – senesni lengviau lupasi.",
    "Per ilgai virti kiaušiniai tampa guminiai."
-  ]
+  ],
+  "may_contain": [
+   "mustard"
+  ],
+  "allergens_verified": false,
+  "check_label": true
  },
  {
   "id": "silkes-uzkandis",
   "name_lt": "Silkių užkandis su svogūnais",
   "meal": "snack",
   "servings": 4,
-  "prep_minutes": 35,
+  "prep_minutes": 25,
   "ingredients": [
    {
     "ingredient_id": "silkiu-file",
@@ -5588,14 +5801,20 @@
   "tips_lt": [
    "Silkė skanesnė, kai pastovi kelias valandas.",
    "Laikykite šaldytuve uždengtą ir suvartokite per 2–3 dienas."
-  ]
+  ],
+  "may_contain": [
+   "mustard",
+   "soy"
+  ],
+  "allergens_verified": false,
+  "check_label": true
  },
  {
   "id": "kepti-avinzirniai",
   "name_lt": "Kepti avinžirniai",
   "meal": "snack",
   "servings": 4,
-  "prep_minutes": 35,
+  "prep_minutes": 5,
   "ingredients": [
    {
     "ingredient_id": "avinzirniai",
@@ -5629,7 +5848,7 @@
    }
   ],
   "steps_lt": [
-   "Įjunkite orkaitę 200 °C. Skardą išklokite kepimo popieriumi.",
+   "Orkaitę įkaitinkite iki 200 °C. Skardą išklokite kepimo popieriumi.",
    "Avinžirnius nusunkite ir gerai nusausinkite popieriniu rankšluosčiu – kuo sausesni, tuo traškesni.",
    "Dubenyje sumaišykite avinžirnius su aliejumi, paprika, sutrintu česnaku, druska ir pipirais.",
    "Išberkite ant skardos vienu sluoksniu.",
@@ -5656,6 +5875,8 @@
   "tips_lt": [
    "Laikykite neuždarytame inde, kad liktų traškūs.",
    "Skanu pabarsčius ir kitais prieskoniais."
-  ]
+  ],
+  "may_contain": [],
+  "allergens_verified": true
  }
 ]

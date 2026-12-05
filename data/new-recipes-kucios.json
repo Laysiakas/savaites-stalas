@@ -1,0 +1,615 @@
+[
+ {
+  "id": "aguonu-pienas",
+  "name_lt": "Aguonų pienas",
+  "meal": "snack",
+  "servings": 4,
+  "prep_minutes": 25,
+  "ingredients": [
+   {
+    "ingredient_id": "aguonos",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cukrus",
+    "qty": 40,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Aguonas užpilkite 300 ml verdančio vandens, uždenkite ir palikite 30 minučių, kad suminkštėtų.",
+   "Aguonas nusunkite per smulkų sietelį. Vandens, kuriame mirko, neišpilkite – jo dar prireiks.",
+   "Aguonas smulkiai sugrūskite grūstuve arba sumalkite blenderiu su 100 ml to paties vandens. Kuo smulkiau sutrinsite, tuo baltesnis ir skanesnis bus pienas.",
+   "Trintas aguonas sudėkite į puodą, supilkite 600 ml šilto vandens ir įberkite cukraus. Maišykite, kol cukrus visiškai ištirps.",
+   "Masę perkoškite per marlę ar plonu audiniu išklotą sietelį, gerai išspauskite. Likusias aguonų tyrę dar kartą užpilkite šaukštu šilto vandens ir išspauskite.",
+   "Aguonų pieną atvėsinkite šaldytuve bent valandą.",
+   "Prieš patiekdami išmaišykite ir paragaukite – jei norite saldesnio, įmaišykite dar šiek tiek cukraus. Patiekite su kūčiukais."
+  ],
+  "tags": [
+   "vegetarian",
+   "vegan"
+  ],
+  "allergens": [],
+  "kcal": 170,
+  "protein_g": 4,
+  "total_minutes": 55,
+  "cook_minutes": 0,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Grūstuvė arba blenderis",
+   "Sietelis",
+   "Marlė"
+  ],
+  "tips_lt": [
+   "Aguonų pienas skanesnis, kai pastovi šaltai kelias valandas.",
+   "Laikykite uždengtą šaldytuve ir suvartokite per 2 dienas."
+  ],
+  "may_contain": [],
+  "allergens_verified": true,
+  "occasion": [
+   "kucios"
+  ]
+ },
+ {
+  "id": "silke-su-morkomis",
+  "name_lt": "Silkė su morkomis ir svogūnais",
+  "meal": "lunch",
+  "servings": 4,
+  "prep_minutes": 25,
+  "ingredients": [
+   {
+    "ingredient_id": "silkiu-file",
+    "qty": 420,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "morkos",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "svogunai",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 60,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "actas",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "cukrus",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 2,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "lauro-lapai",
+    "qty": 2,
+    "unit": "vnt"
+   }
+  ],
+  "steps_lt": [
+   "Jei silkė labai sūri, pamirkykite filė šaltame vandenyje 1–2 valandas, tada nusausinkite popieriniu rankšluosčiu.",
+   "Silkę supjaustykite 2–3 cm gabalėliais.",
+   "Svogūnus supjaustykite plonais pusžiedžiais, morkas sutarkuokite stambia tarka.",
+   "Keptuvėje įkaitinkite aliejų, 5 minutes pakepinkite svogūnus, kol taps permatomi, bet nesuruduos.",
+   "Sudėkite morkas, lauro lapus, pipirus, druską ir troškinkite uždengę 8–10 minučių, kol morkos suminkštės.",
+   "Įpilkite acto, suberkite cukrų, išmaišykite ir troškinkite dar 2 minutes. Lauro lapus išimkite, daržoves visiškai atvėsinkite.",
+   "Į stiklinį indą sluoksniais dėkite silkę ir daržoves – pradėkite nuo daržovių ir jomis baikite.",
+   "Uždenkite ir palaikykite šaldytuve bent 6 valandas, geriausia per naktį."
+  ],
+  "tags": [
+   "contains_fish"
+  ],
+  "allergens": [
+   "fish"
+  ],
+  "kcal": 395,
+  "protein_g": 19,
+  "total_minutes": 60,
+  "cook_minutes": 15,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Keptuvė",
+   "Stiklinis indas"
+  ],
+  "tips_lt": [
+   "Paruoškite dieną prieš Kūčias – silkė prisigers daržovių skonio.",
+   "Laikykite šaldytuve iki 3 dienų."
+  ],
+  "may_contain": [
+   "mustard"
+  ],
+  "allergens_verified": true,
+  "occasion": [
+   "kucios"
+  ]
+ },
+ {
+  "id": "kuciu-grybai-su-svogunais",
+  "name_lt": "Kūčių grybai su svogūnais",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 20,
+  "ingredients": [
+   {
+    "ingredient_id": "dziovinti-baravykai",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pievagrybiai",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "svogunai",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 50,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 4,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "krapai",
+    "qty": 5,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Džiovintus baravykus nuplaukite ir užpilkite 500 ml karšto vandens. Palikite brinkti bent 2 valandas.",
+   "Išbrinkusius grybus išimkite, vandenį nupilkite per marlę ar popierinį filtrą, kad nusestų smėlis, ir pasilikite.",
+   "Baravykus smulkiai supjaustykite ir virkite jų vandenyje 20 minučių, kol suminkštės.",
+   "Pievagrybius nuvalykite ir supjaustykite griežinėliais, svogūnus – pusžiedžiais.",
+   "Keptuvėje įkaitinkite pusę aliejaus ir pakepinkite svogūnus iki auksinės spalvos, apie 8 minutes.",
+   "Į kitą keptuvę su likusiu aliejumi sudėkite pievagrybius ir kepkite, kol išgaruos skystis ir apskrus.",
+   "Sumaišykite viską: baravykus su šiek tiek jų sultinio, pievagrybius ir svogūnus. Pasūdykite, pabarstykite pipirais ir troškinkite 10 minučių.",
+   "Patiekite šiltus, pabarstę smulkintais krapais."
+  ],
+  "tags": [
+   "vegetarian",
+   "vegan"
+  ],
+  "allergens": [],
+  "kcal": 185,
+  "protein_g": 8,
+  "total_minutes": 150,
+  "cook_minutes": 30,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas",
+   "Dvi keptuvės"
+  ],
+  "tips_lt": [
+   "Baravykų vandenį galima įpilti į barščius – gausite stipresnį grybų skonį.",
+   "Kūčių grybai skanūs ir šalti, todėl galima pagaminti dieną anksčiau."
+  ],
+  "may_contain": [],
+  "allergens_verified": true,
+  "occasion": [
+   "kucios"
+  ]
+ },
+ {
+  "id": "kuciu-vinegretas",
+  "name_lt": "Vinegretas (burokėlių salotos)",
+  "meal": "lunch",
+  "servings": 4,
+  "prep_minutes": 25,
+  "ingredients": [
+   {
+    "ingredient_id": "burokeliai",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "bulves",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "morkos",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "rauginti-agurkai",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "rauginti-kopustai",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "svogunai",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 50,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 2,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Burokėlius, bulves ir morkas nuplaukite ir virkite nenulupę atskirai, kol lengvai pervers peilis: burokėlius apie 45 minutes, bulves ir morkas 20–25 minutes.",
+   "Daržoves atvėsinkite ir nulupkite.",
+   "Burokėlius, bulves, morkas ir rūgštų agurką supjaustykite maždaug 1 cm kubeliais.",
+   "Svogūną supjaustykite labai smulkiai, rauginti kopūstai, jei ilgi, susmulkinkite.",
+   "Burokėlių kubelius atskirai apšlakstykite 1 šaukštu aliejaus ir išmaišykite – tada kitos daržovės nesidažys raudonai.",
+   "Viską sudėkite į dubenį, įberkite druskos ir pipirų, supilkite likusį aliejų ir atsargiai išmaišykite.",
+   "Prieš patiekiant palaikykite šaldytuve bent pusvalandį."
+  ],
+  "tags": [
+   "vegetarian",
+   "vegan"
+  ],
+  "allergens": [],
+  "kcal": 235,
+  "protein_g": 4,
+  "total_minutes": 90,
+  "cook_minutes": 40,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas",
+   "Peilis ir lenta"
+  ],
+  "tips_lt": [
+   "Jei turite laiko, burokėlius ir bulves išvirkite iš vakaro.",
+   "Jei kopūstai labai rūgštūs, prieš dedant lengvai nuspauskite."
+  ],
+  "may_contain": [],
+  "allergens_verified": true,
+  "occasion": [
+   "kucios"
+  ]
+ },
+ {
+  "id": "raugintu-kopustu-salotos",
+  "name_lt": "Raugintų kopūstų salotos su morkomis",
+  "meal": "snack",
+  "servings": 4,
+  "prep_minutes": 10,
+  "ingredients": [
+   {
+    "ingredient_id": "rauginti-kopustai",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "morkos",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "svogunai",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 40,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "cukrus",
+    "qty": 10,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Raugintus kopūstus lengvai nuspauskite. Jei jie labai rūgštūs, trumpai nuplaukite šaltu vandeniu ir vėl nuspauskite.",
+   "Morkas sutarkuokite stambia tarka, svogūną supjaustykite plonais pusžiedžiais.",
+   "Viską sudėkite į dubenį, suberkite cukrų ir gerai pamaišykite rankomis, kad kopūstai šiek tiek suminkštėtų.",
+   "Supilkite aliejų, dar kartą išmaišykite ir paragaukite – jei reikia, įberkite žiupsnelį cukraus.",
+   "Prieš patiekdami palaikykite šaldytuve 15–20 minučių."
+  ],
+  "tags": [
+   "vegetarian",
+   "vegan"
+  ],
+  "allergens": [],
+  "kcal": 130,
+  "protein_g": 2,
+  "total_minutes": 25,
+  "cook_minutes": 0,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Dubuo",
+   "Tarka"
+  ],
+  "tips_lt": [
+   "Raugintų kopūstų salotas galima papuošti saują spanguolių.",
+   "Kopūstai jau sūrūs, todėl druskos nereikia."
+  ],
+  "may_contain": [],
+  "allergens_verified": true,
+  "occasion": [
+   "kucios"
+  ]
+ },
+ {
+  "id": "spanguoliu-kisielius",
+  "name_lt": "Spanguolių kisielius",
+  "meal": "snack",
+  "servings": 4,
+  "prep_minutes": 15,
+  "ingredients": [
+   {
+    "ingredient_id": "spanguoles",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cukrus",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "bulviu-krakmolas",
+    "qty": 45,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Spanguoles užpilkite 800 ml vandens, užvirinkite ir virkite 5 minutes, kol uogos sutrūks.",
+   "Uogas su skysčiu sutrinkite šaukštu ar trintuvu ir perkoškite per sietelį. Išspaudas išmeskite arba palikite kompotui.",
+   "Sultinį vėl užvirinkite, suberkite cukrų ir pamaišykite, kol ištirps.",
+   "Krakmolą išmaišykite su 100 ml šalto vandens, kad neliktų gumuliukų.",
+   "Į verdantį sultinį plona srovele pilkite krakmolo skystį ir nuolat maišykite.",
+   "Kai kisielius pirmą kartą burbtelės ir sutirštės, nukelkite nuo ugnies.",
+   "Supilstykite į stiklines ar dubenėlius, kad nesusidarytų plėvelė, pabarstykite šiek tiek cukraus. Atvėsinkite."
+  ],
+  "tags": [
+   "vegetarian",
+   "vegan"
+  ],
+  "allergens": [],
+  "kcal": 175,
+  "protein_g": 0,
+  "total_minutes": 35,
+  "cook_minutes": 10,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas",
+   "Sietelis"
+  ],
+  "tips_lt": [
+   "Mėgstantys tirštesnį kisielių gali dėti 55 g krakmolo.",
+   "Šaldytas spanguoles galima virti neišlydytas."
+  ],
+  "may_contain": [],
+  "allergens_verified": true,
+  "occasion": [
+   "kucios"
+  ]
+ },
+ {
+  "id": "dziovintu-vaisiu-kompotas",
+  "name_lt": "Džiovintų vaisių kompotas",
+  "meal": "snack",
+  "servings": 4,
+  "prep_minutes": 10,
+  "ingredients": [
+   {
+    "ingredient_id": "dziovinti-vaisiai",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "razinos",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cukrus",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cinamonas",
+    "qty": 2,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Džiovintus vaisius ir razinas gerai nuplaukite karštu vandeniu.",
+   "Sudėkite į puodą, užpilkite 1,5 litro šalto vandens ir palikite pamirkti pusvalandį.",
+   "Užvirinkite, sumažinkite ugnį ir virkite 20–25 minutes, kol vaisiai suminkštės.",
+   "Įberkite cukraus ir cinamono, išmaišykite ir virkite dar 3 minutes.",
+   "Puodą nukelkite nuo ugnies, uždenkite ir palikite bent 2 valandoms, kad kompotas prisigertų skonio.",
+   "Patiekite kambario temperatūros arba atšaldytą, kartu su vaisiais."
+  ],
+  "tags": [
+   "vegetarian",
+   "vegan"
+  ],
+  "allergens": [],
+  "kcal": 190,
+  "protein_g": 1,
+  "total_minutes": 60,
+  "cook_minutes": 30,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas"
+  ],
+  "tips_lt": [
+   "Džiovinti vaisiai gali turėti sieros dioksido (sulfitų) – patikrinkite etiketę, jei esate jautrūs.",
+   "Kompotas dar skanesnis kitą dieną."
+  ],
+  "may_contain": [],
+  "allergens_verified": true,
+  "occasion": [
+   "kucios"
+  ]
+ },
+ {
+  "id": "kuciu-barsciai-su-ausytemis",
+  "name_lt": "Barščiai su grybų ausytėmis",
+  "meal": "lunch",
+  "servings": 4,
+  "prep_minutes": 60,
+  "ingredients": [
+   {
+    "ingredient_id": "burokeliai",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "morkos",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "svogunai",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "dziovinti-baravykai",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "kvietiniai-miltai",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 40,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "cesnakai",
+    "qty": 2,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "citrina",
+    "qty": 1,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "cukrus",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "lauro-lapai",
+    "qty": 2,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 6,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 2,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Džiovintus grybus užpilkite 300 ml karšto vandens ir palikite brinkti bent valandą. Vandenį perkoškite ir pasilikite.",
+   "Burokėlius nulupkite ir sutarkuokite, morką supjaustykite juostelėmis, 90 g svogūno – kubeliais.",
+   "Puode užvirinkite 1,5 litro vandens, sudėkite burokėlius, morką, svogūną, lauro lapus ir grybų vandenį. Virkite 30 minučių.",
+   "Įdarui: išbrinkusius grybus smulkiai pjaustykite, likusį svogūną supjaustykite smulkiai ir abu pakepinkite keptuvėje su šaukštu aliejaus 10 minučių. Pasūdykite ir įberkite pipirų.",
+   "Tešlai: sumaišykite miltus, 80 ml drungno vandens, šaukštą aliejaus ir žiupsnelį druskos. Minkykite 5 minutes, uždenkite ir palikite 20 minučių.",
+   "Tešlą plonai iškočiokite, išspauskite maždaug 4 cm skritulius. Ant kiekvieno dėkite pusę arbatinio šaukštelio įdaro, perlenkite ir gerai suspauskite kraštus, o abu galiukus sulipdykite, kad susidarytų ausytė.",
+   "Barščius pasūdykite, įspauskite česnaką, išspauskite citrinos sulčių ir įberkite cukraus. Palaikykite užvirusius 5 minutes ir nukelkite.",
+   "Ausytes virkite pasūdytame verdančiame vandenyje 4–5 minutes, kol iškils į paviršių. Išimkite kiaurasamčiu ir dėkite į barščius."
+  ],
+  "tags": [
+   "vegetarian",
+   "vegan"
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "kcal": 335,
+  "protein_g": 9,
+  "total_minutes": 110,
+  "cook_minutes": 45,
+  "difficulty_lt": "Sudėtinga",
+  "tools_lt": [
+   "Dideli puodai",
+   "Kočėlas",
+   "Keptuvė"
+  ],
+  "tips_lt": [
+   "Ausytes galima išvirti iš anksto, užšaldyti ir virti tiesiai iš šaldiklio.",
+   "Burokėlių sultis rūgštinkite citrina, kad barščiai išliktų raudoni."
+  ],
+  "may_contain": [],
+  "allergens_verified": true,
+  "occasion": [
+   "kucios"
+  ]
+ },
+ {
+  "id": "naminiai-kuciukai",
+  "occasion": [
+   "kucios"
+  ]
+ },
+ {
+  "id": "silkes-uzkandis",
+  "occasion": [
+   "kucios"
+  ]
+ },
+ {
+  "id": "silke-pataluose",
+  "occasion": [
+   "kucios"
+  ]
+ },
+ {
+  "id": "kepta-zuvis-su-bulvemis",
+  "occasion": [
+   "kucios"
+  ]
+ }
+]

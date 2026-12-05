@@ -73,11 +73,11 @@
  },
  "sumaustiniai-su-suriu": {
   "file": "img/recipes/sumaustiniai-su-suriu.webp",
-  "author": "Jerem43",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:BK_Ham_and_Cheese_Sandwich.JPG",
-  "generated": false
+  "author": "Savaitės stalas",
+  "license": "Sukurta Savaitės stalas",
+  "license_url": "",
+  "source_url": "",
+  "generated": true
  },
  "varskeciai": {
   "file": "img/recipes/varskeciai.webp",
@@ -97,10 +97,10 @@
  },
  "balti-barsciai": {
   "file": "img/recipes/balti-barsciai.webp",
-  "author": "liz west from Boxborough, MA",
-  "license": "CC BY 2.0",
-  "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Borscht_served.jpg",
+  "author": "Off-shell",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Green_borscht_spinach.jpg",
   "generated": false
  },
  "burokeliu-sriuba": {
@@ -137,10 +137,10 @@
  },
  "koldunai": {
   "file": "img/recipes/koldunai.webp",
-  "author": "Bearas",
+  "author": "Валентина Тимків",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Kold%C5%ABnai_su_m%C4%97lyn%C4%97mis_(Lithuanian_dumplings_with_blueberries).jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:20._varenyky_with_cheese_-_add_butter.jpg",
   "generated": false
  },
  "kopustu-sriuba": {
@@ -185,10 +185,10 @@
  },
  "virtiniai-su-varskes": {
   "file": "img/recipes/virtiniai-su-varskes.webp",
-  "author": "Хомелка",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Kold%C5%ABnai.JPG",
+  "author": "DemieK07",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Varenyky_with_Potatoes_-_2026_-01.jpg",
   "generated": false
  },
  "vistienos-sriuba": {
@@ -369,18 +369,18 @@
  },
  "grikiu-kose-su-obuoliais": {
   "file": "img/recipes/grikiu-kose-su-obuoliais.webp",
-  "author": "Laitr Keiows",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:%D0%93%D1%80%D0%B5%D1%87%D0%BD%D0%B5%D0%B2%D0%B0%D1%8F_%D0%BA%D0%B0%D1%88%D0%B0.jpg",
+  "author": "Samurai2593",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%88%D0%B0_%D1%96%D0%B7_%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D0%BE%D1%97_%D0%B3%D1%80%D0%B5%D1%87%D0%BA%D0%B8.jpg",
   "generated": false
  },
  "rugine-duona-su-avokadu": {
   "file": "img/recipes/rugine-duona-su-avokadu.webp",
-  "author": "Pequeño mar",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Avocado_toast.jpg",
+  "author": "Andy Li",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Smashed_Avocado_on_Sourdough_Toast_with_Chai_Latte_-_M%26S_cafe_2023-08-08.jpg",
   "generated": false
  },
  "bulviniai-blynai-be-pieno": {
@@ -393,10 +393,10 @@
  },
  "sumustiniai-su-humusu": {
   "file": "img/recipes/sumustiniai-su-humusu.webp",
-  "author": "Andy Li",
-  "license": "CC0",
-  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Ham_%26_cheese_toasted_sandwich_-_Potatoast_2026-05-02.jpg",
+  "author": "FakirNL",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Panini_hummus_and_vegetables_at_Down_The_Rabbit_Hole_2018.jpg",
   "generated": false
  },
  "kiausiniene-su-darzovemis": {
@@ -441,35 +441,35 @@
  },
  "burokeliu-sriuba-be-grietines": {
   "file": "img/recipes/burokeliu-sriuba-be-grietines.webp",
-  "author": "liz west from Boxborough, MA",
-  "license": "CC BY 2.0",
-  "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Borscht_served.jpg",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Red_borscht,_Rostov-on-Don,_Russia.jpg",
   "generated": false
  },
  "kopustu-trosinys": {
   "file": "img/recipes/kopustu-trosinys.webp",
+  "author": "Silar",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:02022_0015_La_soupe_aux_choux.jpg",
+  "generated": false
+ },
+ "darzoviu-plovas": {
+  "file": "img/recipes/darzoviu-plovas.webp",
+  "author": "naviniea",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jambalaya_-_naviniea.jpg",
+  "generated": false
+ },
+ "lesiai-su-ryziais": {
+  "file": "img/recipes/lesiai-su-ryziais.webp",
   "author": "Savaitės stalas",
   "license": "Sukurta Savaitės stalas",
   "license_url": "",
   "source_url": "",
   "generated": true
- },
- "darzoviu-plovas": {
-  "file": "img/recipes/darzoviu-plovas.webp",
-  "author": "Oksana Makarenko (UA-Lora)",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Crimean_Tatar_Pilaf_by_Tash_restaurant.jpg",
-  "generated": false
- },
- "lesiai-su-ryziais": {
-  "file": "img/recipes/lesiai-su-ryziais.webp",
-  "author": "Fouzia's Catering Services",
-  "license": "CC BY 4.0",
-  "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Vegetarian_rice_and_mixed_fresh_vegetables_dish.jpg",
-  "generated": false
  },
  "kepta-zuvis-su-bulvemis": {
   "file": "img/recipes/kepta-zuvis-su-bulvemis.webp",
@@ -681,11 +681,11 @@
  },
  "darzoviu-apkepas-su-grietine": {
   "file": "img/recipes/darzoviu-apkepas-su-grietine.webp",
-  "author": "Savaitės stalas",
-  "license": "Sukurta Savaitės stalas",
-  "license_url": "",
-  "source_url": "",
-  "generated": true
+  "author": "Stuart Spivack",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Kugel.jpg",
+  "generated": false
  },
  "bulviu-plokstainis": {
   "file": "img/recipes/bulviu-plokstainis.webp",
@@ -761,10 +761,10 @@
  },
  "bulviu-kukuliai-su-suriu": {
   "file": "img/recipes/bulviu-kukuliai-su-suriu.webp",
-  "author": "Ocdp",
-  "license": "CC0",
-  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Potato_croquettes_001.jpg",
+  "author": "Photo made by Daniel Spils and uploaded to flickr.com",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Potato_pancakes.jpg",
   "generated": false
  },
  "blyneliai-su-mesa": {
@@ -793,10 +793,10 @@
  },
  "lesiu-troskinys-su-ryziais": {
   "file": "img/recipes/lesiu-troskinys-su-ryziais.webp",
-  "author": "Fouzia's Catering Services",
-  "license": "CC BY 4.0",
-  "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Vegetarian_rice_and_mixed_fresh_vegetables_dish.jpg",
+  "author": "Yummy O Yummy",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Dal_Palak_Spinach_and_lentil_curry_(15914333462).jpg",
   "generated": false
  },
  "vistienos-krutinele-orkaiteje": {
@@ -993,10 +993,10 @@
  },
  "bulviu-kroketai": {
   "file": "img/recipes/bulviu-kroketai.webp",
-  "author": "Ocdp",
-  "license": "CC0",
-  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Potato_croquettes_001.jpg",
+  "author": "Bearas",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bulviniai_blynai-Lithuania.JPG",
   "generated": false
  },
  "grikiu-kotletai-su-morkomis": {
@@ -1073,10 +1073,10 @@
  },
  "ryziai-su-darzovemis-ir-suriu": {
   "file": "img/recipes/ryziai-su-darzovemis-ir-suriu.webp",
-  "author": "Craig Murphy",
-  "license": "CC BY 2.0",
-  "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Chicken_jambalaya_-_2010.jpg",
+  "author": "Tofu fighting",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Egg_Fried_Rice_from_a_Chinese_Home.jpg",
   "generated": false
  },
  "saksuka": {
@@ -1353,10 +1353,10 @@
  },
  "kiniski-makaronai-su-darzovemis": {
   "file": "img/recipes/kiniski-makaronai-su-darzovemis.webp",
-  "author": "Daderot",
+  "author": "Dennis Sylvester Hurd",
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Lamb_and_noodles_with_vegetables_-_Massachusetts.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_stir_fry_noodles.jpg",
   "generated": false
  },
  "cili-con-carne": {
@@ -1553,10 +1553,10 @@
  },
  "virtiniai-su-bulvemis-ir-sonine": {
   "file": "img/recipes/virtiniai-su-bulvemis-ir-sonine.webp",
-  "author": "Bearas",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Kold%C5%ABnai_su_m%C4%97lyn%C4%97mis_(Lithuanian_dumplings_with_blueberries).jpg",
+  "author": "File:Pierogi 07-01.JPG: Piotrus\nFile:Pierogarnia Stary Młyn9.jpg: Kinga1989\nderivative work (merge): SpiderMum",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pierogi_01.jpg",
   "generated": false
  },
  "siupinys-su-kiauliena": {
@@ -1585,11 +1585,11 @@
  },
  "sumustiniai-su-varskes-avokadu-uztepele": {
   "file": "img/recipes/sumustiniai-su-varskes-avokadu-uztepele.webp",
-  "author": "Savaitės stalas",
-  "license": "Sukurta Savaitės stalas",
-  "license_url": "",
-  "source_url": "",
-  "generated": true
+  "author": "Jami430",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Avocado_toast_with_sesame_seeds.jpg",
+  "generated": false
  },
  "lietiniai-su-kiausiniu-ir-lasisa": {
   "file": "img/recipes/lietiniai-su-kiausiniu-ir-lasisa.webp",
@@ -1729,18 +1729,18 @@
  },
  "paprasta-perliniu-kruopu-sriuba": {
   "file": "img/recipes/paprasta-perliniu-kruopu-sriuba.webp",
-  "author": "Savaitės stalas",
-  "license": "Sukurta Savaitės stalas",
-  "license_url": "",
-  "source_url": "",
-  "generated": true
+  "author": "Alpha from Melbourne, Australia",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Aunt_Lay_Leong%27s_Barley,_Gingko,_Beancurd_Sheet_Dessert_Soup_(3978777779).jpg",
+  "generated": false
  },
  "brokoliu-ir-surio-sriuba": {
   "file": "img/recipes/brokoliu-ir-surio-sriuba.webp",
-  "author": "John Ong from Chicago, U.S.A.",
+  "author": "regan76",
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Broccoli_cheese_soup_1.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Broccoli_cheese_soup_in_a_cup.jpg",
   "generated": false
  },
  "bulviene-su-desrelemis": {
@@ -1921,10 +1921,10 @@
  },
  "karstieji-sumustiniai-su-cukinijomis": {
   "file": "img/recipes/karstieji-sumustiniai-su-cukinijomis.webp",
-  "author": "transcendancing",
-  "license": "CC BY-SA 2.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Toasted_Ham_Cheese_and_Mayo_Sandwiches._Leftover_Christmas_ham_for_the_win!_(31936313590).jpg",
+  "author": "Tamorlan",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Sand._Mixto_-_Extra_queso.jpg",
   "generated": false
  },
  "brokoliu-ir-surio-keksiukai": {
@@ -2009,10 +2009,10 @@
  },
  "sumustiniai-su-tunu-ir-agurku": {
   "file": "img/recipes/sumustiniai-su-tunu-ir-agurku.webp",
-  "author": "Jerem43",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:BK_Ham_and_Cheese_Sandwich.JPG",
+  "author": "Peachyeung316",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ham_and_cheese_sandwich_with_salad.jpg",
   "generated": false
  },
  "fetos-salotos-su-pomidorais-ir-agurkais": {
@@ -2025,11 +2025,11 @@
  },
  "sumustiniai-su-kreminiu-suriu-ir-ridikeliais": {
   "file": "img/recipes/sumustiniai-su-kreminiu-suriu-ir-ridikeliais.webp",
-  "author": "Andy Li",
-  "license": "CC0",
-  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Ham_%26_cheese_toasted_sandwich_-_Potatoast_2026-05-02.jpg",
-  "generated": false
+  "author": "Savaitės stalas",
+  "license": "Sukurta Savaitės stalas",
+  "license_url": "",
+  "source_url": "",
+  "generated": true
  },
  "varske-su-bananu-ir-kakava": {
   "file": "img/recipes/varske-su-bananu-ir-kakava.webp",
@@ -2057,10 +2057,10 @@
  },
  "moliugu-ir-pupeliu-sriuba": {
   "file": "img/recipes/moliugu-ir-pupeliu-sriuba.webp",
-  "author": "Eric Polk",
+  "author": "MOs810",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Andersens_Pea_Soup.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pumpkin_soup_preparation.jpg",
   "generated": false
  },
  "lasisos-sriuba-su-bulvemis-ir-krapais": {
@@ -2129,10 +2129,10 @@
  },
  "cukiniju-kamuoliukai-orkaiteje": {
   "file": "img/recipes/cukiniju-kamuoliukai-orkaiteje.webp",
-  "author": "Ocdp",
-  "license": "CC0",
-  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-  "source_url": "https://commons.wikimedia.org/wiki/File:Potato_croquettes_001.jpg",
+  "author": "William Neuheisel from DC, US",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Zucchini_Fritters_-_Lunch_at_Yanyali_Fehmi_Lokantasi_(6421047753).jpg",
   "generated": false
  },
  "greitai-marinuoti-ridikeliai": {
@@ -2230,5 +2230,265 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0",
   "source_url": "https://commons.wikimedia.org/wiki/File:Slice_of_apple_pie.jpg",
   "generated": false
+ },
+ "vistienos-gabaliukai-su-ryziais-ir-paprikomis": {
+  "file": "img/recipes/vistienos-gabaliukai-su-ryziais-ir-paprikomis.webp",
+  "author": "Craig Murphy",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Chicken_jambalaya_-_2010.jpg",
+  "generated": false,
+  "stand_in_for": "vistiena-su-ryziais-ir-darzovemis",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "kepta-lasisa-su-bulvemis-ir-krapais": {
+  "file": "img/recipes/kepta-lasisa-su-bulvemis-ir-krapais.webp",
+  "author": "Famartin",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:2022-01-29_20_53_20_Blackened_Cajun_Salmon_(6_oz._blackened_and_grilled_salmon_fillet_with_garlic_mashed_potatoes_and_steamed_broccoli)_at_the_Applebee%27s_in_Fair_Lakes,_Fairfax_County,_Virginia.jpg",
+  "generated": false,
+  "stand_in_for": "kepta-lasisa-su-citrina",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "kiaulienos-farso-ir-kopustu-trosinys": {
+  "file": "img/recipes/kiaulienos-farso-ir-kopustu-trosinys.webp",
+  "author": "Savaitės stalas",
+  "license": "Sukurta Savaitės stalas",
+  "license_url": "",
+  "source_url": "",
+  "generated": true,
+  "stand_in_for": "troskinti-kopustai-su-kiauliena",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "vistienos-kepeneles-su-obuoliais-ir-grikiais": {
+  "file": "img/recipes/vistienos-kepeneles-su-obuoliais-ir-grikiais.webp",
+  "author": "Savaitės stalas",
+  "license": "Sukurta Savaitės stalas",
+  "license_url": "",
+  "source_url": "",
+  "generated": true,
+  "stand_in_for": "vistienos-kepeneles-sojos-padaze",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "darzovinis-omletas-su-kepta-bulve": {
+  "file": "img/recipes/darzovinis-omletas-su-kepta-bulve.webp",
+  "author": "Chammy17",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Scrambled_egg_on_plate.jpg",
+  "generated": false,
+  "stand_in_for": "kiausiniene-su-bulvemis",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "tuno-ir-bulviu-salotos-su-kiausiniais": {
+  "file": "img/recipes/tuno-ir-bulviu-salotos-su-kiausiniais.webp",
+  "author": "Amin",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Soft-boiled-egg.jpg",
+  "generated": false,
+  "stand_in_for": "virti-kiausiniai-su-agurkais",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "vistienos-kukuliai-pomidoru-padaze-su-ryziais": {
+  "file": "img/recipes/vistienos-kukuliai-pomidoru-padaze-su-ryziais.webp",
+  "author": "jeffreyw",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Spaghetti_and_meatballs_1.jpg",
+  "generated": false,
+  "stand_in_for": "kiaulienos-kukuliai-pomidoriniame-padaze",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "jautienos-farso-ir-pupeliu-cili": {
+  "file": "img/recipes/jautienos-farso-ir-pupeliu-cili.webp",
+  "author": "Carstor",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bowl_of_chili.jpg",
+  "generated": false,
+  "stand_in_for": "cili-con-carne",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "zuvies-file-su-cukinijomis-ir-pomidorais": {
+  "file": "img/recipes/zuvies-file-su-cukinijomis-ir-pomidorais.webp",
+  "author": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ling_Cod_with_Baked_Potato_(15988408872).jpg",
+  "generated": false,
+  "stand_in_for": "menke-su-darzovemis-orkaiteje",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "vistiena-su-brokoliais-ir-imbieru": {
+  "file": "img/recipes/vistiena-su-brokoliais-ir-imbieru.webp",
+  "author": "Fouzia's Catering Services",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Vegetarian_rice_and_mixed_fresh_vegetables_dish.jpg",
+  "generated": false,
+  "stand_in_for": "teriyaki-vistiena-su-ryziais-ir-brokoliais",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "kiaulienos-farso-papleteliai-su-keptomis-bulvemis": {
+  "file": "img/recipes/kiaulienos-farso-papleteliai-su-keptomis-bulvemis.webp",
+  "author": "Simon Law from Montréal, QC, Canada",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wiener_schnitzel_(509235837).jpg",
+  "generated": false,
+  "stand_in_for": "mokykliniai-kiaulienos-sniceliai",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "kiausiniene-su-pomidorais-ir-svogunu-laiskais": {
+  "file": "img/recipes/kiausiniene-su-pomidorais-ir-svogunu-laiskais.webp",
+  "author": "OmegaFallon",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Scrambled_eggs_with_basil.jpg",
+  "generated": false,
+  "stand_in_for": "kiausiniene-su-darzovemis",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "omletas-su-spinatais-ir-avokadu": {
+  "file": "img/recipes/omletas-su-spinatais-ir-avokadu.webp",
+  "author": "Renee Comet (photographer)",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source_url": "https://commons.wikimedia.org/wiki/File:FoodOmelete.jpg",
+  "generated": false,
+  "stand_in_for": "omletas",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "ryziu-kose-su-kokosu-pienu-ir-bananais": {
+  "file": "img/recipes/ryziu-kose-su-kokosu-pienu-ir-bananais.webp",
+  "author": "Savaitės stalas",
+  "license": "Sukurta Savaitės stalas",
+  "license_url": "",
+  "source_url": "",
+  "generated": true,
+  "stand_in_for": "ryzine-kose-su-uogomis",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "grikiu-kose-su-kokosu-pienu-ir-uogomis": {
+  "file": "img/recipes/grikiu-kose-su-kokosu-pienu-ir-uogomis.webp",
+  "author": "Samurai2593",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%88%D0%B0_%D1%96%D0%B7_%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D0%BE%D1%97_%D0%B3%D1%80%D0%B5%D1%87%D0%BA%D0%B8.jpg",
+  "generated": false,
+  "stand_in_for": "grikiu-kose-su-obuoliais",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "bananu-ir-kiausiniu-blyneliai-su-uogomis": {
+  "file": "img/recipes/bananu-ir-kiausiniu-blyneliai-su-uogomis.webp",
+  "author": "Mae Mu",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg",
+  "generated": false,
+  "stand_in_for": "blynai-su-bananais-ir-avizomis",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "virti-kiausiniai-su-avokadu-ir-pomidorais": {
+  "file": "img/recipes/virti-kiausiniai-su-avokadu-ir-pomidorais.webp",
+  "author": "Andy Li",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Smashed_Avocado_on_Sourdough_Toast_with_Chai_Latte_-_M%26S_cafe_2023-08-08.jpg",
+  "generated": false,
+  "stand_in_for": "rugine-duona-su-avokadu",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "avinzirniu-ir-moliugu-trosinys-su-ryziais": {
+  "file": "img/recipes/avinzirniu-ir-moliugu-trosinys-su-ryziais.webp",
+  "author": "Savaitės stalas",
+  "license": "Sukurta Savaitės stalas",
+  "license_url": "",
+  "source_url": "",
+  "generated": true,
+  "stand_in_for": "avinzirniu-karis-su-spinatais-ir-kokosu-pienu",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "kepti-ryziai-su-darzovemis-ir-sojos-padazu": {
+  "file": "img/recipes/kepti-ryziai-su-darzovemis-ir-sojos-padazu.webp",
+  "author": "naviniea",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jambalaya_-_naviniea.jpg",
+  "generated": false,
+  "stand_in_for": "darzoviu-plovas",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "makaronai-su-pomidoru-ir-cukiniju-padazu": {
+  "file": "img/recipes/makaronai-su-pomidoru-ir-cukiniju-padazu.webp",
+  "author": "Horacio Cambeiro",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Plate_of_Argentine_tallarines_topped_with_tomato_meat_sauce_and_grated_cheese.jpg",
+  "generated": false,
+  "stand_in_for": "spageciai-su-pomidoru-ir-aitriaja-paprika",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "lesiu-ir-spinatu-karis-su-kokosu-pienu": {
+  "file": "img/recipes/lesiu-ir-spinatu-karis-su-kokosu-pienu.webp",
+  "author": "Savaitės stalas",
+  "license": "Sukurta Savaitės stalas",
+  "license_url": "",
+  "source_url": "",
+  "generated": true,
+  "stand_in_for": "lesiu-karis-su-ryziais",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "bulviu-ir-ziediniu-kopustu-trosinys-su-zirneliais": {
+  "file": "img/recipes/bulviu-ir-ziediniu-kopustu-trosinys-su-zirneliais.webp",
+  "author": "Savaitės stalas",
+  "license": "Sukurta Savaitės stalas",
+  "license_url": "",
+  "source_url": "",
+  "generated": true,
+  "stand_in_for": "bulviu-ir-ziediniu-kopustu-karis",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "makaronai-su-vistiena-ir-spinatais-grietineleje": {
+  "file": "img/recipes/makaronai-su-vistiena-ir-spinatais-grietineleje.webp",
+  "author": "Silar",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:04666_Polish_spaghetti_pasta_with_sauce_made_of_pork_meat,_tomatoes,_garlic_and_olive.JPG",
+  "generated": false,
+  "stand_in_for": "makaronai-su-lasisa-ir-grietineles-padazu",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "bulviu-kose-su-desrelemis-ir-agurkais": {
+  "file": "img/recipes/bulviu-kose-su-desrelemis-ir-agurkais.webp",
+  "author": "Savaitės stalas",
+  "license": "Sukurta Savaitės stalas",
+  "license_url": "",
+  "source_url": "",
+  "generated": true,
+  "stand_in_for": "bulviu-kose-su-spirguciais",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "tortilijos-pica-su-pomidoru-padazu-ir-suriu": {
+  "file": "img/recipes/tortilijos-pica-su-pomidoru-padazu-ir-suriu.webp",
+  "author": "Valerio Capello at English Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Eq_it-na_pizza-margherita_sep2005_sml.jpg",
+  "generated": false,
+  "stand_in_for": "pica-margarita-be-mieliu",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
+ },
+ "vistienos-kepsneliai-grietines-padaze-su-grikiais": {
+  "file": "img/recipes/vistienos-kepsneliai-grietines-padaze-su-grikiais.webp",
+  "author": "FarhanTahir90",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Chiken_Steaks_in_Pakistan.jpg",
+  "generated": false,
+  "stand_in_for": "vistiena-morku-ir-grietineles-padaze",
+  "note": "Artimiausias esamas patiekalo vaizdas (ne to paties recepto nuotrauka) – verta sugeneruoti tikslią."
  }
 }

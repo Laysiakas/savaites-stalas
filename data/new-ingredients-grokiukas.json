@@ -1,0 +1,49 @@
+[
+ {
+  "id": "darzoviu-sultinio-kubeliai",
+  "name_lt": "Daržovių sultinio kubeliai",
+  "unit": "vnt",
+  "pack_size": 12,
+  "pack_label": "12 vnt.",
+  "prices": {
+   "maxima": {
+    "eur": 1.19,
+    "source": "estimate",
+    "verified": false
+   },
+   "lidl": {
+    "eur": 0.99,
+    "source": "estimate",
+    "verified": false
+   },
+   "iki": {
+    "eur": 1.29,
+    "source": "estimate",
+    "verified": false
+   },
+   "rimi": {
+    "eur": 1.39,
+    "source": "estimate",
+    "verified": false
+   },
+   "norfa": {
+    "eur": 0.95,
+    "source": "estimate",
+    "verified": false
+   }
+  },
+  "allergens": [
+   "celery",
+   "gluten",
+   "soy"
+  ],
+  "may_contain": [
+   "milk"
+  ],
+  "allergens_verified": false,
+  "check_label": true,
+  "kcal": 20,
+  "protein": 1,
+  "category": "prieskoniai"
+ }
+]

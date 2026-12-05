@@ -1,0 +1,2194 @@
+[
+ {
+  "id": "vistienos-gabaliukai-su-ryziais-ir-paprikomis",
+  "name_lt": "Vištienos gabaliukai su ryžiais ir paprikomis",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas",
+   "Didelė keptuvė",
+   "Peilis",
+   "Pjaustymo lenta"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "vistienos-krutineles",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "ryziai",
+    "qty": 280,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "paprikos",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "svogunai",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cesnakai",
+    "qty": 3,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "paprika",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 6,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Ryžius nuplaukite, užpilkite 560 ml pasūdyto vandens, užvirinkite, uždenkite, sumažinkite ugnį iki mažos ir virkite 12–15 min., kol vanduo susigers.",
+   "Vištienos krūtinėles supjaustykite 2 cm gabaliukais, apibarstykite druska, pipirais ir malta paprika.",
+   "Svogūną supjaustykite pusžiedžiais, paprikas – juostelėmis, česnaką smulkiai sukapokite.",
+   "Didelėje keptuvėje įkaitinkite aliejų ant stiprios ugnies, kepkite vištieną 6–7 min., kol apskrus iš visų pusių. Išimkite į lėkštę.",
+   "Į tą pačią keptuvę suberkite svogūną ir paprikas, kepkite 5 min. maišydami, tada įdėkite česnaką ir kepkite dar minutę.",
+   "Grąžinkite vištieną, viską išmaišykite ir pakaitinkite 2 min. Pagal skonį pasūdykite.",
+   "Patiekite su ryžiais."
+  ],
+  "tips_lt": [
+   "Vištieną pjaustykite vienodais gabaliukais – kepant išliks sultinga.",
+   "Nedėkite visos vištienos vienu kartu į permažą keptuvę, kitaip ji troškinsis, o ne keps."
+  ],
+  "tags": [
+   "contains_poultry"
+  ],
+  "allergens": [],
+  "kcal": 515,
+  "protein_g": 41,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ },
+ {
+  "id": "kepta-lasisa-su-bulvemis-ir-krapais",
+  "name_lt": "Kepta lašiša su bulvėmis ir krapais",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas",
+   "Keptuvė su nelimpančia danga",
+   "Peilis",
+   "Pjaustymo lenta"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "lasisos-file",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "bulves",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "krapai",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "citrina",
+    "qty": 1,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "agurkai",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 8,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Bulves nulupkite, supjaustykite 3 cm kubeliais, užpilkite šaltu pasūdytu vandeniu ir virkite 15–18 min., kol suminkštės.",
+   "Lašišą nusausinkite popieriniu rankšluosčiu, supjaustykite 4 porcijų gabalais, pasūdykite ir pabarstykite pipirais.",
+   "Keptuvėje įkaitinkite aliejų ant vidutinės ugnies, dėkite lašišą oda žemyn ir kepkite 5 min.",
+   "Apverskite ir kepkite dar 2–3 min., kol žuvis lengvai atsiskirs šakute. Išspauskite pusę citrinos.",
+   "Agurkus supjaustykite griežinėliais, krapus smulkiai sukapokite.",
+   "Nusunkite bulves, sumaišykite su pusę krapų. Patiekite su žuvimi, agurkais, likusiais krapais ir citrinos skiltelėmis."
+  ],
+  "tips_lt": [
+   "Žuvį kepkite daugiausia ant odos pusės – oda taps traški.",
+   "Jei žuvis šalta iš šaldytuvo, prieš kepant palaikykite 10 min. kambario temperatūroje."
+  ],
+  "tags": [
+   "contains_fish"
+  ],
+  "allergens": [
+   "fish"
+  ],
+  "kcal": 530,
+  "protein_g": 35,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ },
+ {
+  "id": "kiaulienos-farso-ir-kopustu-trosinys",
+  "name_lt": "Kiaulienos faršo ir kopūstų troškinys",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Plati keptuvė arba puodas",
+   "Peilis",
+   "Pjaustymo lenta"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "kiaulienos-farsas",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "kopustai",
+    "qty": 700,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "morkos",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "svogunai",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pomidoru-pasta",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "kmynai",
+    "qty": 3,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "lauro-lapai",
+    "qty": 2,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 20,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 6,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Kopūstus supjaustykite labai plonais šiaudeliais, morkas sutarkuokite, svogūną smulkiai supjaustykite.",
+   "Plačioje keptuvėje ar puode įkaitinkite aliejų ir ant stiprios ugnies kepkite faršą 6–7 min., smulkindami mentele, kol nebeliks rausvų vietų.",
+   "Suberkite svogūną ir morkas, kepkite 3 min.",
+   "Įdėkite pomidorų pastą, kmynus ir lauro lapus, išmaišykite.",
+   "Suberkite kopūstus, pasūdykite, pabarstykite pipirais, užpilkite 100 ml vandens. Uždenkite ir troškinkite ant vidutinės ugnies 10–12 min., kol kopūstai suminkštės.",
+   "Išimkite lauro lapus, paragaukite ir pagal skonį pagardinkite druska."
+  ],
+  "tips_lt": [
+   "Plonai pjaustyti kopūstai suminkštėja greitai – tinka ir šviežiems, ir jauniems kopūstams.",
+   "Prie troškinio tinka virtos bulvės, jei norite sotesnio patiekalo."
+  ],
+  "tags": [
+   "contains_pork"
+  ],
+  "allergens": [],
+  "kcal": 450,
+  "protein_g": 24,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ },
+ {
+  "id": "vistienos-kepeneles-su-obuoliais-ir-grikiais",
+  "name_lt": "Vištienos kepenėlės su obuoliais ir grikiais",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas",
+   "Didelė keptuvė",
+   "Peilis",
+   "Pjaustymo lenta"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "vistienos-kepenelos",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "grikiai",
+    "qty": 240,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "svogunai",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "obuoliai",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "majoranas",
+    "qty": 2,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 6,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Grikius nuplaukite, užpilkite 480 ml pasūdyto vandens, užvirinkite, uždenkite, sumažinkite ugnį iki mažos ir virkite 15 min. Nukelkite nuo ugnies ir palikite uždengtus.",
+   "Kepenėles nuplaukite, nuvalykite plėveles ir nusausinkite popieriniu rankšluosčiu. Didesnes perpjaukite pusiau.",
+   "Svogūną supjaustykite pusžiedžiais, obuolius – skiltelėmis (sėklalizdžius išimkite).",
+   "Keptuvėje su pusę aliejaus ant vidutinės ugnies 6–7 min. kepkite svogūną ir obuolius, kol paruduos. Išimkite.",
+   "Į keptuvę įpilkite likusį aliejų, ant stiprios ugnies kepkite kepenėles 5–6 min., kol nebeliks rausvos spalvos. Druskos dėkite tik pabaigoje.",
+   "Grąžinkite svogūnus su obuoliais, pabarstykite majoranu ir pipirais, išmaišykite ir pakaitinkite minutę.",
+   "Patiekite su grikiais."
+  ],
+  "tips_lt": [
+   "Kepenėles kepkite neilgai – perkeptos tampa sausos ir kartokos.",
+   "Prieš kepdami galite kepenėles 20 min. pamerkti į vandenį – jos taps švelnesnės."
+  ],
+  "tags": [
+   "contains_poultry"
+  ],
+  "allergens": [],
+  "kcal": 510,
+  "protein_g": 37,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ },
+ {
+  "id": "darzovinis-omletas-su-kepta-bulve",
+  "name_lt": "Daržovių omletas su kepta bulve",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Didelė keptuvė su dangčiu",
+   "Dubuo",
+   "Šakutė",
+   "Peilis"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "kiausiniai",
+    "qty": 8,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "spinatai",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pomidorai",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "svogunai",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "bulves",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 40,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 6,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Bulves nulupkite ir supjaustykite plonais griežinėliais, svogūną – pusžiedžiais, pomidorus – kubeliais.",
+   "Keptuvėje įkaitinkite 25 ml aliejaus ir 12 min. kepkite bulves ant vidutinės ugnies, retkarčiais apversdami, kol bus auksinės ir minkštos. Pasūdykite.",
+   "Dubenyje išplakite kiaušinius su druska ir pipirais.",
+   "Prie bulvių sudėkite svogūną, kepkite 3 min., tada įdėkite špinatus ir pomidorus, pakaitinkite 1–2 min., kol špinatai suvys.",
+   "Keptuvėje palikite likusį aliejų, užpilkite kiaušinių masę, uždenkite dangčiu ir kepkite ant mažos ugnies 6–8 min., kol kiaušiniai sustings.",
+   "Omletą supjaustykite 4 dalimis ir patiekite iš karto."
+  ],
+  "tips_lt": [
+   "Kad omletas būtų purus, nekepkite jo ant stiprios ugnies.",
+   "Jei keptuvė neturi dangčio, uždenkite ją plokščia lėkšte."
+  ],
+  "tags": [
+   "vegetarian"
+  ],
+  "allergens": [
+   "eggs"
+  ],
+  "kcal": 365,
+  "protein_g": 18,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ },
+ {
+  "id": "tuno-ir-bulviu-salotos-su-kiausiniais",
+  "name_lt": "Šiltos tuno ir bulvių salotos su kiaušiniais",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 15,
+  "cook_minutes": 15,
+  "total_minutes": 30,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas",
+   "Dubuo",
+   "Peilis",
+   "Pjaustymo lenta"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "tunas-konservuotas",
+    "qty": 320,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "bulves",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "kiausiniai",
+    "qty": 4,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "agurkai",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "svogunu-laiskai",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "citrina",
+    "qty": 1,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Bulves nulupkite, supjaustykite 2 cm kubeliais, užpilkite šaltu pasūdytu vandeniu ir virkite 12–15 min., kol suminkštės.",
+   "Kiaušinius įleiskite į verdantį vandenį ir virkite 9–10 min., tada atvėsinkite šaltame vandenyje.",
+   "Agurkus supjaustykite griežinėliais, svogūnų laiškus smulkiai sukapokite.",
+   "Dubenyje sumaišykite citrinos sultis, aliejų, druską ir pipirus.",
+   "Nusunkite bulves, dar šiltas sumaišykite su padažu. Sudėkite agurkus, nusunktą tuną ir svogūnų laiškus, atsargiai išmaišykite.",
+   "Kiaušinius nulupkite, perpjaukite per pusę ir dėkite ant salotų."
+  ],
+  "tips_lt": [
+   "Šiltos bulvės geriau sugeria padažą – salotos bus skanesnės.",
+   "Tuną atsargiai išmaišykite, kad nesuirtų į trupinius."
+  ],
+  "tags": [
+   "contains_fish"
+  ],
+  "allergens": [
+   "eggs",
+   "fish"
+  ],
+  "kcal": 360,
+  "protein_g": 30,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ },
+ {
+  "id": "vistienos-kukuliai-pomidoru-padaze-su-ryziais",
+  "name_lt": "Vištienos kukuliai pomidorų padaže su ryžiais",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas",
+   "Plati keptuvė su dangčiu",
+   "Dubuo"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "vistienos-farsas",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "kiausiniai",
+    "qty": 1,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "bulviu-krakmolas",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "ryziai",
+    "qty": 280,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "konservuoti-pomidorai",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "svogunai",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cesnakai",
+    "qty": 2,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "italiskos-zoleles",
+    "qty": 3,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 7,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Ryžius nuplaukite, užpilkite 560 ml pasūdyto vandens, užvirinkite, uždenkite, sumažinkite ugnį iki mažos ir virkite 12–15 min., kol vanduo susigers.",
+   "Dubenyje sumaišykite vištienos faršą, kiaušinį, krakmolą, pusę druskos ir pipirus. Drėgnomis rankomis suformuokite apie 20 kukulių.",
+   "Svogūną ir česnaką smulkiai supjaustykite.",
+   "Keptuvėje įkaitinkite aliejų, ant vidutinės ugnies apkepkite kukulius iš visų pusių apie 5 min. Išimkite.",
+   "Į keptuvę sudėkite svogūną, kepkite 3 min., įdėkite česnaką. Supilkite pomidorus, suberkite itališkas žoleles ir likusią druską.",
+   "Įdėkite kukulius, uždenkite ir virkite ant mažos ugnies 10 min., kol jie bus išvirę per vidurį.",
+   "Patiekite su ryžiais."
+  ],
+  "tips_lt": [
+   "Faršas lipnus – ranką prieš kiekvieną kukulį sudrėkinkite vandeniu.",
+   "Jei padažas per tirštas, įpilkite šlakelį vandens."
+  ],
+  "tags": [
+   "contains_poultry"
+  ],
+  "allergens": [
+   "eggs"
+  ],
+  "kcal": 615,
+  "protein_g": 31,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ },
+ {
+  "id": "jautienos-farso-ir-pupeliu-cili",
+  "name_lt": "Jautienos faršo ir pupelių čili",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas",
+   "Puodas ryžiams",
+   "Peilis",
+   "Pjaustymo lenta"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "jautienos-farsas",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pupeles",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "konservuoti-pomidorai",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "svogunai",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "paprikos",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cesnakai",
+    "qty": 2,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "kuminas",
+    "qty": 3,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aitrioji-paprika",
+    "qty": 1,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "ryziai",
+    "qty": 240,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 20,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 6,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Ryžius nuplaukite, užpilkite 480 ml pasūdyto vandens, užvirinkite, uždenkite, sumažinkite ugnį iki mažos ir virkite 12–15 min., kol vanduo susigers.",
+   "Svogūną ir paprikas supjaustykite kubeliais, česnaką smulkiai sukapokite, pupeles nusunkite ir nuplaukite.",
+   "Puode įkaitinkite aliejų, ant stiprios ugnies kepkite jautienos faršą 5–6 min., kol nebeliks rausvų vietų.",
+   "Suberkite svogūną ir paprikas, kepkite 4 min. Įdėkite česnaką, kuminą ir aitriąją papriką, išmaišykite.",
+   "Supilkite pomidorus, sudėkite pupeles, pasūdykite ir virkite ant vidutinės ugnies 10–12 min., kol sutirštės.",
+   "Paragaukite ir patiekite su ryžiais."
+  ],
+  "tips_lt": [
+   "Aitrumą derinkite pagal šeimą – vaikams aitriosios paprikos galite nededti.",
+   "Čili skanesnis kitą dieną, todėl verta pasigaminti dvigubą kiekį."
+  ],
+  "tags": [
+   "contains_beef"
+  ],
+  "allergens": [],
+  "kcal": 705,
+  "protein_g": 34,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ },
+ {
+  "id": "zuvies-file-su-cukinijomis-ir-pomidorais",
+  "name_lt": "Žuvies filė su cukinijomis ir pomidorais",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas",
+   "Plati keptuvė su dangčiu",
+   "Peilis",
+   "Pjaustymo lenta"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "zuvies-file",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cukinijos",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pomidorai",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "svogunai",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cesnakai",
+    "qty": 2,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "ryziai",
+    "qty": 240,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "italiskos-zoleles",
+    "qty": 2,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "citrina",
+    "qty": 1,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 6,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Ryžius nuplaukite, užpilkite 480 ml pasūdyto vandens, užvirinkite, uždenkite, sumažinkite ugnį iki mažos ir virkite 12–15 min., kol vanduo susigers.",
+   "Cukinijas supjaustykite pusapskritimiais, pomidorus – skiltelėmis, svogūną – pusžiedžiais, česnaką smulkiai sukapokite.",
+   "Žuvies filė nusausinkite, supjaustykite porcijomis, pasūdykite ir pabarstykite pipirais.",
+   "Keptuvėje įkaitinkite pusę aliejaus ir ant vidutinės ugnies 7 min. kepkite svogūną ir cukinijas. Įdėkite česnaką, pomidorus ir itališkas žoleles, pakaitinkite 2 min.",
+   "Daržoves pastumkite į šalį, įpilkite likusį aliejų ir sudėkite žuvį. Uždenkite ir kepkite 6–8 min., kol žuvis lengvai skils.",
+   "Apšlakstykite citrinos sultimis, pagal skonį pasūdykite. Patiekite su ryžiais."
+  ],
+  "tips_lt": [
+   "Žuvį prieš gaminant būtinai nusausinkite, kitaip ji tik troškinsis.",
+   "Jei filė užšaldyta, ją visiškai atšildykite šaldytuve."
+  ],
+  "tags": [
+   "contains_fish"
+  ],
+  "allergens": [
+   "fish"
+  ],
+  "kcal": 445,
+  "protein_g": 34,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ },
+ {
+  "id": "vistiena-su-brokoliais-ir-imbieru",
+  "name_lt": "Vištiena su brokoliais ir imbieru keptuvėje",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas",
+   "Wok keptuvė arba didelė keptuvė",
+   "Peilis",
+   "Pjaustymo lenta"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "vistienos-krutineles",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "brokoliai",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "morkos",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "imbieras",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cesnakai",
+    "qty": 3,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "ryziai",
+    "qty": 280,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "citrina",
+    "qty": 1,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 6,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Ryžius nuplaukite, užpilkite 560 ml pasūdyto vandens, užvirinkite, uždenkite, sumažinkite ugnį iki mažos ir virkite 12–15 min., kol vanduo susigers.",
+   "Vištieną supjaustykite plonomis juostelėmis, pasūdykite ir pabarstykite pipirais.",
+   "Brokolius išskirstykite žiedynais, morkas supjaustykite plonais griežinėliais, imbierą sutarkuokite, česnaką smulkiai sukapokite.",
+   "Keptuvėje įkaitinkite pusę aliejaus ir ant stiprios ugnies 5–6 min. kepkite vištieną. Išimkite.",
+   "Įpilkite likusį aliejų, kepkite morkas 2 min., sudėkite brokolius ir 3 šaukštus vandens, uždenkite ir troškinkite 4 min.",
+   "Įdėkite česnaką ir imbierą, grąžinkite vištieną, kepkite dar 1–2 min. Išspauskite pusę citrinos sulčių.",
+   "Patiekite su ryžiais ir citrinos skiltele."
+  ],
+  "tips_lt": [
+   "Brokolius troškinkite neilgai – jie turi likti traškūs ir ryškiai žali.",
+   "Imbierą paprasčiau tarkuoti, kai jis šaltas, šaldytas."
+  ],
+  "tags": [
+   "contains_poultry"
+  ],
+  "allergens": [],
+  "kcal": 530,
+  "protein_g": 43,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ },
+ {
+  "id": "kiaulienos-farso-papleteliai-su-keptomis-bulvemis",
+  "name_lt": "Kiaulienos faršo paplotėliai su keptomis bulvėmis",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Dvi keptuvės",
+   "Dubuo",
+   "Peilis"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "kiaulienos-farsas",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "kiausiniai",
+    "qty": 1,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "svogunai",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "bulves",
+    "qty": 700,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "krapai",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "agurkai",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 40,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 8,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Bulves nulupkite ir supjaustykite plonais griežinėliais, svogūną smulkiai supjaustykite.",
+   "Dubenyje sumaišykite faršą, kiaušinį, svogūną, pusę druskos ir pipirus. Suformuokite 8 plokščius paplotėlius.",
+   "Didelėje keptuvėje su pusę aliejaus ant vidutinės ugnies kepkite bulves 15–18 min., retkarčiais apversdami. Pabaigoje pasūdykite.",
+   "Kitoje keptuvėje su likusiu aliejumi kepkite paplotėlius po 5 min. iš kiekvienos pusės, kol bus visiškai iškepę.",
+   "Agurkus supjaustykite griežinėliais, krapus smulkiai sukapokite.",
+   "Patiekite paplotėlius su bulvėmis, agurkais ir krapais."
+  ],
+  "tips_lt": [
+   "Paplotėlius spauskite plonesnius (apie 1,5 cm) – jie greičiau iškeps.",
+   "Šilto farso paplotėlių nespauskite mentele, kad neišbėgtų sultys."
+  ],
+  "tags": [
+   "contains_pork"
+  ],
+  "allergens": [
+   "eggs"
+  ],
+  "kcal": 585,
+  "protein_g": 26,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ },
+ {
+  "id": "kiausiniene-su-pomidorais-ir-svogunu-laiskais",
+  "name_lt": "Kiaušinienė su pomidorais ir svogūnų laiškais",
+  "meal": "breakfast",
+  "servings": 4,
+  "prep_minutes": 5,
+  "cook_minutes": 8,
+  "total_minutes": 13,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Keptuvė",
+   "Dubuo",
+   "Šakutė"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "kiausiniai",
+    "qty": 8,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "pomidorai",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "svogunu-laiskai",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 20,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 3,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Pomidorus supjaustykite kubeliais, svogūnų laiškus smulkiai sukapokite.",
+   "Kiaušinius išplakite šakute su druska ir pipirais.",
+   "Keptuvėje įkaitinkite aliejų ir 2 min. pakepinkite pomidorus.",
+   "Supilkite kiaušinius, ant vidutinės ugnies lėtai maišykite mentele 3–4 min., kol kiaušinienė sustings, bet liks drėgna.",
+   "Pabarstykite svogūnų laiškais ir patiekite iš karto."
+  ],
+  "tips_lt": [
+   "Nuimkite nuo ugnies, kai kiaušinienė dar kiek skysta – ji dar dokeps nuo karščio."
+  ],
+  "tags": [
+   "vegetarian"
+  ],
+  "allergens": [
+   "eggs"
+  ],
+  "kcal": 210,
+  "protein_g": 14,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ },
+ {
+  "id": "omletas-su-spinatais-ir-avokadu",
+  "name_lt": "Omletas su špinatais ir avokadu",
+  "meal": "breakfast",
+  "servings": 4,
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "total_minutes": 15,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Keptuvė su dangčiu",
+   "Dubuo",
+   "Šakutė"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "kiausiniai",
+    "qty": 6,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "spinatai",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "avokadai",
+    "qty": 2,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "svogunu-laiskai",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 20,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 4,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Kiaušinius išplakite su druska ir pipirais, svogūnų laiškus smulkiai sukapokite.",
+   "Keptuvėje įkaitinkite aliejų, 1 min. pakaitinkite špinatus, kol suvys.",
+   "Užpilkite kiaušinius, uždenkite ir kepkite ant mažos ugnies 5–6 min., kol omletas sustings.",
+   "Avokadus perpjaukite, išimkite kauliukus, minkštimą supjaustykite griežinėliais.",
+   "Omletą perlenkite pusiau, patiekite su avokadu ir pabarstykite svogūnų laiškais."
+  ],
+  "tips_lt": [
+   "Avokadą pjaustykite paskutinį – jis nepajuoduos."
+  ],
+  "tags": [
+   "greita",
+   "vegetarian"
+  ],
+  "allergens": [
+   "eggs"
+  ],
+  "kcal": 285,
+  "protein_g": 13,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ },
+ {
+  "id": "ryziu-kose-su-kokosu-pienu-ir-bananais",
+  "name_lt": "Ryžių košė su kokosų pienu ir bananais",
+  "meal": "breakfast",
+  "servings": 4,
+  "prep_minutes": 5,
+  "cook_minutes": 25,
+  "total_minutes": 30,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas",
+   "Peilis"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "ryziai",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "kokosu-pienas",
+    "qty": 400,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "bananai",
+    "qty": 3,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "cinamonas",
+    "qty": 2,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cukrus",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Ryžius nuplaukite ir sudėkite į puodą.",
+   "Supilkite kokosų pieną ir 400 ml vandens, įberkite druskos, užvirinkite.",
+   "Sumažinkite ugnį iki mažos, uždenkite ir virkite 20–25 min., retkarčiais pamaišydami, kol košė sutirštės.",
+   "Įmaišykite cukrų ir pusę cinamono.",
+   "Bananus supjaustykite ratukais, dėkite ant košės, pabarstykite likusiu cinamonu."
+  ],
+  "tips_lt": [
+   "Jei košė per tiršta, įpilkite šiek tiek vandens.",
+   "Košė tinka ir veganams – joje nėra pieno ir kiaušinių."
+  ],
+  "tags": [
+   "vegetarian",
+   "vegan"
+  ],
+  "allergens": [],
+  "kcal": 420,
+  "protein_g": 6,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ },
+ {
+  "id": "grikiu-kose-su-kokosu-pienu-ir-uogomis",
+  "name_lt": "Grikių košė su kokosų pienu ir uogomis",
+  "meal": "breakfast",
+  "servings": 4,
+  "prep_minutes": 5,
+  "cook_minutes": 20,
+  "total_minutes": 25,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "grikiai",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "kokosu-pienas",
+    "qty": 200,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "uogos",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cukrus",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cinamonas",
+    "qty": 1,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Grikius nuplaukite ir sudėkite į puodą.",
+   "Užpilkite 400 ml vandens, įberkite druskos, užvirinkite, uždenkite ir virkite ant mažos ugnies 15 min.",
+   "Supilkite kokosų pieną, įberkite cukraus ir cinamono, pakaitinkite 3–4 min.",
+   "Uogas (šaldytas galite pakaitinti puode 2 min.) dėkite ant košės ir patiekite."
+  ],
+  "tips_lt": [
+   "Iš vakaro užpilti grikiai išvirs per 8–10 min.",
+   "Tinka veganams ir žmonėms, kurie nevartoja glitimo ir pieno."
+  ],
+  "tags": [
+   "vegetarian",
+   "vegan"
+  ],
+  "allergens": [],
+  "kcal": 305,
+  "protein_g": 8,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ },
+ {
+  "id": "bananu-ir-kiausiniu-blyneliai-su-uogomis",
+  "name_lt": "Bananų ir kiaušinių blyneliai su uogomis",
+  "meal": "breakfast",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 10,
+  "total_minutes": 20,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Dubuo",
+   "Šakutė",
+   "Keptuvė su nelimpančia danga"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "bananai",
+    "qty": 4,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "kiausiniai",
+    "qty": 4,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "cinamonas",
+    "qty": 2,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "uogos",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "medus",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 20,
+    "unit": "ml"
+   }
+  ],
+  "steps_lt": [
+   "Bananus kruopščiai sutrinkite šakute iki košės.",
+   "Įmuškite kiaušinius, įberkite cinamono ir gerai išplakite.",
+   "Keptuvę įkaitinkite ant vidutinės ugnies ir patepkite aliejumi.",
+   "Dėkite šaukštu po 2 šaukštus masės, kepkite po 2 min. iš kiekvienos pusės, kol blyneliai paruduos. Apversti reikia atsargiai – jie trapūs.",
+   "Patiekite su uogomis ir medumi."
+  ],
+  "tips_lt": [
+   "Pasirinkite labai prinokusius bananus – blyneliai bus saldūs be cukraus.",
+   "Vaikams iki 1 metų medaus nedėkite."
+  ],
+  "tags": [
+   "greita",
+   "vegetarian"
+  ],
+  "allergens": [
+   "eggs"
+  ],
+  "kcal": 265,
+  "protein_g": 8,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ },
+ {
+  "id": "virti-kiausiniai-su-avokadu-ir-pomidorais",
+  "name_lt": "Virti kiaušiniai su avokadu ir pomidorais",
+  "meal": "breakfast",
+  "servings": 4,
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "total_minutes": 15,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas",
+   "Peilis"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "kiausiniai",
+    "qty": 6,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "avokadai",
+    "qty": 2,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "pomidorai",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "citrina",
+    "qty": 1,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 3,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Kiaušinius įleiskite į verdantį vandenį ir virkite 8–9 min., tada atvėsinkite šaltame vandenyje.",
+   "Avokadus perpjaukite, išimkite kauliukus, minkštimą supjaustykite griežinėliais ir apšlakstykite citrinos sultimis.",
+   "Pomidorus supjaustykite skiltelėmis.",
+   "Kiaušinius nulupkite ir perpjaukite per pusę.",
+   "Viską sudėkite į lėkštes, pabarstykite druska ir pipirais."
+  ],
+  "tips_lt": [
+   "Norint, kad trynys liktų minkštesnis, virkite 6–7 min."
+  ],
+  "tags": [
+   "greita",
+   "vegetarian"
+  ],
+  "allergens": [
+   "eggs"
+  ],
+  "kcal": 255,
+  "protein_g": 13,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ },
+ {
+  "id": "avinzirniu-ir-moliugu-trosinys-su-ryziais",
+  "name_lt": "Avinžirnių ir moliūgų troškinys su ryžiais",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 15,
+  "cook_minutes": 25,
+  "total_minutes": 40,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas",
+   "Puodas ryžiams",
+   "Peilis",
+   "Pjaustymo lenta"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "avinzirniai",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "moliugai",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "svogunai",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cesnakai",
+    "qty": 3,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "imbieras",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "kokosu-pienas",
+    "qty": 200,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "kuminas",
+    "qty": 3,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "kurkuma",
+    "qty": 2,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "ryziai",
+    "qty": 280,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 7,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Ryžius nuplaukite, užpilkite 560 ml pasūdyto vandens, užvirinkite, uždenkite, sumažinkite ugnį iki mažos ir virkite 12–15 min., kol vanduo susigers.",
+   "Moliūgą nulupkite ir supjaustykite 2 cm kubeliais, svogūną – smulkiai, česnaką ir imbierą sutarkuokite. Avinžirnius nusunkite ir nuplaukite.",
+   "Puode įkaitinkite aliejų, ant vidutinės ugnies kepkite svogūną 5 min.",
+   "Įdėkite česnaką, imbierą, kuminą ir kurkumą, maišydami kepkite 1 min.",
+   "Suberkite moliūgą ir avinžirnius, supilkite kokosų pieną ir 200 ml vandens, pasūdykite, pabarstykite pipirais.",
+   "Uždenkite ir virkite 15 min., kol moliūgas suminkštės. Paragaukite ir pagal skonį pasūdykite.",
+   "Patiekite su ryžiais."
+  ],
+  "tips_lt": [
+   "Moliūgą pakeisti galite batatais ar morkomis.",
+   "Troškinys skanus ir pašildytas kitą dieną."
+  ],
+  "tags": [
+   "vegetarian",
+   "vegan"
+  ],
+  "allergens": [],
+  "kcal": 700,
+  "protein_g": 22,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ },
+ {
+  "id": "kepti-ryziai-su-darzovemis-ir-sojos-padazu",
+  "name_lt": "Kepti ryžiai su daržovėmis ir sojų padažu",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas",
+   "Wok keptuvė arba didelė keptuvė",
+   "Peilis"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "ryziai",
+    "qty": 280,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "morkos",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "zalieji-zirneliai",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "svogunai",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cesnakai",
+    "qty": 3,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "imbieras",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "sojos-padazas",
+    "qty": 40,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "svogunu-laiskai",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 40,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Ryžius nuplaukite, užpilkite 560 ml pasūdyto vandens, užvirinkite, uždenkite, sumažinkite ugnį iki mažos ir virkite 12–15 min., kol vanduo susigers. Išvirusius ryžius išberkite ant lėkštės, kad atvėstų.",
+   "Morkas supjaustykite smulkiais kubeliais, svogūną – smulkiai, česnaką ir imbierą sutarkuokite.",
+   "Keptuvėje įkaitinkite aliejų, ant stiprios ugnies 4 min. kepkite morkas ir svogūną.",
+   "Suberkite žirnelius, česnaką ir imbierą, kepkite 2 min.",
+   "Sudėkite ryžius, supilkite sojų padažą ir pabarstykite pipirais. Kepkite 5 min., dažnai maišydami.",
+   "Pabarstykite smulkintais svogūnų laiškais ir patiekite."
+  ],
+  "tips_lt": [
+   "Šalti, nuo vakar likę ryžiai tinka geriausiai – jie nesuklimpa.",
+   "Sojų padaže yra druskos – papildomai nesūdykite."
+  ],
+  "tags": [
+   "vegetarian",
+   "vegan"
+  ],
+  "allergens": [
+   "gluten",
+   "soy"
+  ],
+  "kcal": 390,
+  "protein_g": 8,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [
+   "milk"
+  ],
+  "allergens_verified": false,
+  "check_label": true
+ },
+ {
+  "id": "makaronai-su-pomidoru-ir-cukiniju-padazu",
+  "name_lt": "Makaronai su pomidorų ir cukinijų padažu",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas",
+   "Plati keptuvė",
+   "Peilis",
+   "Pjaustymo lenta"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "makaronai",
+    "qty": 360,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cukinijos",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "konservuoti-pomidorai",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "svogunai",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cesnakai",
+    "qty": 3,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "italiskos-zoleles",
+    "qty": 3,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 8,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Dideliame puode užvirinkite 3 l pasūdyto vandens ir išvirkite makaronus pagal pakuotės nurodymus.",
+   "Cukinijas supjaustykite smulkiais kubeliais, svogūną – smulkiai, česnaką sukapokite.",
+   "Keptuvėje įkaitinkite aliejų, 4 min. kepkite svogūną, tada suberkite cukinijas ir kepkite dar 5 min.",
+   "Įdėkite česnaką, supilkite pomidorus, suberkite itališkas žoleles, pasūdykite ir pabarstykite pipirais. Virkite 8–10 min., kol padažas sutirštės.",
+   "Nusunkite makaronus, palikę puodelį virimo vandens. Sumaišykite su padažu, jei reikia, įpilkite šiek tiek virimo vandens."
+  ],
+  "tips_lt": [
+   "Padažą galima sutrinti smulkintuvu – vaikai nepastebės daržovių.",
+   "Makaronai gaminami be kiaušinių – tinka veganams (patikrinkite pakuotę)."
+  ],
+  "tags": [
+   "vegetarian",
+   "vegan"
+  ],
+  "allergens": [
+   "gluten"
+  ],
+  "kcal": 430,
+  "protein_g": 14,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [
+   "eggs"
+  ],
+  "allergens_verified": false,
+  "check_label": true
+ },
+ {
+  "id": "lesiu-ir-spinatu-karis-su-kokosu-pienu",
+  "name_lt": "Lęšių ir špinatų karis su kokosų pienu",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 25,
+  "total_minutes": 35,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas",
+   "Puodas ryžiams",
+   "Peilis"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "lesiai",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "spinatai",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "kokosu-pienas",
+    "qty": 200,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "svogunai",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cesnakai",
+    "qty": 3,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "imbieras",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "kurkuma",
+    "qty": 3,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "kuminas",
+    "qty": 3,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pomidoru-pasta",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "ryziai",
+    "qty": 280,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 6,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Ryžius nuplaukite, užpilkite 560 ml pasūdyto vandens, užvirinkite, uždenkite, sumažinkite ugnį iki mažos ir virkite 12–15 min., kol vanduo susigers.",
+   "Lęšius nuplaukite sietelyje. Svogūną smulkiai supjaustykite, česnaką ir imbierą sutarkuokite.",
+   "Puode įkaitinkite aliejų, ant vidutinės ugnies 5 min. kepkite svogūną.",
+   "Įdėkite česnaką, imbierą, kurkumą, kuminą ir pomidorų pastą, maišydami kepkite 1 min.",
+   "Suberkite lęšius, supilkite 700 ml vandens, užvirinkite ir virkite ant mažos ugnies 15–18 min., kol lęšiai suminkštės.",
+   "Supilkite kokosų pieną, sudėkite špinatus, pasūdykite ir pakaitinkite 3 min., kol špinatai suvys.",
+   "Patiekite su ryžiais."
+  ],
+  "tips_lt": [
+   "Raudoni lęšiai išvirsta greičiausiai ir suyra į tirštą karį.",
+   "Jei karis per tirštas, įpilkite šlakelį vandens."
+  ],
+  "tags": [
+   "vegetarian",
+   "vegan"
+  ],
+  "allergens": [],
+  "kcal": 700,
+  "protein_g": 27,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ },
+ {
+  "id": "bulviu-ir-ziediniu-kopustu-trosinys-su-zirneliais",
+  "name_lt": "Bulvių ir žiedinių kopūstų troškinys su žirneliais",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 15,
+  "cook_minutes": 25,
+  "total_minutes": 40,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas su dangčiu",
+   "Peilis",
+   "Pjaustymo lenta"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "bulves",
+    "qty": 700,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "ziediniai-kopustai",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "zalieji-zirneliai",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "morkos",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "svogunai",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pomidoru-pasta",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "paprika",
+    "qty": 4,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "lauro-lapai",
+    "qty": 2,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 7,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Bulves nulupkite ir supjaustykite 3 cm kubeliais, žiedinį kopūstą išskirstykite smulkiais žiedynais, morkas supjaustykite griežinėliais, svogūną – smulkiai.",
+   "Puode įkaitinkite aliejų, ant vidutinės ugnies 4 min. kepkite svogūną ir morkas.",
+   "Įmaišykite pomidorų pastą ir papriką, kepkite minutę.",
+   "Sudėkite bulves, kopūstą ir lauro lapus, supilkite 300 ml vandens, pasūdykite ir pabarstykite pipirais.",
+   "Uždenkite ir troškinkite 15 min., kol bulvės suminkštės. Įdėkite žirnelius ir troškinkite dar 4 min.",
+   "Išimkite lauro lapus ir patiekite."
+  ],
+  "tips_lt": [
+   "Žirnelių atšildyti iš anksto nereikia – juos galima dėti tiesiai iš šaldiklio.",
+   "Troškinį galima pagardinti žaliais prieskoninėmis žolelėmis."
+  ],
+  "tags": [
+   "vegetarian",
+   "vegan"
+  ],
+  "allergens": [],
+  "kcal": 290,
+  "protein_g": 9,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ },
+ {
+  "id": "makaronai-su-vistiena-ir-spinatais-grietineleje",
+  "name_lt": "Makaronai su vištiena ir špinatais grietinėlėje",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas",
+   "Plati keptuvė",
+   "Peilis"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "makaronai",
+    "qty": 360,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "vistienos-krutineles",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "spinatai",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "grietinele",
+    "qty": 200,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "svogunai",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "cesnakai",
+    "qty": 2,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 20,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 7,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Dideliame puode užvirinkite pasūdytą vandenį ir išvirkite makaronus pagal pakuotės nurodymus.",
+   "Vištieną supjaustykite 2 cm gabaliukais, svogūną smulkiai supjaustykite, česnaką sukapokite.",
+   "Keptuvėje įkaitinkite aliejų, ant stiprios ugnies kepkite vištieną 6 min., pasūdykite ir pabarstykite pipirais. Įdėkite svogūną ir kepkite 3 min.",
+   "Įdėkite česnaką ir špinatus, kaitinkite 1–2 min., kol špinatai suvys.",
+   "Supilkite grietinėlę ir 50 ml virimo vandens, pakaitinkite ant mažos ugnies 3 min.",
+   "Nusunkite makaronus, sumaišykite su padažu ir iškart patiekite."
+  ],
+  "tips_lt": [
+   "Grietinėlės nevirkite smarkiai, kad nesuskystėtų.",
+   "Norint lengvesnio patiekalo, grietinėlę pakeiskite natūraliu jogurtu paskutinę minutę."
+  ],
+  "tags": [
+   "contains_poultry"
+  ],
+  "allergens": [
+   "gluten",
+   "milk"
+  ],
+  "kcal": 685,
+  "protein_g": 42,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [
+   "eggs"
+  ],
+  "allergens_verified": false,
+  "check_label": true
+ },
+ {
+  "id": "bulviu-kose-su-desrelemis-ir-agurkais",
+  "name_lt": "Bulvių košė su dešrelėmis ir šviežiais agurkais",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas",
+   "Keptuvė",
+   "Bulvių trintuvė"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "bulves",
+    "qty": 1000,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pienas",
+    "qty": 150,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "sviestas",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "desreles",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "agurkai",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 15,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 8,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Bulves nulupkite, supjaustykite 3 cm gabalais, užpilkite šaltu pasūdytu vandeniu ir virkite 15–18 min., kol suminkštės.",
+   "Dešreles kepkite keptuvėje su aliejumi ant vidutinės ugnies 8–10 min., apversdami, kol apskrus.",
+   "Agurkus supjaustykite griežinėliais ir lengvai pabarstykite druska.",
+   "Nusunkite bulves, sutrinkite, supilkite pašildytą pieną, įdėkite sviesto, pasūdykite ir pabarstykite pipirais. Išmaišykite iki purios košės.",
+   "Patiekite su dešrelėmis ir agurkais."
+  ],
+  "tips_lt": [
+   "Pieną prieš pilant pašildykite – košė bus purtesnė.",
+   "Vaikams dešreles galima pakeisti kepta vištiena."
+  ],
+  "tags": [
+   "contains_pork"
+  ],
+  "allergens": [
+   "milk"
+  ],
+  "kcal": 595,
+  "protein_g": 20,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [
+   "celery",
+   "gluten",
+   "mustard",
+   "soy"
+  ],
+  "allergens_verified": false,
+  "check_label": true
+ },
+ {
+  "id": "tortilijos-pica-su-pomidoru-padazu-ir-suriu",
+  "name_lt": "Greita tortilijų pica su sūriu ir daržovėmis",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Kepimo skarda",
+   "Kepimo popierius",
+   "Peilis",
+   "Orkaitė"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "tortilijos",
+    "qty": 4,
+    "unit": "vnt"
+   },
+   {
+    "ingredient_id": "pomidoru-pasta",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "fermentinis-suris",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "paprikos",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pievagrybiai",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "italiskos-zoleles",
+    "qty": 3,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 10,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 2,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Orkaitę įkaitinkite iki 220 °C. Kepimo skardą išklokite kepimo popieriumi.",
+   "Pomidorų pastą sumaišykite su 3 šaukštais vandens, itališkomis žolelėmis ir druska.",
+   "Sūrį sutarkuokite, paprikas supjaustykite plonais pusžiedžiais, pievagrybius – plonais griežinėliais.",
+   "Tortilijas sudėkite ant skardos, aptepkite padažu, išbarstykite daržoves ir sūrį. Apšlakstykite aliejumi.",
+   "Kepkite 8–10 min., kol sūris išsilydys ir kraštai taps traškūs.",
+   "Supjaustykite skiltelėmis ir patiekite karštą."
+  ],
+  "tips_lt": [
+   "Jei tortilijos plonos, kepkite jas po dvi skardoje, kad lengviau perkeltumėte.",
+   "Daržoves galite pakeisti tuo, ką turite šaldytuve."
+  ],
+  "tags": [
+   "vegetarian"
+  ],
+  "allergens": [
+   "gluten",
+   "milk"
+  ],
+  "kcal": 420,
+  "protein_g": 20,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": false,
+  "check_label": true
+ },
+ {
+  "id": "vistienos-kepsneliai-grietines-padaze-su-grikiais",
+  "name_lt": "Vištienos kepsneliai grietinės padaže su grikiais",
+  "meal": "dinner",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "difficulty_lt": "Lengva",
+  "tools_lt": [
+   "Puodas",
+   "Keptuvė su dangčiu",
+   "Peilis",
+   "Pjaustymo lenta"
+  ],
+  "ingredients": [
+   {
+    "ingredient_id": "vistienos-krutineles",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "grietine",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "grikiai",
+    "qty": 240,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "svogunai",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "krapai",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "aliejus",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "ingredient_id": "druska",
+    "qty": 7,
+    "unit": "g"
+   },
+   {
+    "ingredient_id": "pipirai",
+    "qty": 1,
+    "unit": "g"
+   }
+  ],
+  "steps_lt": [
+   "Grikius nuplaukite, užpilkite 480 ml pasūdyto vandens, užvirinkite, uždenkite ir virkite ant mažos ugnies 15 min.",
+   "Vištienos krūtinėles pjaustykite skersai į 8 plonus kepsnelius, pasūdykite ir pabarstykite pipirais.",
+   "Keptuvėje įkaitinkite aliejų, ant vidutinės ugnies kepkite vištieną po 3–4 min. iš kiekvienos pusės. Išimkite.",
+   "Į keptuvę sudėkite smulkiai pjaustytą svogūną, kepkite 3 min., supilkite grietinę ir 50 ml vandens.",
+   "Grąžinkite vištieną, uždenkite ir šildykite ant mažos ugnies 4 min.",
+   "Pabarstykite smulkintais krapais ir patiekite su grikiais."
+  ],
+  "tips_lt": [
+   "Plonai pjaustyta vištiena iškepa greitai ir išlieka sultinga.",
+   "Grietinės neužvirinkite smarkiai – ji gali susirinkti."
+  ],
+  "tags": [
+   "contains_poultry"
+  ],
+  "allergens": [
+   "milk"
+  ],
+  "kcal": 520,
+  "protein_g": 44,
+  "source_inspiration": "Savaitės stalas: originalus, greitas šeimos receptas",
+  "may_contain": [],
+  "allergens_verified": true
+ }
+]

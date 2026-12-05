@@ -1,32 +1,51 @@
 [
-  {
-    "id": "zuvies-pirsteliai",
-    "name_lt": "Šaldyti žuvies piršteliai",
-    "unit": "g",
-    "pack_size": 450,
-    "pack_label": "450 g (apie 12 vnt.)",
-    "prices": {
-      "maxima": {
-        "eur": 3.49,
-        "source": "estimate"
-      },
-      "lidl": {
-        "eur": 2.99,
-        "source": "estimate"
-      },
-      "iki": {
-        "eur": 3.79,
-        "source": "estimate"
-      },
-      "rimi": {
-        "eur": 3.99,
-        "source": "estimate"
-      },
-      "norfa": {
-        "eur": 2.79,
-        "source": "estimate"
-      }
-    },
-    "checked_date": "2026-12-05"
-  }
+ {
+  "id": "zuvies-pirsteliai",
+  "name_lt": "Šaldyti žuvies piršteliai",
+  "unit": "g",
+  "pack_size": 450,
+  "pack_label": "450 g (apie 12 vnt.)",
+  "prices": {
+   "maxima": {
+    "eur": 3.49,
+    "source": "estimate",
+    "verified": false
+   },
+   "lidl": {
+    "eur": 2.99,
+    "source": "estimate",
+    "verified": false
+   },
+   "iki": {
+    "eur": 3.79,
+    "source": "estimate",
+    "verified": false
+   },
+   "rimi": {
+    "eur": 3.99,
+    "source": "estimate",
+    "verified": false
+   },
+   "norfa": {
+    "eur": 2.79,
+    "source": "estimate",
+    "verified": false
+   }
+  },
+  "allergens": [
+   "fish",
+   "gluten"
+  ],
+  "may_contain": [
+   "eggs",
+   "milk",
+   "soy"
+  ],
+  "allergens_verified": false,
+  "check_label": true,
+  "kcal": 190,
+  "protein": 12,
+  "category": "mesa",
+  "meat": "fish"
+ }
 ]

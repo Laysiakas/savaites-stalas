@@ -1,0 +1,82 @@
+[
+ {
+  "id": "spanguoles",
+  "name_lt": "Šaldytos spanguolės",
+  "unit": "g",
+  "pack_size": 300,
+  "pack_label": "300 g",
+  "prices": {
+   "maxima": {
+    "eur": 2.39,
+    "source": "estimate",
+    "verified": false
+   },
+   "lidl": {
+    "eur": 2.19,
+    "source": "estimate",
+    "verified": false
+   },
+   "iki": {
+    "eur": 2.49,
+    "source": "estimate",
+    "verified": false
+   },
+   "rimi": {
+    "eur": 2.59,
+    "source": "estimate",
+    "verified": false
+   },
+   "norfa": {
+    "eur": 2.29,
+    "source": "estimate",
+    "verified": false
+   }
+  },
+  "allergens": [],
+  "may_contain": [],
+  "allergens_verified": true,
+  "kcal": 46,
+  "protein": 0.4,
+  "category": "darzoves"
+ },
+ {
+  "id": "dziovinti-vaisiai",
+  "name_lt": "Džiovinti vaisiai kompotui (obuoliai, kriaušės, slyvos)",
+  "unit": "g",
+  "pack_size": 250,
+  "pack_label": "250 g",
+  "prices": {
+   "maxima": {
+    "eur": 2.49,
+    "source": "estimate",
+    "verified": false
+   },
+   "lidl": {
+    "eur": 2.29,
+    "source": "estimate",
+    "verified": false
+   },
+   "iki": {
+    "eur": 2.69,
+    "source": "estimate",
+    "verified": false
+   },
+   "rimi": {
+    "eur": 2.79,
+    "source": "estimate",
+    "verified": false
+   },
+   "norfa": {
+    "eur": 2.39,
+    "source": "estimate",
+    "verified": false
+   }
+  },
+  "allergens": [],
+  "may_contain": [],
+  "allergens_verified": true,
+  "kcal": 250,
+  "protein": 2.5,
+  "category": "darzoves"
+ }
+]

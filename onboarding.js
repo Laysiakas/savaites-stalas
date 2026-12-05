@@ -1,71 +1,64 @@
 'use strict';
-/* Pradžios vedlys: pirmasis paleidimas. Naudoja tuos pačius S laukus kaip Šeima. */
+/* Pradžios vedlys: pirmasis paleidimas. Naudoja tuos pačius S laukus kaip Šeima.
+   Eiga: 1) pasveikinimas (Sudaryti planą / Pritaikyti šeimai), 2) šeima, alergijos, ko nevalgote,
+   3) mėsa, 4) biudžetas, parduotuvė ir greiti patiekalai. Alergijos ir „ko nevalgote“ – pirmame šeimos ekrane. */
 (function () {
-  const plw = (n, one, few, many) => { n = Math.abs(Math.round(n)); const l = n % 10, t = n % 100; return l === 1 && t !== 11 ? one : (l === 0 || (t >= 11 && t <= 19)) ? many : few; };
-  const eur = n => new Intl.NumberFormat('lt-LT', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(n || 0);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-  const STEPS = ['welcome', 'family', 'meat', 'allergies', 'dislikes', 'budget', 'quick', 'done'];
-  const MEAT = [
-    { id: 'yes', name: 'Valgome mėsą', hint: 'Mėsa, paukštiena ir žuvis lieka plane.' },
-    { id: 'nopork', name: 'Valgome, bet be kiaulienos', hint: 'Atmetami patiekalai su kiauliena.' },
-    { id: 'no', name: 'Nevalgome mėsos', hint: 'Atmetama mėsa ir paukštiena. Žuvis lieka, nebent ją pažymėsite kitame žingsnyje.' }
-  ];
+  const STEPS = ['welcome', 'family', 'diet', 'extras'];
+  const GENERIC_RX = /^(Suaugusysis|Suaugęs|Vaikas)( \d+)?$/;
+  const GENERIC_NAME = { test: m => !!(m && (m.auto || GENERIC_RX.test(m.name))) };
 
-  let root = null, step = 0, prevFocus = null, open = false, rerun = false;
+  let root = null, step = 0, prevFocus = null, open = false, rerun = false, suppressed = false;
   const ans = defaultAns();
 
   function api() { return window.__stalas; }
+  function ready() { const T = api(); return !!(T && T.ready); }
 
   function defaultAns() {
-    return { adults: 2, children: 1, meat: 'yes', allergies: [], banned: [], budget: 80, quickBf: false, quickDn: false };
+    return { adults: 2, children: 1, meat: 'all', allergies: [], algSome: false, algOnly: [], banned: [], budget: 80, store: '', quickBf: true, quickDn: true };
   }
 
   function shouldShow() {
     const T = api(); if (!T || !T.S) return false;
     const S = T.S;
-    if (S.onboarded) return false;
-    if (S.started) return false;
-    if (S.plan) return false;
+    /* Gavėjo vaizdai (bendrinamas sąrašas / planas) – be vedlio. */
+    if (/^#\/sarasas/.test(location.hash) || /[?&]s=/.test(location.hash)) return false;
+    if (S.onboarded || S.started || S.plan) return false;
     if (S.members && S.members.length) return false;
     return true;
   }
 
+  /* Pakartojant vedlį rodomos dabartinės šeimos numatytosios reikšmės. */
   function prefillFromState() {
     const T = api(); if (!T) return;
-    const S = T.S;
-    const members = S.members || [];
-    const adults = members.filter(m => m.kind !== 'vaikas').length;
-    const children = members.filter(m => m.kind === 'vaikas').length;
+    const S = T.S, members = S.members || [];
+    Object.assign(ans, defaultAns());
     if (members.length) {
-      ans.adults = Math.max(1, adults || 1);
-      ans.children = children;
-      const allNo = members.every(m => m.meat === 'no');
-      const allNopork = members.every(m => m.meat === 'no' || (m.diets || []).includes('nopork'));
-      ans.meat = allNo ? 'no' : (allNopork && members.some(m => (m.diets || []).includes('nopork')) ? 'nopork' : 'yes');
-      const al = new Set();
-      members.forEach(m => (m.allergies || []).forEach(a => al.add(a)));
-      ans.allergies = [...al];
-      const terms = [];
+      ans.adults = Math.max(1, members.filter(m => m.kind !== 'vaikas').length);
+      ans.children = members.filter(m => m.kind === 'vaikas').length;
+      const gen = members.filter(m => GENERIC_NAME.test(m));
+      const ref = gen[0] || members[0];
+      ans.meat = T.meatMode(ref);
+      const al = new Set(); members.forEach(m => (m.allergies || []).forEach(a => al.add(a))); ans.allergies = [...al];
       const seen = new Set();
       members.forEach(m => String(T.bannedOf(m) || '').split(/[,;\n]+/).map(x => x.trim()).filter(Boolean).forEach(t => {
-        const k = t.toLowerCase(); if (!seen.has(k)) { seen.add(k); terms.push(t); }
+        const k = t.toLowerCase(); if (!seen.has(k)) { seen.add(k); ans.banned.push(t); }
       }));
-      ans.banned = terms;
-    } else {
-      ans.adults = S._qa ?? 2;
-      ans.children = S._qc ?? 1;
-    }
+    } else { ans.adults = S._qa ?? 2; ans.children = S._qc ?? 1; }
     if (S.budget > 0) ans.budget = S.budget;
+    ans.store = S.prefStore || '';
     ans.quickBf = !!(S.quick && S.quick.bf);
     ans.quickDn = !!(S.quick && S.quick.dn);
   }
 
   function hideChrome(on) {
     document.body.classList.toggle('vedlys-on', on);
-    ['app', 'tabs', 'topbar', 'sheet-root'].forEach(id => {
+    ['app', 'tabs', 'topbar', 'sheet-root', 'toast'].forEach(id => {
       const el = document.getElementById(id);
-      if (el) { if (on) el.setAttribute('aria-hidden', 'true'); else el.removeAttribute('aria-hidden'); }
+      if (!el) return;
+      if (on) { el.setAttribute('aria-hidden', 'true'); el.inert = true; }
+      else { el.removeAttribute('aria-hidden'); el.inert = false; }
     });
   }
 
@@ -75,158 +68,205 @@
       .filter(el => el.offsetParent !== null || el === document.activeElement);
   }
 
-  function paint() {
-    if (!root) return;
-    const T = api();
-    const last = step === STEPS.length - 1;
-    const first = step === 0;
-    const id = STEPS[step];
-    const allergens = (T && T.ALLERGENS) || [];
-    const dislikes = (T && T.DISLIKES) || [];
-    const body = stepBody(id, allergens, dislikes);
-    const pct = ((step + 1) / STEPS.length) * 100;
-    root.innerHTML = `
-      <div class="vedlys-in">
-        <div class="vedlys-top">
-          <div class="vedlys-bar" role="progressbar" aria-valuemin="1" aria-valuemax="${STEPS.length}" aria-valuenow="${step + 1}" aria-label="Eiga: ${step + 1} iš ${STEPS.length}"><i style="width:${pct}%"></i></div>
-          <div class="vedlys-dots" aria-hidden="true">${STEPS.map((_, i) => `<span class="${i === step ? 'on' : i < step ? 'done' : ''}"></span>`).join('')}</div>
-          ${last ? '<span class="vedlys-skip-ph"></span>' : `<button type="button" class="vedlys-skip" data-ob="skip">Praleisti</button>`}
-        </div>
-        <div class="vedlys-body" id="vedlys-body">${body}</div>
-        <div class="vedlys-nav">
-          <button type="button" class="btn plain" data-ob="back" ${first ? 'disabled' : ''}>Atgal</button>
-          <button type="button" class="btn grow" data-ob="${last ? 'finish' : 'next'}">${last ? 'Sudaryti savaitės planą' : 'Toliau'}</button>
-        </div>
-      </div>`;
-    const h = root.querySelector('.vedlys-h');
-    if (h) { h.setAttribute('tabindex', '-1'); h.focus(); }
-    else { const b = root.querySelector('[data-ob="next"],[data-ob="finish"]'); if (b) b.focus(); }
+  /* ---------- Vaizdas ---------- */
+  function stepper(key, val, label, stepBy) {
+    const s = stepBy || 1;
+    return `<button type="button" data-ob="step" data-k="${key}" data-d="-${s}" aria-label="Mažinti ${label}">−</button><b id="ob-v-${key}" aria-live="polite">${val}</b><button type="button" data-ob="step" data-k="${key}" data-d="${s}" aria-label="Didinti ${label}">+</button>`;
   }
+  function memberKeys() {
+    const out = [];
+    for (let i = 0; i < ans.adults; i++) out.push({ k: 'a' + i, n: ans.adults === 1 ? 'Suaugusysis' : 'Suaugusysis ' + (i + 1) });
+    for (let i = 0; i < ans.children; i++) out.push({ k: 'c' + i, n: ans.children === 1 ? 'Vaikas' : 'Vaikas ' + (i + 1) });
+    return out;
+  }
+  function algWhoHtml() {
+    const many = ans.adults + ans.children > 1;
+    const show = ans.allergies.length > 0 && many;
+    return `<div id="ob-algwho" ${show ? '' : 'hidden'}>
+      <button type="button" class="chip ${ans.algSome ? 'on' : ''}" data-ob="algsome" aria-pressed="${ans.algSome}" style="margin-top:12px">Alergija tik kai kuriems?</button>
+      <div id="ob-algmembers" class="chips" style="margin-top:8px" ${ans.algSome ? '' : 'hidden'}>${memberKeys().map(m => `<button type="button" class="chip ${ans.algOnly.includes(m.k) ? 'on' : ''}" data-ob="algmember" data-v="${m.k}" aria-pressed="${ans.algOnly.includes(m.k)}">${esc(m.n)}</button>`).join('')}</div>
+      <p class="tiny muted" id="ob-algnote" style="margin:6px 2px 0" ${ans.algSome ? '' : 'hidden'}>Pažymėkite, kam taikoma alergija. Nepažymėjus nieko – visiems. Planas vis tiek sudaromas taip, kad tiktų visiems.</p>
+    </div>`;
+  }
+  function loadingNote() { return ready() ? '' : '<p class="tiny muted" id="ob-loading" style="text-align:center;margin:8px 0 0">Kraunami receptai…</p>'; }
 
-  function stepBody(id, allergens, dislikes) {
+  function banHtml() {
+    const T = api(); const none = ans.banned.length === 0;
+    return `<div class="chips" role="group" aria-labelledby="ob-ban-l" id="ob-ban"><button type="button" class="chip ${none ? 'on' : ''}" data-ob="ban" data-v="__none" aria-pressed="${none}">Nieko</button>${(T.DISLIKES || []).map(d => `<button type="button" class="chip ${ans.banned.includes(d.name) ? 'on' : ''}" data-ob="ban" data-v="${esc(d.id)}" aria-pressed="${ans.banned.includes(d.name)}">${esc(d.name)}</button>`).join('')}</div>`;
+  }
+  function stepBody(id) {
+    const T = api();
     if (id === 'welcome') {
       return `<div class="vedlys-hero">
         <div class="vedlys-emoji" aria-hidden="true">🥘</div>
         <p class="vedlys-kicker">Savaitės stalas</p>
         <h2 class="vedlys-h">Sveiki atvykę!</h2>
         <p>Nemokama valgiaraščio programėlė visai šeimai. Be reklamų, be paskyros – veikia ir be interneto.</p>
+      </div>
+      <div class="vedlys-cta">
+        <button type="button" class="btn block" data-ob="quickgo" ${ready() ? '' : 'disabled'}>Sudaryti planą</button>
+        <button type="button" class="btn ghost block" data-ob="custom">Pritaikyti šeimai</button>
+        <p class="tiny muted" style="margin:4px 2px 0">„Sudaryti planą“ iškart parenka savaitės valgiaraštį 2 suaugusiesiems ir 1 vaikui. Vėliau viską galėsite pakeisti skiltyje „Šeima“.</p>
+        ${loadingNote()}
       </div>`;
     }
     if (id === 'family') {
       return `<h2 class="vedlys-h">Kiek žmonių yra šeimoje?</h2>
         <p class="vedlys-lead">Nuo to priklauso porcijų skaičius. Vėliau galėsite pridėti vardus skiltyje „Šeima“.</p>
-        <div class="vedlys-row"><div><b>Suaugusieji</b></div>
-          <div class="stepper">${stepper('adults', ans.adults, 1, 10)}</div></div>
-        <div class="vedlys-row"><div><b>Vaikai</b></div>
-          <div class="stepper">${stepper('children', ans.children, 0, 10)}</div></div>`;
+        <div class="vedlys-row"><div><b>Suaugusieji</b></div><div class="stepper">${stepper('adults', ans.adults, 'suaugusiųjų skaičių')}</div></div>
+        <div class="vedlys-row"><div><b>Vaikai</b></div><div class="stepper">${stepper('children', ans.children, 'vaikų skaičių')}</div></div>
+        ${rerun ? '<p class="tiny muted" style="margin:4px 2px 12px">Nariai su savo vardais ir nustatymais nekeičiami – juos redaguokite skiltyje „Šeima“. Naujiems ir bevardžiams nariams taikomi pasirinkimai.</p>' : ''}
+        <h3 class="vedlys-h2" id="ob-alg-l">Ar yra alergijų?</h3>
+        <p class="vedlys-lead" style="margin-bottom:10px">Pažymėkite, jei kas nors šeimoje turi alergiją. Jei nėra – nieko nespauskite. Ingredientus visada patikrinkite patys.</p>
+        <div class="chips" role="group" aria-labelledby="ob-alg-l">${(T.ALLERGENS || []).map(a => `<button type="button" class="chip ${ans.allergies.includes(a.id) ? 'on' : ''}" data-ob="alg" data-v="${esc(a.id)}" aria-pressed="${ans.allergies.includes(a.id)}">${esc(a.name)}</button>`).join('')}</div>
+        ${algWhoHtml()}
+        <h3 class="vedlys-h2" id="ob-ban-l">Ko nevalgote ar nemėgstate?</h3>
+        ${banHtml()}`;
     }
-    if (id === 'meat') {
-      return `<h2 class="vedlys-h">Valgote mėsą?</h2>
+    if (id === 'diet') {
+      const opts = (T.MEAT_OPTIONS || []);
+      return `<h2 class="vedlys-h">Ar valgote mėsą?</h2>
         <p class="vedlys-lead">Tai taikoma visai šeimai. Vėliau galėsite nurodyti kiekvienam nariui atskirai.</p>
-        <div class="vedlys-choices">${MEAT.map(m => `<button type="button" class="vedlys-choice ${ans.meat === m.id ? 'on' : ''}" data-ob="meat" data-v="${m.id}">
-          <b>${esc(m.name)}</b><span>${esc(m.hint)}</span></button>`).join('')}</div>`;
+        <div class="vedlys-choices" role="radiogroup" aria-label="Ar valgote mėsą?" id="ob-meat">${opts.map(m => `<button type="button" role="radio" aria-checked="${ans.meat === m.id}" class="vedlys-choice ${ans.meat === m.id ? 'on' : ''}" data-ob="meat" data-v="${m.id}"><b>${esc(m.name)}</b><span>${esc(m.hint)}</span></button>`).join('')}</div>
+`;
     }
-    if (id === 'allergies') {
-      return `<h2 class="vedlys-h">Kokios alergijos?</h2>
-        <p class="vedlys-lead">Pažymėkite, jei kas nors šeimoje turi alergiją. Jei alergijų nėra, tiesiog spauskite „Toliau“. Ingredientus visada patikrinkite patys.</p>
-        <div class="chips">${allergens.map(a => `<button type="button" class="chip ${ans.allergies.includes(a.id) ? 'on' : ''}" data-ob="alg" data-v="${esc(a.id)}">${esc(a.name)}</button>`).join('')}</div>`;
-    }
-    if (id === 'dislikes') {
-      return `<h2 class="vedlys-h">Ko nevalgote?</h2>
-        <p class="vedlys-lead">Pažymėkite, ko šeima nevalgo arba nemėgsta. Tai galima pakeisti bet kada.</p>
-        <div class="chips">${dislikes.map(d => `<button type="button" class="chip ${ans.banned.includes(d.name) ? 'on' : ''}" data-ob="ban" data-v="${esc(d.id)}">${esc(d.name)}</button>`).join('')}</div>`;
-    }
-    if (id === 'budget') {
-      return `<h2 class="vedlys-h">Koks savaitės biudžetas?</h2>
-        <p class="vedlys-lead">Planuotojas stengsis nesiekti šios sumos. Kainos yra apytikslės.</p>
-        <div class="vedlys-row"><div><b>Eurai per savaitę</b></div>
-          <div class="stepper">${stepper('budget', ans.budget, 10, 500, 5)}</div></div>
-        <p class="tiny muted" style="margin:14px 2px 0">Dabartinis pasirinkimas: ${esc(eur(ans.budget))}.</p>`;
-    }
-    if (id === 'quick') {
-      return `<h2 class="vedlys-h">Kiek laiko galite skirti gaminimui?</h2>
-        <p class="vedlys-lead">Jei darbo dienomis skubate, planuotojas parinks greitesnius patiekalus. Jei tinkamų nėra, riba švelninama.</p>
-        <div class="chips">
-          <button type="button" class="chip ${ans.quickBf ? 'on' : ''}" data-ob="quick" data-k="bf">Darbo dienų pusryčiai ≤ 15 min</button>
-          <button type="button" class="chip ${ans.quickDn ? 'on' : ''}" data-ob="quick" data-k="dn">Vakarienė darbo dienomis ≤ 30 min</button>
-        </div>`;
-    }
-    return `<div class="vedlys-hero done">
-        <div class="vedlys-emoji" aria-hidden="true">🎉</div>
-        <h2 class="vedlys-h">Viskas paruošta!</h2>
-        <p>Sudarysime savaitės valgiaraštį pagal jūsų atsakymus. Nustatymus visada galėsite pakeisti skiltyje „Šeima“.</p>
-      </div>
-      <ul class="vedlys-sum">${summaryLines().map(t => `<li>${t}</li>`).join('')}</ul>`;
+    /* extras */
+    return `<h2 class="vedlys-h">Biudžetas ir laikas</h2>
+      <p class="vedlys-lead">Dar du dalykai – ir planas bus paruoštas. Viską galėsite pakeisti skiltyje „Šeima“.</p>
+        <h3 class="vedlys-h2" id="ob-budget-l">Koks savaitės biudžetas?</h3>
+        <div class="vedlys-row"><div><label for="ob-budget"><b>Eurų per savaitę</b></label></div>
+          <div class="stepper"><button type="button" data-ob="bstep" data-d="-5" aria-label="Mažinti biudžetą 5 eurais">−</button><input id="ob-budget" class="ob-num" type="number" inputmode="numeric" min="10" max="500" step="5" value="${ans.budget}" aria-describedby="ob-budget-n"><button type="button" data-ob="bstep" data-d="5" aria-label="Didinti biudžetą 5 eurais">+</button></div></div>
+        <p class="tiny muted" id="ob-budget-n" style="margin:0 2px 4px">Visai šeimai, visiems savaitės valgiams. Skaičiuojamos pilnos pakuotės, be prekių, kurias jau turite namie. Skaičių galite įrašyti ranka.</p>
+        <h3 class="vedlys-h2" id="ob-store-l">Kurioje parduotuvėje daugiausia perkate?</h3>
+        <div class="chips" role="radiogroup" aria-labelledby="ob-store-l" id="ob-stores">${[['', 'Pigiausia']].concat((T.STORES || []).map(s => [s.id, s.name])).map(([v, n]) => `<button type="button" role="radio" aria-checked="${ans.store === v}" class="chip ${ans.store === v ? 'on' : ''}" data-ob="store" data-v="${v}">${esc(n)}</button>`).join('')}</div>
+      <h3 class="vedlys-h2" id="ob-quick-l">Kiek laiko galite skirti gaminimui?</h3>
+      <p class="vedlys-lead" style="margin-bottom:10px">Jei darbo dienomis skubate, planuotojas parinks greitesnius patiekalus. Jei tinkamų nėra, riba švelninama.</p>
+      <div class="chips" role="group" aria-labelledby="ob-quick-l">
+        <button type="button" class="chip ${ans.quickBf ? 'on' : ''}" data-ob="quick" data-k="bf" aria-pressed="${ans.quickBf}">Darbo dienų pusryčiai iki 15 min.</button>
+        <button type="button" class="chip ${ans.quickDn ? 'on' : ''}" data-ob="quick" data-k="dn" aria-pressed="${ans.quickDn}">Vakarienė darbo dienomis iki 30 min.</button>
+      </div>`;
   }
 
-  function stepper(key, val, min, max, stepBy) {
-    const s = stepBy || 1;
-    return `<button type="button" data-ob="step" data-k="${key}" data-d="-${s}" aria-label="Mažiau">−</button><b>${val}</b><button type="button" data-ob="step" data-k="${key}" data-d="${s}" aria-label="Daugiau">+</button>`;
+  function paint() {
+    if (!root) return;
+    const id = STEPS[step];
+    const welcome = id === 'welcome', last = step === STEPS.length - 1;
+    const firstStep = rerun ? step === 1 : step === 0;
+    const pct = (Math.max(step, 0) / (STEPS.length - 1)) * 100;
+    const rd = ready();
+    root.innerHTML = `
+      <div class="vedlys-in">
+        <div class="vedlys-top">
+          <div class="vedlys-topline"><div class="vedlys-bar" role="progressbar" aria-valuemin="1" aria-valuemax="${STEPS.length}" aria-valuenow="${step + 1}" aria-label="Eiga: ${step + 1} iš ${STEPS.length}"><i style="width:${welcome ? 8 : pct}%"></i></div>
+          <button type="button" class="vedlys-close" data-ob="close" aria-label="Uždaryti vedlį">✕</button></div>
+        </div>
+        <div class="vedlys-body" id="vedlys-body">${stepBody(id)}</div>
+        ${welcome ? '' : `<div class="vedlys-nav-wrap">
+          ${last ? '' : `<button type="button" class="vedlys-now" data-ob="now" ${rd ? '' : 'disabled'}>Sudaryti planą dabar</button>`}
+          <div class="vedlys-nav">
+            ${firstStep ? '' : '<button type="button" class="btn plain" data-ob="back">Atgal</button>'}
+            ${last ? `<button type="button" class="btn grow" data-ob="finish" ${rd ? '' : 'disabled'}>Sudaryti planą</button>` : '<button type="button" class="btn grow" data-ob="next">Toliau</button>'}
+          </div>${!rd ? loadingNote() : ''}</div>`}
+      </div>`;
+    const h = root.querySelector('.vedlys-h');
+    if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
   }
 
-  function summaryLines() {
-    const T = api();
-    const lines = [];
-    const people = [];
-    people.push(ans.adults + ' ' + plw(ans.adults, 'suaugusysis', 'suaugusieji', 'suaugusiųjų'));
-    if (ans.children) people.push(ans.children + ' ' + plw(ans.children, 'vaikas', 'vaikai', 'vaikų'));
-    lines.push(esc(people.join(', ')));
-    const meat = MEAT.find(m => m.id === ans.meat);
-    if (meat) lines.push(esc(meat.name));
-    if (ans.allergies.length && T) {
-      const names = ans.allergies.map(id => { const a = T.ALLERGENS.find(x => x.id === id); return a ? a.name.toLowerCase() : id; });
-      lines.push('Alergijos: ' + esc(names.join(', ')));
-    } else lines.push('Alergijų nenurodyta');
-    if (ans.banned.length) lines.push('Nevalgo: ' + esc(ans.banned.join(', ')));
-    lines.push('Biudžetas: ' + esc(eur(ans.budget)));
-    if (ans.quickBf || ans.quickDn) {
-      const q = [];
-      if (ans.quickBf) q.push('greiti pusryčiai darbo dienomis');
-      if (ans.quickDn) q.push('greita vakarienė darbo dienomis');
-      lines.push(esc(q.join(' ir ')).replace(/^./, c => c.toUpperCase()));
-    }
-    return lines;
+  /* Atnaujina tik mygtukų „paruošta“ būseną, kai duomenys įsikelia. */
+  function refresh() {
+    if (!root || !open) return;
+    const rd = ready();
+    root.querySelectorAll('[data-ob="finish"],[data-ob="quickgo"],[data-ob="now"]').forEach(b => { b.disabled = !rd; });
+    const ln = root.querySelector('#ob-loading'); if (ln && rd) ln.remove();
   }
 
-  function clamp(key, d) {
-    const n = Number(d);
-    if (key === 'adults') ans.adults = Math.max(1, Math.min(10, ans.adults + n));
-    else if (key === 'children') ans.children = Math.max(0, Math.min(10, ans.children + n));
-    else if (key === 'budget') ans.budget = Math.max(10, Math.min(500, ans.budget + n));
+  /* ---------- Pakeitimai vietoje (be perpiešimo ir fokuso pametimo) ---------- */
+  function setPressed(btn, on) { btn.classList.toggle('on', on); btn.setAttribute('aria-pressed', String(on)); }
+  function syncAlgWho() {
+    const wrap = root.querySelector('#ob-algwho'); if (!wrap) return;
+    const many = ans.adults + ans.children > 1;
+    wrap.hidden = !(ans.allergies.length > 0 && many);
+    const mem = wrap.querySelector('#ob-algmembers'), note = wrap.querySelector('#ob-algnote');
+    mem.hidden = note.hidden = !ans.algSome;
+    mem.innerHTML = memberKeys().map(m => `<button type="button" class="chip ${ans.algOnly.includes(m.k) ? 'on' : ''}" data-ob="algmember" data-v="${m.k}" aria-pressed="${ans.algOnly.includes(m.k)}">${esc(m.n)}</button>`).join('');
   }
 
   function onClick(e) {
-    const b = e.target.closest('[data-ob]'); if (!b) return;
-    const act = b.dataset.ob;
+    const b = e.target.closest('[data-ob]'); if (!b || b.disabled) return;
+    const act = b.dataset.ob, T = api();
+    if (act === 'close') { cancel(); return; }
+    if (act === 'quickgo') { finish(); return; }
+    if (act === 'custom') { step = 1; paint(); return; }
     if (act === 'next') { step = Math.min(STEPS.length - 1, step + 1); paint(); return; }
-    if (act === 'back') { step = Math.max(0, step - 1); paint(); return; }
-    if (act === 'skip') { finish({ generatePlan: true }); return; }
-    if (act === 'finish') { finish({ generatePlan: true }); return; }
-    if (act === 'step') { clamp(b.dataset.k, b.dataset.d); paint(); return; }
-    if (act === 'meat') { ans.meat = b.dataset.v; paint(); return; }
+    if (act === 'back') { step = Math.max(rerun ? 1 : 0, step - 1); paint(); return; }
+    if (act === 'now' || act === 'finish') { finish(); return; }
+    if (act === 'step') {
+      const k = b.dataset.k, n = Number(b.dataset.d);
+      if (k === 'adults') ans.adults = Math.max(1, Math.min(10, ans.adults + n));
+      else ans.children = Math.max(0, Math.min(10, ans.children + n));
+      ans.algOnly = ans.algOnly.filter(x => memberKeys().some(m => m.k === x));
+      const out = root.querySelector('#ob-v-' + k); if (out) out.textContent = ans[k];
+      return;
+    }
+    if (act === 'bstep') {
+      const inp = root.querySelector('#ob-budget');
+      ans.budget = Math.max(10, Math.min(500, (Number(inp.value) || ans.budget) + Number(b.dataset.d)));
+      inp.value = ans.budget; return;
+    }
+    if (act === 'store') {
+      ans.store = b.dataset.v;
+      root.querySelectorAll('[data-ob="store"]').forEach(x => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-checked', String(on)); });
+      return;
+    }
+    if (act === 'meat') {
+      ans.meat = b.dataset.v;
+      root.querySelectorAll('[data-ob="meat"]').forEach(x => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-checked', String(on)); });
+      return;
+    }
     if (act === 'alg') {
-      const id = b.dataset.v;
-      const i = ans.allergies.indexOf(id);
+      const id = b.dataset.v, i = ans.allergies.indexOf(id);
       if (i >= 0) ans.allergies.splice(i, 1); else ans.allergies.push(id);
-      paint(); return;
+      setPressed(b, i < 0); syncAlgWho(); return;
+    }
+    if (act === 'algsome') { ans.algSome = !ans.algSome; setPressed(b, ans.algSome); syncAlgWho(); return; }
+    if (act === 'algmember') {
+      const i = ans.algOnly.indexOf(b.dataset.v);
+      if (i >= 0) ans.algOnly.splice(i, 1); else ans.algOnly.push(b.dataset.v);
+      setPressed(b, i < 0); return;
     }
     if (act === 'ban') {
-      const T = api(); const d = (T.DISLIKES || []).find(x => x.id === b.dataset.v);
-      if (!d) return;
-      const i = ans.banned.indexOf(d.name);
-      if (i >= 0) ans.banned.splice(i, 1); else ans.banned.push(d.name);
-      paint(); return;
+      const wrap = root.querySelector('#ob-ban');
+      if (b.dataset.v === '__none') { ans.banned = []; }
+      else {
+        const d = (T.DISLIKES || []).find(x => x.id === b.dataset.v); if (!d) return;
+        const i = ans.banned.indexOf(d.name);
+        if (i >= 0) ans.banned.splice(i, 1); else ans.banned.push(d.name);
+      }
+      wrap.querySelectorAll('[data-ob="ban"]').forEach(x => {
+        const d = (T.DISLIKES || []).find(y => y.id === x.dataset.v);
+        setPressed(x, x.dataset.v === '__none' ? ans.banned.length === 0 : !!(d && ans.banned.includes(d.name)));
+      });
+      return;
     }
     if (act === 'quick') {
-      if (b.dataset.k === 'bf') ans.quickBf = !ans.quickBf;
-      if (b.dataset.k === 'dn') ans.quickDn = !ans.quickDn;
-      paint();
+      if (b.dataset.k === 'bf') ans.quickBf = !ans.quickBf; else ans.quickDn = !ans.quickDn;
+      setPressed(b, b.dataset.k === 'bf' ? ans.quickBf : ans.quickDn);
     }
+  }
+
+  function onInput(e) {
+    if (e.target && e.target.id === 'ob-budget') {
+      const v = Number(e.target.value);
+      if (v > 0) ans.budget = Math.max(10, Math.min(500, Math.round(v)));
+    }
+  }
+  function onChange(e) {
+    if (e.target && e.target.id === 'ob-budget') e.target.value = ans.budget;
   }
 
   function onKey(e) {
     if (!open) return;
-    if (e.key === 'Escape' && STEPS[step] !== 'done') { e.preventDefault(); finish({ generatePlan: true }); return; }
+    if (e.key === 'Escape') { e.preventDefault(); cancel(); return; }
     if (e.key !== 'Tab' || !root) return;
     const f = focusable(); if (f.length < 2) return;
     const first = f[0], last = f[f.length - 1];
@@ -234,43 +274,51 @@
     else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
   }
 
-  function ensureFamily(T) {
-    const S = T.S;
-    const make = (kind, i, n) => ({
-      id: T.uid(),
-      name: kind === 'vaikas' ? (n === 1 ? 'Vaikas' : 'Vaikas ' + (i + 1)) : (n === 1 ? 'Suaugęs' : 'Suaugęs ' + (i + 1)),
-      kind, meat: 'yes', allergies: [], diets: [], goal: 'none', banned: ''
-    });
-    let adults = (S.members || []).filter(m => m.kind !== 'vaikas');
-    let kids = (S.members || []).filter(m => m.kind === 'vaikas');
-    if (!S.members || !S.members.length) {
-      S._qa = ans.adults; S._qc = ans.children;
-      T.seedFamily(true);
-      return;
-    }
-    while (adults.length < ans.adults) adults.push(make('suauges', adults.length, ans.adults));
-    if (adults.length > ans.adults) adults = adults.slice(0, ans.adults);
-    if (ans.adults === 1 && adults[0] && /^Suaugęs( \d+)?$/.test(adults[0].name)) adults[0].name = 'Suaugęs';
-    while (kids.length < ans.children) kids.push(make('vaikas', kids.length, ans.children));
-    if (kids.length > ans.children) kids = kids.slice(0, ans.children);
-    if (ans.children === 1 && kids[0] && /^Vaikas( \d+)?$/.test(kids[0].name)) kids[0].name = 'Vaikas';
+  /* ---------- Atsakymų taikymas ---------- */
+  const make = (T, kind, i, n) => ({
+    id: T.uid(),
+    name: kind === 'vaikas' ? (n === 1 ? 'Vaikas' : 'Vaikas ' + (i + 1)) : (n === 1 ? 'Suaugusysis' : 'Suaugusysis ' + (i + 1)),
+    kind, meat: 'yes', allergies: [], diets: [], goal: 'none', banned: '', nofish: false
+  });
+
+  /* Pakartojant vedlį: bevardžiai nariai pritaikomi, vardiniai nepaliečiami, šalinant narius – patvirtinimas. */
+  function adjustMembers(T) {
+    const S = T.S; const added = new Set();
+    let adults = S.members.filter(m => m.kind !== 'vaikas'), kids = S.members.filter(m => m.kind === 'vaikas');
+    const fit = (list, want, kind) => {
+      while (list.length < want) { const m = make(T, kind, list.length, want); list.push(m); added.add(m.id); }
+      if (list.length > want) {
+        const drop = list.slice(want);
+        const names = drop.map(m => m.name).join(', ');
+        if (confirm('Pašalinti šeimos narius: ' + names + '?')) list = list.slice(0, want);
+      }
+      return list;
+    };
+    adults = fit(adults, ans.adults, 'suauges'); kids = fit(kids, ans.children, 'vaikas');
+    if (adults.length === 1 && /^Suaugusysis( \d+)?$|^Suaugęs( \d+)?$/.test(adults[0].name)) adults[0].name = 'Suaugusysis';
+    if (kids.length === 1 && /^Vaikas( \d+)?$/.test(kids[0].name)) kids[0].name = 'Vaikas';
     S.members = adults.concat(kids);
+    return added;
   }
 
   function applyAnswers() {
     const T = api(); if (!T) return;
     const S = T.S;
-    ensureFamily(T);
+    let added = null;
+    if (!S.members || !S.members.length) { S._qa = ans.adults; S._qc = ans.children; T.seedFamily(true); added = 'all'; }
+    else added = adjustMembers(T);
+    const idx = { a: 0, c: 0 };
     (S.members || []).forEach(m => {
-      m.meat = ans.meat === 'no' ? 'no' : 'yes';
-      m.diets = ans.meat === 'nopork' ? ['nopork'] : (m.diets || []).filter(d => d !== 'nopork' && d !== 'veg' && d !== 'nofish');
-      m.allergies = ans.allergies.slice();
+      const key = (m.kind === 'vaikas' ? 'c' : 'a') + (idx[m.kind === 'vaikas' ? 'c' : 'a']++);
+      if (added !== 'all' && !(added.has(m.id) || GENERIC_NAME.test(m))) return;
+      T.setMeatMode(m, ans.meat);
+      m.allergies = (!ans.algSome || !ans.algOnly.length || ans.algOnly.includes(key)) ? ans.allergies.slice() : [];
       m.banned = ans.banned.join(', ');
     });
     if (ans.budget > 0) S.budget = ans.budget;
+    S.prefStore = ans.store || '';
     S.quick = { bf: !!ans.quickBf, dn: !!ans.quickDn };
-    S.onboarded = true;
-    S.started = true;
+    S.onboarded = true; S.started = true;
     if (T.migrateMembers) T.migrateMembers();
     T.save();
   }
@@ -279,25 +327,22 @@
     if (root) root.hidden = true;
     open = false;
     hideChrome(false);
-    if (prevFocus && typeof prevFocus.focus === 'function') {
-      try { prevFocus.focus(); } catch (e) { /* elementas jau pašalintas */ }
-    }
+    if (prevFocus && typeof prevFocus.focus === 'function') { try { prevFocus.focus(); } catch (e) { /* elementas jau pašalintas */ } }
     prevFocus = null;
   }
 
-  function finish(opts) {
-    const generatePlan = !!(opts && opts.generatePlan);
+  /* Uždarymas (Esc, ✕): nieko nesudaro ir neišsaugo. */
+  function cancel() { suppressed = true; closeOverlay(); }
+
+  function finish() {
+    const T = api(); if (!T || !T.ready) return;      /* kol receptai neparuošti – plano nesudarome */
     applyAnswers();
     closeOverlay();
-    const T = api(); if (!T) return;
-    if (generatePlan) {
-      const missing = T.generate() || [];
-      if (location.hash !== '#/planas') location.hash = '#/planas';
-      else T.render();
-      T.toast('Planas sudarytas');
-    } else {
-      T.render();
-    }
+    const before = T.S.plan;
+    T.generate();
+    const ok = T.S.plan !== before && T.S.plan && Object.keys(T.S.plan.slots).length > 0;
+    if (location.hash !== '#/planas') location.hash = '#/planas'; else T.render();
+    T.toast(ok ? 'Planas sudarytas' : 'Nepavyko sudaryti plano. Patikrinkite apribojimus skiltyje „Šeima“.');
   }
 
   function openWizard(opts) {
@@ -305,26 +350,24 @@
     rerun = !!(opts && opts.rerun);
     if (rerun) prefillFromState();
     else Object.assign(ans, defaultAns(), { budget: (T.S && T.S.budget) || 80 });
-    step = 0;
+    step = rerun ? 1 : 0;
     if (!root) {
       root = document.createElement('div');
-      root.id = 'vedlys';
-      root.className = 'vedlys';
-      root.setAttribute('role', 'dialog');
-      root.setAttribute('aria-modal', 'true');
-      root.setAttribute('aria-label', 'Pradžios vedlys');
+      root.id = 'vedlys'; root.className = 'vedlys';
+      root.setAttribute('role', 'dialog'); root.setAttribute('aria-modal', 'true'); root.setAttribute('aria-label', 'Pradžios vedlys');
       root.addEventListener('click', onClick);
+      root.addEventListener('input', onInput);
+      root.addEventListener('change', onChange);
       document.addEventListener('keydown', onKey);
       document.body.appendChild(root);
     }
     prevFocus = document.activeElement;
-    root.hidden = false;
-    open = true;
+    root.hidden = false; open = true;
     hideChrome(true);
     paint();
   }
 
-  function start(opts) { openWizard(opts || { rerun: true }); }
+  function start(opts) { suppressed = false; openWizard(opts || { rerun: true }); }
 
   function dismiss() {
     const T = api();
@@ -334,11 +377,11 @@
   }
 
   function sync() {
-    if (open) return;
-    if (shouldShow()) openWizard({ rerun: false });
+    if (open) { refresh(); return; }
+    if (!suppressed && shouldShow()) openWizard({ rerun: false });
   }
 
-  window.__vedlys = { start, sync, dismiss, shouldShow, get open() { return open; }, get step() { return STEPS[step]; } };
+  window.__vedlys = { start, sync, refresh, dismiss, cancel, shouldShow, get open() { return open; }, get step() { return STEPS[step]; } };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', sync);
   else sync();

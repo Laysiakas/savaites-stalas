@@ -40,13 +40,17 @@ Duomenų nenaudojame reklamai, profiliavimui ar rinkodarai.
 
 ## 5. Ar duomenys išsiunčiami
 
-Pirmojoje versijoje niekas neišsiunčiama iš jūsų įrenginio. Nėra paskyros, debesijos sinchronizavimo, analitikos įrankių ir reklamų tinklų. Interneto ryšys programėlės veikimui nėra būtinas.
+Jūsų šeimos duomenys – vardai, alergijos, mitybos apribojimai, planai ir pirkinių sąrašai – niekur neišsiunčiami ir lieka tik jūsų įrenginyje. Nėra paskyros, debesijos sinchronizavimo ir reklamų tinklų. Interneto ryšys programėlės veikimui nėra būtinas. Vienintelė išimtis – anoniminis lankytojų skaičiavimas (žr. 6 skyrių).
 
-Jei vėliau atsirastų funkcijų, kurioms reikia siųsti duomenis, šią politiką atnaujinsime ir paaiškinsime tai prieš pradėdami.
+Kai patys pasidalijate savaitės valgiaraščiu, pirkinių sąrašu ar receptu, nuorodoje yra tik patiekalų pavadinimai, prekių pavadinimai ir kiekiai, be šeimos narių vardų, amžiaus ar alergijų. Šie duomenys įrašomi pačioje nuorodoje, o ne mūsų serveryje: juos mato tik tie, kam nuorodą išsiunčiate. Atidarius gautą nuorodą, jūsų pačių planas ir nustatymai nekeičiami.
+
+Jei vėliau atsirastų funkcijų, kurioms reikia siųsti daugiau duomenų, šią politiką atnaujinsime ir paaiškinsime tai prieš pradėdami.
 
 ## 6. Reklama ir statistika
 
-Pirmojoje versijoje nėra reklamų ir nėra lankomumo ar naudojimo statistikos.
+Reklamų nėra. Lankytojų skaičiavimui naudojame GoatCounter: be slapukų, be asmens duomenų, renkamas tik anonimiškas apsilankymų skaičius ir puslapis. Jūsų šeima, alergijos ir planai lieka tik jūsų įrenginyje ir niekur nesiunčiami. Į statistiką nepatenka nuorodų turinys (pavyzdžiui, bendrinamo sąrašo prekės), tik puslapio pavadinimas, pavyzdžiui, „planas“ ar „pirkiniai“.
+
+GoatCounter (goatcounter.com) gali užfiksuoti apytikslius techninius duomenis, pavyzdžiui, naršyklės rūšį, ekrano dydį ir šalį. Jūsų IP adreso jis neišsaugo ir nesieja jūsų su kitomis svetainėmis. Skaičiavimas neveikia be interneto ir niekaip netrukdo naudotis programėle.
 
 ## 7. Kiek laiko saugoma ir kaip ištrinti
 

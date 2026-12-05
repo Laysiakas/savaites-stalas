@@ -1,0 +1,60 @@
+/* ===== KŪČIŲ STALAS (kucios.css) ===== */
+.kc-hero{display:flex;gap:12px;align-items:flex-start;margin:6px 0 4px;padding:4px 2px}
+.kc-hero h2{margin:0 0 4px;font-size:24px;letter-spacing:-.02em}
+.kc-hero p{margin:0;color:var(--muted);font-size:15px;line-height:1.45}
+.kc-ic{font-size:34px;line-height:1;flex:none}
+.kc-sec{font-size:18px;margin:22px 2px 8px;font-weight:720}
+.kc-sec .muted{font-weight:500;font-size:14px}
+.kc-num{width:56px;height:44px;border:0;background:transparent;text-align:center;font-size:18px;font-weight:700;-moz-appearance:textfield;appearance:textfield}
+.kc-num::-webkit-outer-spin-button,.kc-num::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.kc-people .stepper button{width:44px;height:44px}
+.kc-fam.warn{background:var(--amber-soft)}
+.kc-dishes{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.kc-dish{display:flex;align-items:stretch;background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
+.kc-dish.bad{box-shadow:inset 0 0 0 1.5px #e9b3ad,var(--shadow)}
+.kc-dish.off .kc-open{opacity:.5}
+.kc-open{flex:1;min-width:0;display:flex;align-items:center;gap:10px;padding:10px 6px 10px 12px;min-height:56px}
+.kc-no{flex:none;width:24px;height:24px;border-radius:50%;background:var(--brand-soft);color:var(--brand-d);font-size:13px;font-weight:700;display:grid;place-items:center}
+.kc-em{font-size:26px;flex:none}
+.kc-tx{display:flex;flex-direction:column;gap:2px;min-width:0}
+.kc-tx b{font-size:16px;line-height:1.25}
+.kc-tags{margin-top:4px}
+.kc-sw{flex:none;width:56px;border:0;background:transparent;cursor:pointer;display:grid;place-items:center;min-height:44px}
+.kc-sw span{width:30px;height:30px;border-radius:9px;border:2px solid #d9c9b6;background:#fff;color:#fff;display:grid;place-items:center;font-size:17px;font-weight:700}
+.kc-sw.on span{background:var(--green);border-color:var(--green)}
+.kc-price{font-size:28px;font-weight:750;letter-spacing:-.02em;color:var(--brand-d)}
+.kc-item .kc-ir{flex:none;text-align:right;min-width:56px}
+.kc-item.done .grow b{text-decoration:line-through;opacity:.6}
+.kc-card{display:flex;align-items:center;gap:12px;min-height:64px;background:linear-gradient(135deg,#fff7ea,#f8e2d3);border:1.5px solid #ecc9a8}
+.kc-card .grow{display:flex;flex-direction:column;gap:2px}
+.kc-card b{font-size:16px;line-height:1.3;color:var(--ink)}
+.kc-card .kc-ic{font-size:30px}
+.kc-go{font-size:28px;color:var(--brand-d);flex:none;padding:0 4px}
+.print-only{display:none}
+@media print{
+  .print-only{display:block}
+  span.kc-box.print-only{display:inline-grid}
+  .kc-sw,.kc-card{display:none!important}
+  .kc-hero{margin:0 0 6px}
+  .kc-hero p{font-size:12px}
+  .kc-ic{font-size:22px}
+  .kc .fade{animation:none!important;opacity:1!important}
+  .kc-hero,.kc-people,.kc-fam{display:none!important}
+  .kc-printhead h2{margin:0 0 4px;font-size:22px}
+  .kc-item{box-shadow:none!important;border-radius:0!important;background:none!important;border-bottom:1px solid #e5e5e5}
+  .kc-dishes{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px}
+  .kc-dish{box-shadow:none!important;border-bottom:1px solid #ddd;border-radius:0}
+  .kc-dish.off{display:none}
+  .kc-open{min-height:0;padding:3px 0}
+  .kc-tx b{font-size:12.5px}.kc-em{font-size:16px}.kc-no{width:18px;height:18px;font-size:10px}
+  .kc-tags .tag{font-size:9px;padding:1px 6px}
+  .kc-sec{font-size:14px;margin:10px 0 4px}
+  .kc-item{break-inside:avoid;padding:2px 0!important;min-height:0}
+  .kc-item .tiny,.kc-item .small{font-size:10px}
+  .kc-box{width:14px;height:14px;border:1.5px solid #555;border-radius:3px;place-items:center;font-size:10px;margin-right:8px;flex:none}
+  .kc-cost{border:1px solid #ccc;break-inside:avoid}
+  .kc-price{font-size:18px}
+  .kc-foot{font-size:10px;margin-top:10px;color:#444}
+  .disc{display:none!important}
+  .kc .cat{break-after:avoid;margin-top:8px}
+}

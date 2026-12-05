@@ -745,13 +745,14 @@
   },
   "cesnakai": {
    "maxima": {
-    "eur": 6.95,
+    "eur": 0.7,
     "source": "checked",
     "checked_date": "2026-12-05",
     "source_url": "https://barbora.lt/p/lietuviski-cesnakai-2-vnt",
     "product_name": "Lietuviški česnakai, 2 vnt.",
     "checked_pack": "2 vnt.",
-    "checked_eur": 1.39
+    "checked_eur": 1.39,
+    "checked_note": "Pataisyta: 2 galvutės už 1,39 € = 0,70 € už mūsų pakuotę (1 galvutė)."
    }
   }
  }

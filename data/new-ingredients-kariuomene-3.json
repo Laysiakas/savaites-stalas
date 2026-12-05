@@ -1,302 +1,412 @@
 [
-  {
-    "id": "tortilijos",
-    "name_lt": "Kvietinės tortilijos",
-    "unit": "vnt",
-    "pack_size": 8,
-    "pack_label": "8 vnt. (apie 25 cm)",
-    "prices": {
-      "maxima": {
-        "eur": 1.69,
-        "source": "estimate"
-      },
-      "lidl": {
-        "eur": 1.45,
-        "source": "estimate"
-      },
-      "iki": {
-        "eur": 1.89,
-        "source": "estimate"
-      },
-      "rimi": {
-        "eur": 1.99,
-        "source": "estimate"
-      },
-      "norfa": {
-        "eur": 1.39,
-        "source": "estimate"
-      }
-    },
-    "checked_date": "2026-12-05"
+ {
+  "id": "tortilijos",
+  "name_lt": "Kvietinės tortilijos",
+  "unit": "vnt",
+  "pack_size": 8,
+  "pack_label": "8 vnt. (apie 25 cm)",
+  "prices": {
+   "maxima": {
+    "eur": 1.69,
+    "source": "estimate",
+    "verified": false
+   },
+   "lidl": {
+    "eur": 1.45,
+    "source": "estimate",
+    "verified": false
+   },
+   "iki": {
+    "eur": 1.89,
+    "source": "estimate",
+    "verified": false
+   },
+   "rimi": {
+    "eur": 1.99,
+    "source": "estimate",
+    "verified": false
+   },
+   "norfa": {
+    "eur": 1.39,
+    "source": "estimate",
+    "verified": false
+   }
   },
-  {
-    "id": "kokosu-pienas",
-    "name_lt": "Kokosų pienas",
-    "unit": "ml",
-    "pack_size": 400,
-    "pack_label": "400 ml",
-    "prices": {
-      "maxima": {
-        "eur": 1.79,
-        "source": "estimate"
-      },
-      "lidl": {
-        "eur": 1.59,
-        "source": "estimate"
-      },
-      "iki": {
-        "eur": 1.99,
-        "source": "estimate"
-      },
-      "rimi": {
-        "eur": 2.09,
-        "source": "estimate"
-      },
-      "norfa": {
-        "eur": 1.49,
-        "source": "estimate"
-      }
-    },
-    "checked_date": "2026-12-05"
+  "allergens": [
+   "gluten"
+  ],
+  "may_contain": [
+   "milk"
+  ],
+  "allergens_verified": false,
+  "check_label": true,
+  "kcal": 190,
+  "protein": 5,
+  "category": "kruopos"
+ },
+ {
+  "id": "kokosu-pienas",
+  "name_lt": "Kokosų pienas",
+  "unit": "ml",
+  "pack_size": 400,
+  "pack_label": "400 ml",
+  "prices": {
+   "maxima": {
+    "eur": 1.79,
+    "source": "estimate",
+    "verified": false
+   },
+   "lidl": {
+    "eur": 1.59,
+    "source": "estimate",
+    "verified": false
+   },
+   "iki": {
+    "eur": 1.99,
+    "source": "estimate",
+    "verified": false
+   },
+   "rimi": {
+    "eur": 2.09,
+    "source": "estimate",
+    "verified": false
+   },
+   "norfa": {
+    "eur": 1.49,
+    "source": "estimate",
+    "verified": false
+   }
   },
-  {
-    "id": "kario-prieskoniai",
-    "name_lt": "Kario prieskonių mišinys",
-    "unit": "g",
-    "pack_size": 40,
-    "pack_label": "40 g",
-    "prices": {
-      "maxima": {
-        "eur": 1.29,
-        "source": "estimate"
-      },
-      "lidl": {
-        "eur": 1.09,
-        "source": "estimate"
-      },
-      "iki": {
-        "eur": 1.39,
-        "source": "estimate"
-      },
-      "rimi": {
-        "eur": 1.49,
-        "source": "estimate"
-      },
-      "norfa": {
-        "eur": 0.99,
-        "source": "estimate"
-      }
-    },
-    "checked_date": "2026-12-05"
+  "allergens": [],
+  "may_contain": [],
+  "allergens_verified": true,
+  "kcal": 180,
+  "protein": 1.8,
+  "category": "kita"
+ },
+ {
+  "id": "kario-prieskoniai",
+  "name_lt": "Kario prieskonių mišinys",
+  "unit": "g",
+  "pack_size": 40,
+  "pack_label": "40 g",
+  "prices": {
+   "maxima": {
+    "eur": 1.29,
+    "source": "estimate",
+    "verified": false
+   },
+   "lidl": {
+    "eur": 1.09,
+    "source": "estimate",
+    "verified": false
+   },
+   "iki": {
+    "eur": 1.39,
+    "source": "estimate",
+    "verified": false
+   },
+   "rimi": {
+    "eur": 1.49,
+    "source": "estimate",
+    "verified": false
+   },
+   "norfa": {
+    "eur": 0.99,
+    "source": "estimate",
+    "verified": false
+   }
   },
-  {
-    "id": "ryziu-makaronai",
-    "name_lt": "Ryžių makaronai",
-    "unit": "g",
-    "pack_size": 250,
-    "pack_label": "250 g",
-    "prices": {
-      "maxima": {
-        "eur": 1.99,
-        "source": "estimate"
-      },
-      "lidl": {
-        "eur": 1.69,
-        "source": "estimate"
-      },
-      "iki": {
-        "eur": 2.19,
-        "source": "estimate"
-      },
-      "rimi": {
-        "eur": 2.29,
-        "source": "estimate"
-      },
-      "norfa": {
-        "eur": 1.59,
-        "source": "estimate"
-      }
-    },
-    "checked_date": "2026-12-05"
+  "allergens": [],
+  "may_contain": [
+   "celery",
+   "gluten",
+   "mustard"
+  ],
+  "allergens_verified": false,
+  "check_label": true,
+  "kcal": 325,
+  "protein": 13,
+  "category": "prieskoniai"
+ },
+ {
+  "id": "ryziu-makaronai",
+  "name_lt": "Ryžių makaronai",
+  "unit": "g",
+  "pack_size": 250,
+  "pack_label": "250 g",
+  "prices": {
+   "maxima": {
+    "eur": 1.99,
+    "source": "estimate",
+    "verified": false
+   },
+   "lidl": {
+    "eur": 1.69,
+    "source": "estimate",
+    "verified": false
+   },
+   "iki": {
+    "eur": 2.19,
+    "source": "estimate",
+    "verified": false
+   },
+   "rimi": {
+    "eur": 2.29,
+    "source": "estimate",
+    "verified": false
+   },
+   "norfa": {
+    "eur": 1.59,
+    "source": "estimate",
+    "verified": false
+   }
   },
-  {
-    "id": "alyvuoges",
-    "name_lt": "Alyvuogės be kauliukų",
-    "unit": "g",
-    "pack_size": 300,
-    "pack_label": "300 g (stiklainis)",
-    "prices": {
-      "maxima": {
-        "eur": 1.99,
-        "source": "estimate"
-      },
-      "lidl": {
-        "eur": 1.69,
-        "source": "estimate"
-      },
-      "iki": {
-        "eur": 2.19,
-        "source": "estimate"
-      },
-      "rimi": {
-        "eur": 2.29,
-        "source": "estimate"
-      },
-      "norfa": {
-        "eur": 1.59,
-        "source": "estimate"
-      }
-    },
-    "checked_date": "2026-12-05"
+  "allergens": [],
+  "may_contain": [],
+  "allergens_verified": true,
+  "kcal": 360,
+  "protein": 6,
+  "category": "kruopos"
+ },
+ {
+  "id": "alyvuoges",
+  "name_lt": "Alyvuogės be kauliukų",
+  "unit": "g",
+  "pack_size": 300,
+  "pack_label": "300 g (stiklainis)",
+  "prices": {
+   "maxima": {
+    "eur": 1.99,
+    "source": "estimate",
+    "verified": false
+   },
+   "lidl": {
+    "eur": 1.69,
+    "source": "estimate",
+    "verified": false
+   },
+   "iki": {
+    "eur": 2.19,
+    "source": "estimate",
+    "verified": false
+   },
+   "rimi": {
+    "eur": 2.29,
+    "source": "estimate",
+    "verified": false
+   },
+   "norfa": {
+    "eur": 1.59,
+    "source": "estimate",
+    "verified": false
+   }
   },
-  {
-    "id": "imbieras",
-    "name_lt": "Šviežias imbieras",
-    "unit": "g",
-    "pack_size": 100,
-    "pack_label": "100 g",
-    "prices": {
-      "maxima": {
-        "eur": 0.89,
-        "source": "estimate"
-      },
-      "lidl": {
-        "eur": 0.79,
-        "source": "estimate"
-      },
-      "iki": {
-        "eur": 0.99,
-        "source": "estimate"
-      },
-      "rimi": {
-        "eur": 1.09,
-        "source": "estimate"
-      },
-      "norfa": {
-        "eur": 0.69,
-        "source": "estimate"
-      }
-    },
-    "checked_date": "2026-12-05"
+  "allergens": [],
+  "may_contain": [],
+  "allergens_verified": true,
+  "kcal": 115,
+  "protein": 0.8,
+  "category": "darzoves"
+ },
+ {
+  "id": "imbieras",
+  "name_lt": "Šviežias imbieras",
+  "unit": "g",
+  "pack_size": 100,
+  "pack_label": "100 g",
+  "prices": {
+   "maxima": {
+    "eur": 0.89,
+    "source": "estimate",
+    "verified": false
+   },
+   "lidl": {
+    "eur": 0.79,
+    "source": "estimate",
+    "verified": false
+   },
+   "iki": {
+    "eur": 0.99,
+    "source": "estimate",
+    "verified": false
+   },
+   "rimi": {
+    "eur": 1.09,
+    "source": "estimate",
+    "verified": false
+   },
+   "norfa": {
+    "eur": 0.69,
+    "source": "estimate",
+    "verified": false
+   }
   },
-  {
-    "id": "italiskos-zoleles",
-    "name_lt": "Itališkos žolelės (džiovintos)",
-    "unit": "g",
-    "pack_size": 20,
-    "pack_label": "20 g",
-    "prices": {
-      "maxima": {
-        "eur": 0.99,
-        "source": "estimate"
-      },
-      "lidl": {
-        "eur": 0.85,
-        "source": "estimate"
-      },
-      "iki": {
-        "eur": 1.09,
-        "source": "estimate"
-      },
-      "rimi": {
-        "eur": 1.19,
-        "source": "estimate"
-      },
-      "norfa": {
-        "eur": 0.75,
-        "source": "estimate"
-      }
-    },
-    "checked_date": "2026-12-05"
+  "allergens": [],
+  "may_contain": [],
+  "allergens_verified": true,
+  "kcal": 80,
+  "protein": 1.8,
+  "category": "darzoves"
+ },
+ {
+  "id": "italiskos-zoleles",
+  "name_lt": "Itališkos žolelės (džiovintos)",
+  "unit": "g",
+  "pack_size": 20,
+  "pack_label": "20 g",
+  "prices": {
+   "maxima": {
+    "eur": 0.99,
+    "source": "estimate",
+    "verified": false
+   },
+   "lidl": {
+    "eur": 0.85,
+    "source": "estimate",
+    "verified": false
+   },
+   "iki": {
+    "eur": 1.09,
+    "source": "estimate",
+    "verified": false
+   },
+   "rimi": {
+    "eur": 1.19,
+    "source": "estimate",
+    "verified": false
+   },
+   "norfa": {
+    "eur": 0.75,
+    "source": "estimate",
+    "verified": false
+   }
   },
-  {
-    "id": "aitrioji-paprika",
-    "name_lt": "Aitriosios paprikos milteliai",
-    "unit": "g",
-    "pack_size": 30,
-    "pack_label": "30 g",
-    "prices": {
-      "maxima": {
-        "eur": 0.89,
-        "source": "estimate"
-      },
-      "lidl": {
-        "eur": 0.79,
-        "source": "estimate"
-      },
-      "iki": {
-        "eur": 0.99,
-        "source": "estimate"
-      },
-      "rimi": {
-        "eur": 1.09,
-        "source": "estimate"
-      },
-      "norfa": {
-        "eur": 0.69,
-        "source": "estimate"
-      }
-    },
-    "checked_date": "2026-12-05"
+  "allergens": [],
+  "may_contain": [],
+  "allergens_verified": true,
+  "kcal": 265,
+  "protein": 11,
+  "category": "prieskoniai"
+ },
+ {
+  "id": "aitrioji-paprika",
+  "name_lt": "Aitriosios paprikos milteliai",
+  "unit": "g",
+  "pack_size": 30,
+  "pack_label": "30 g",
+  "prices": {
+   "maxima": {
+    "eur": 0.89,
+    "source": "estimate",
+    "verified": false
+   },
+   "lidl": {
+    "eur": 0.79,
+    "source": "estimate",
+    "verified": false
+   },
+   "iki": {
+    "eur": 0.99,
+    "source": "estimate",
+    "verified": false
+   },
+   "rimi": {
+    "eur": 1.09,
+    "source": "estimate",
+    "verified": false
+   },
+   "norfa": {
+    "eur": 0.69,
+    "source": "estimate",
+    "verified": false
+   }
   },
-  {
-    "id": "kuminas",
-    "name_lt": "Kuminas (maltas)",
-    "unit": "g",
-    "pack_size": 30,
-    "pack_label": "30 g",
-    "prices": {
-      "maxima": {
-        "eur": 1.29,
-        "source": "estimate"
-      },
-      "lidl": {
-        "eur": 1.09,
-        "source": "estimate"
-      },
-      "iki": {
-        "eur": 1.39,
-        "source": "estimate"
-      },
-      "rimi": {
-        "eur": 1.49,
-        "source": "estimate"
-      },
-      "norfa": {
-        "eur": 0.99,
-        "source": "estimate"
-      }
-    },
-    "checked_date": "2026-12-05"
+  "allergens": [],
+  "may_contain": [],
+  "allergens_verified": true,
+  "kcal": 318,
+  "protein": 12,
+  "category": "prieskoniai"
+ },
+ {
+  "id": "kuminas",
+  "name_lt": "Kuminas (maltas)",
+  "unit": "g",
+  "pack_size": 30,
+  "pack_label": "30 g",
+  "prices": {
+   "maxima": {
+    "eur": 1.29,
+    "source": "estimate",
+    "verified": false
+   },
+   "lidl": {
+    "eur": 1.09,
+    "source": "estimate",
+    "verified": false
+   },
+   "iki": {
+    "eur": 1.39,
+    "source": "estimate",
+    "verified": false
+   },
+   "rimi": {
+    "eur": 1.49,
+    "source": "estimate",
+    "verified": false
+   },
+   "norfa": {
+    "eur": 0.99,
+    "source": "estimate",
+    "verified": false
+   }
   },
-  {
-    "id": "kurkuma",
-    "name_lt": "Kurkuma (malta)",
-    "unit": "g",
-    "pack_size": 30,
-    "pack_label": "30 g",
-    "prices": {
-      "maxima": {
-        "eur": 1.29,
-        "source": "estimate"
-      },
-      "lidl": {
-        "eur": 1.09,
-        "source": "estimate"
-      },
-      "iki": {
-        "eur": 1.39,
-        "source": "estimate"
-      },
-      "rimi": {
-        "eur": 1.49,
-        "source": "estimate"
-      },
-      "norfa": {
-        "eur": 0.99,
-        "source": "estimate"
-      }
-    },
-    "checked_date": "2026-12-05"
-  }
+  "allergens": [],
+  "may_contain": [],
+  "allergens_verified": true,
+  "kcal": 375,
+  "protein": 18,
+  "category": "prieskoniai"
+ },
+ {
+  "id": "kurkuma",
+  "name_lt": "Kurkuma (malta)",
+  "unit": "g",
+  "pack_size": 30,
+  "pack_label": "30 g",
+  "prices": {
+   "maxima": {
+    "eur": 1.29,
+    "source": "estimate",
+    "verified": false
+   },
+   "lidl": {
+    "eur": 1.09,
+    "source": "estimate",
+    "verified": false
+   },
+   "iki": {
+    "eur": 1.39,
+    "source": "estimate",
+    "verified": false
+   },
+   "rimi": {
+    "eur": 1.49,
+    "source": "estimate",
+    "verified": false
+   },
+   "norfa": {
+    "eur": 0.99,
+    "source": "estimate",
+    "verified": false
+   }
+  },
+  "allergens": [],
+  "may_contain": [],
+  "allergens_verified": true,
+  "kcal": 312,
+  "protein": 10,
+  "category": "prieskoniai"
+ }
 ]
