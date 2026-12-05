@@ -54,12 +54,14 @@ const EMOJI = [[/saltibar/, '🩷'], [/kose|kosė/, '🥣'], [/blyn|varskeciai|l
 
 /* ---------- Saugykla ---------- */
 const KEY = 'savaites-stalas-v1';
-const defaults = () => ({ started: false, members: [], budget: 80, meals: ['pusryciai', 'pietus', 'vakariene'], days: [0, 1, 2, 3, 4, 5, 6], plan: null, ticks: {}, home: {}, stale: false, quick: { bf: false, dn: false }, custom: [], hide: {} });
+const defaults = () => ({ started: false, members: [], budget: 80, meals: ['pusryciai', 'pietus', 'vakariene'], days: [0, 1, 2, 3, 4, 5, 6], plan: null, ticks: {}, home: {}, stale: false, quick: { bf: false, dn: false }, theme: '', favs: [], custom: [], hide: {}, hideFor: '', hideWeek: '' });
 let S;
 try { S = Object.assign(defaults(), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { S = defaults(); }
 if (!Array.isArray(S.custom)) S.custom = [];
 S.custom = S.custom.filter(c => c && typeof c.name === 'string' && c.name.trim()).map(c => ({ id: String(c.id || Math.random().toString(36).slice(2, 9)), name: c.name.trim().slice(0, 60), qty: String(c.qty || '').slice(0, 30), cat: CATS_IDS_OK(c.cat) ? c.cat : 'kita', done: !!c.done }));
 if (!S.hide || typeof S.hide !== 'object') S.hide = {};
+if (!['lietuviu', 'italu', 'azijos', 'meksikieciu', 'graiku', 'indu'].includes(S.theme)) S.theme = '';
+if (!Array.isArray(S.favs)) S.favs = [];
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } };
 const uid = () => Math.random().toString(36).slice(2, 9);
 
@@ -92,9 +94,10 @@ function meatFrom(text) {
   if (/meat|malta mesa/.test(t)) s.add('pork');
   return s;
 }
+const NAME_OVERRIDE = { 'sultinio-kubeliai': 'Daržovių sultinio kubeliai' };
 function adaptIngredient(o) {
   const id = String(pick(o, ['id', 'key', 'slug', 'kodas']) || norm(pick(o, ['name_lt', 'name', 'pavadinimas'])).replace(/ /g, '-'));
-  const name = String(pick(o, ['name_lt', 'pavadinimas', 'name', 'title']) || id);
+  const name = NAME_OVERRIDE[id] || String(pick(o, ['name_lt', 'pavadinimas', 'name', 'title']) || id);
   const ui = unitInfo(pick(o, ['unit', 'vienetas', 'matas', 'base_unit']) || 'g');
   let pack = Number(pick(o, ['pack_size', 'packSize', 'pakuote', 'pakuotes_dydis', 'package_size']) || (o.pack && (o.pack.size || o.pack.qty)) || 0);
   if (!(pack > 0)) pack = ui.u === 'vnt' ? 1 : 1000;
@@ -121,7 +124,50 @@ function adaptIngredient(o) {
     pantry: PANTRY_DEFAULT.test(norm(name))
   };
 }
-function adaptRecipe(o, ings) {
+const CUISINES = [
+  { id: 'lietuviu', name: 'Lietuviška', emoji: '🇱🇹' },
+  { id: 'italu', name: 'Itališka', emoji: '🇮🇹' },
+  { id: 'azijos', name: 'Azijietiška', emoji: '🥢' },
+  { id: 'meksikieciu', name: 'Meksikietiška', emoji: '🇲🇽' },
+  { id: 'graiku', name: 'Graikiška', emoji: '🇬🇷' },
+  { id: 'indu', name: 'Indiška', emoji: '🇮🇳' }
+];
+const CUISINE_IDS = CUISINES.map(c => c.id);
+const cuisineName = id => (CUISINES.find(c => c.id === id) || {}).name || '';
+const cuisineEmoji = id => (CUISINES.find(c => c.id === id) || {}).emoji || '';
+function parseCuisine(raw) {
+  const n = norm(raw);
+  if (!n || n === 'ivairi' || n === 'ivairus') return '';
+  const aliases = {
+    italu: 'italu italiska italian italy italijos',
+    azijos: 'azijos azijietiska asian azia azijos virtuve',
+    meksikieciu: 'meksikieciu meksikietiska mexican meksikos meksika',
+    graiku: 'graiku graikiska greek graikijos graikija',
+    indu: 'indu indiska indian indijos indija',
+    lietuviu: 'lietuviu lietuviska lithuanian lietuvos lietuva'
+  };
+  return CUISINE_IDS.find(id => id === n || aliases[id].split(' ').includes(n)) || '';
+}
+/* Atsargi virtuvės atpažinimo taisyklė: tik aiškūs požymiai, kitaip – be žymos. Jei tinka kelios virtuvės, paliekama tuščia. */
+function inferCuisine(name, items, ings, tags) {
+  const nm = norm(name);
+  const parts = [nm, ...(tags || []).map(norm)];
+  (items || []).forEach(it => {
+    parts.push(norm(it && it.id));
+    const g = ings && it && ings[it.id];
+    if (g) { parts.push(norm(g.name), norm(g.id)); }
+  });
+  const all = parts.join(' ');
+  const hits = [];
+  if (/(pica|lazanij|rizot|spage[ct]|karbonar|carbonar)/.test(nm) || /^(makaron)/.test(nm) || /\bmakaronai su\b/.test(nm)) hits.push('italu');
+  if (/\bwok\b/.test(all) || (/\bryz/.test(all) && /soj[ou]s? padaz/.test(all))) hits.push('azijos');
+  if (/(tortilij|burit|kesadil|quesadil|burrito|takos\b|nachos|\bnacos\b)/.test(all)) hits.push('meksikieciu');
+  if (/graikisk|cacik|tzatziki/.test(all) || /^(fetos|feta)\b/.test(nm) || /\bfetos salot/.test(nm)) hits.push('graiku');
+  if (/(^|\b)(karis|kario|kariu|masala|tikka|tandoor)/.test(all)) hits.push('indu');
+  if (/(cepelin|saltibars|kugel|vedar|zemaiciu blyn)/.test(all)) hits.push('lietuviu');
+  return hits.length === 1 ? hits[0] : '';
+}
+function adaptRecipe(o, ings, cmap) {
   const id = String(pick(o, ['id', 'slug', 'key']) || uid());
   const name = String(pick(o, ['name_lt', 'pavadinimas', 'name', 'title']) || 'Receptas');
   let mealsRaw = pick(o, ['meals', 'meal', 'valgymas', 'meal_type', 'type']) || [];
@@ -167,12 +213,18 @@ function adaptRecipe(o, ings) {
   const cookMin = (cookRaw === 0 || cookRaw === '0') ? 0 : posInt(cookRaw);
   let total = posInt(pick(o, ['total_minutes', 'totalMin']));
   if (!total) total = (prep && cookMin) ? prep + cookMin : (prep || cookMin || null);
+  let cuisine = parseCuisine(pick(o, ['cuisine', 'virtuve', 'cuisine_id']));
+  if (!cuisine) cuisine = (o.tags || []).map(parseCuisine).find(Boolean) || '';
+  const mapped = parseCuisine((cmap || (typeof DB !== 'undefined' && DB.cuisineMap) || {})[id]);
+  const inferred = inferCuisine(name, items, ings, tags);
+  const cuisineSource = cuisine ? 'explicit' : (mapped ? 'map' : (inferred ? 'inferred' : ''));
+  if (!cuisine) cuisine = mapped || inferred;
   return {
     id, name, emoji, meals, time: total || 0, cookMin, prepMin: prep,
     difficulty: normDifficulty(pick(o, ['difficulty_lt', 'difficulty', 'sudetingumas'])),
     tools: strList(pick(o, ['tools_lt', 'tools', 'irankiai'])), tips: strList(pick(o, ['tips_lt', 'tips', 'patarimai'])),
     items, steps: strList(pick(o, ['steps_lt', 'steps', 'zingsniai', 'instructions'])), kcal: kcal || 0, protein: protein || 0,
-    allergens, meat, land, tags, vegan: tags.includes('vegan'), sourceUrl
+    allergens, meat, land, tags, vegan: tags.includes('vegan'), sourceUrl, cuisine, cuisineSource
   };
 }
 function posInt(v) { const n = Number(v); return Number.isFinite(n) && n > 0 ? Math.round(n) : null; }
@@ -193,6 +245,49 @@ function recipeSourceUrl(raw) {
     return u.href;
   } catch (e) { return ''; }
 }
+function safeHttp(raw) {
+  if (!raw || typeof raw !== 'string') return '';
+  try {
+    const u = new URL(raw.trim());
+    return (u.protocol === 'http:' || u.protocol === 'https:') ? u.href : '';
+  } catch (e) { return ''; }
+}
+function imageEntry(id) { const o = (DB.images || {})[id]; return o && typeof o === 'object' ? o : null; }
+function imageSrc(id) {
+  const o = imageEntry(id); if (!o) return '';
+  const f = String(o.file || '').trim().replace(/\\/g, '/');
+  if (!f || f.includes('..') || /^(https?:)?\/\//i.test(f) || f.startsWith('/')) return '';
+  const base = f.split('/').pop();
+  if (!/^[A-Za-z0-9._-]+\.(webp|jpg|jpeg|png)$/i.test(base)) return '';
+  if (/^img\/recipes\//i.test(f)) return f;
+  if (/^recipes\//i.test(f)) return 'img/' + f;
+  return 'img/recipes/' + base;
+}
+function creditHtml(id) {
+  const o = imageEntry(id); if (!o) return '';
+  if (o.generated) return '<p class="credit" id="rcredit">Iliustracija sukurta Savaitės stalas</p>';
+  const author = String(o.author || '').trim(), license = String(o.license || '').trim();
+  if (!author && !license) return '';
+  const src = safeHttp(o.source_url || o.sourceUrl), lic = safeHttp(o.license_url || o.licenseUrl);
+  const a = author ? (src ? `<a href="${esc(src)}" target="_blank" rel="noopener noreferrer">${esc(author)}</a>` : esc(author)) : '';
+  const l = license ? (lic ? `<a href="${esc(lic)}" target="_blank" rel="noopener noreferrer">${esc(license)}</a>` : esc(license)) : '';
+  const body = [a, l].filter(Boolean).join(', ');
+  return body ? `<p class="credit" id="rcredit">Nuotr.: ${body}</p>` : '';
+}
+function thumbHtml(r, cls) {
+  const src = imageSrc(r.id);
+  if (src) return `<div class="${cls || 'thumb'} has-photo"><img src="${esc(src)}" alt="" width="160" height="120" loading="lazy" data-fallback="${esc(r.emoji)}"></div>`;
+  return `<div class="${cls || 'thumb'}">${r.emoji}</div>`;
+}
+function bindImgFallback() {
+  document.querySelectorAll('img[data-fallback]').forEach(img => {
+    img.addEventListener('error', () => {
+      const wrap = img.parentElement, fb = img.dataset.fallback || '🍽️';
+      img.remove();
+      if (wrap) { wrap.classList.remove('has-photo'); wrap.textContent = fb; }
+    });
+  });
+}
 function safeDataName(f) {
   const n = String(f || '').split(/[/\\]/).pop();
   return /^[A-Za-z0-9._-]+\.json$/.test(n) ? n : '';
@@ -201,40 +296,74 @@ function mergeById(chunks) {
   const map = {};
   chunks.forEach(chunk => asArr(chunk).forEach(o => {
     const id = String(pick(o, ['id', 'key', 'slug']) || '');
-    map[id || ('_' + Object.keys(map).length)] = o;
+    const key = id || ('_' + Object.keys(map).length);
+    map[key] = map[key] ? Object.assign({}, map[key], o) : o;
   }));
   return Object.values(map);
 }
 async function loadJSON(u) { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(r.status); return r.json(); }
-function build(ingRaw, recRaw) {
+function applyPriceOverrides(ings, raw) {
+  if (!raw) return 0;
+  const block = raw.ingredients && typeof raw.ingredients === 'object' && !Array.isArray(raw.ingredients) ? raw.ingredients : raw;
+  let n = 0;
+  Object.keys(block || {}).forEach(id => {
+    const g = ings[id]; if (!g || !block[id] || typeof block[id] !== 'object') return;
+    Object.keys(block[id]).forEach(st => {
+      const p = block[id][st];
+      const eur = p && typeof p === 'object' ? Number(p.eur) : Number(p);
+      if (eur > 0) { g.prices[st] = eur; g.priced = true; n++; }
+    });
+  });
+  return n;
+}
+function parseCuisineMap(raw) {
+  const map = {};
+  const arr = Array.isArray(raw) ? raw
+    : (raw && typeof raw === 'object' ? Object.keys(raw).map(id => {
+        const v = raw[id];
+        return { id, cuisine: v && typeof v === 'object' ? v.cuisine : v };
+      }) : []);
+  arr.forEach(o => {
+    if (!o || typeof o !== 'object') return;
+    const id = String(o.id || '');
+    const c = parseCuisine(o.cuisine);
+    if (id && c) map[id] = c;
+  });
+  return map;
+}
+function build(ingRaw, recRaw, cmap) {
   const ings = {};
   asArr(ingRaw).forEach(o => { try { const i = adaptIngredient(o); ings[i.id] = i; } catch (e) { } });
   const recipes = [];
-  asArr(recRaw).forEach(o => { try { const r = adaptRecipe(o, ings); if (r.items.length && r.meals.length) recipes.push(r); } catch (e) { } });
-  return { ings, recipes };
+  asArr(recRaw).forEach(o => { try { const r = adaptRecipe(o, ings, cmap); if (r.items.length && r.meals.length) recipes.push(r); } catch (e) { } });
+  return { ings, recipes, cuisineMap: cmap || {} };
 }
 async function loadData() {
   migrateMembers();
   let db = null;
   try {
-    let ingFiles = ['ingredients.json'], recFiles = ['recipes.json'];
+    let ingFiles = ['ingredients.json'], recFiles = ['recipes.json'], mapFiles = [];
     try {
       const idx = await loadJSON('data/index.json');
       if (idx && typeof idx === 'object') {
         if (Array.isArray(idx.ingredients) && idx.ingredients.length) ingFiles = idx.ingredients;
         if (Array.isArray(idx.recipes) && idx.recipes.length) recFiles = idx.recipes;
+        if (Array.isArray(idx.maps)) mapFiles = idx.maps.map(safeDataName).filter(f => f && /^cuisine-map/.test(f));
       }
     } catch (e) { /* nėra manifesto – naudojami pagrindiniai failai */ }
     ingFiles = ingFiles.map(safeDataName).filter(Boolean);
     recFiles = recFiles.map(safeDataName).filter(Boolean);
     if (!ingFiles.length) ingFiles = ['ingredients.json'];
     if (!recFiles.length) recFiles = ['recipes.json'];
-    const [ingChunks, recChunks] = await Promise.all([
+    if (!mapFiles.length) mapFiles = ['cuisine-map.json'];
+    const [ingChunks, recChunks, mapChunks] = await Promise.all([
       Promise.all(ingFiles.map(f => loadJSON('data/' + f).catch(() => []))),
-      Promise.all(recFiles.map(f => loadJSON('data/' + f).catch(() => [])))
+      Promise.all(recFiles.map(f => loadJSON('data/' + f).catch(() => []))),
+      Promise.all(mapFiles.map(f => loadJSON('data/' + f).catch(() => null)))
     ]);
+    const cmap = Object.assign({}, ...mapChunks.filter(Boolean).map(parseCuisineMap));
     const i = mergeById(ingChunks), r = mergeById(recChunks);
-    db = build(i, r); db.source = 'pagrindinis';
+    db = build(i, r, cmap); db.source = 'pagrindinis';
     if (db.recipes.length < 8) db = null;
   } catch (e) { db = null; }
   if (!db) {
@@ -242,6 +371,18 @@ async function loadData() {
     db = build(i, r); db.source = 'atsarginis';
   }
   db.hasMeal = {}; MEALS.forEach(m => db.hasMeal[m.id] = db.recipes.some(r => r.meals.includes(m.id)));
+  db.images = {};
+  try {
+    const raw = await loadJSON('data/recipe-images.json');
+    if (raw && typeof raw === 'object' && !Array.isArray(raw)) db.images = raw;
+  } catch (e) { /* nuotraukų sąrašas neprivalomas */ }
+  db.priceOverrides = 0;
+  db.basePrices = {};
+  Object.keys(db.ings).forEach(id => { db.basePrices[id] = Object.assign({}, db.ings[id].prices); });
+  try {
+    const raw = await loadJSON('data/price-overrides.json');
+    db.priceOverrides = applyPriceOverrides(db.ings, raw);
+  } catch (e) { /* kainų pataisos neprivalomos */ }
   DB = db;
   S.meals = S.meals.filter(m => DB.hasMeal[m]);
   if (!S.meals.length) S.meals = MEALS.filter(m => DB.hasMeal[m.id]).map(m => m.id).slice(0, 3);
@@ -425,10 +566,24 @@ function quickBonus(r, limit) {
   if ((r.tags || []).some(t => norm(t) === 'greita')) b += 0.8;
   return b;
 }
+function themeOfMeal(meal) {
+  const t = S.theme;
+  if (!t || (meal !== 'pietus' && meal !== 'vakariene')) return '';
+  return t;
+}
+function themeBonus(r, meal, themedN) {
+  const t = themeOfMeal(meal);
+  if (!t) return 0;
+  const relax = themedN != null && themedN < 3;
+  if (r.cuisine === t) return relax ? 1.2 : 3.6;
+  return relax ? 0 : -0.25;
+}
 function scoreRecipe(r, ctx) {
   const { used, chosenIngs, f, goals } = ctx;
   let s = 1 + Math.random() * 0.9;
   if (ctx.limit) s += quickBonus(r, ctx.limit);
+  if (ctx.theme) s += themeBonus(r, ctx.meal, ctx.themedN);
+  if ((S.favs || []).includes(r.id) && !(used[r.id] > 0)) s += 1.15;
   s -= 2.6 * Math.pow(used[r.id] || 0, 1.4);
   if (ctx.today && ctx.today.has(r.id)) s -= 4;
   if (ctx.native && !r.meals.includes(ctx.meal)) s -= 0.35;
@@ -449,6 +604,11 @@ function generate() {
   const keys = slotKeys();
   const slots = {}, used = {}, chosenIngs = new Set();
   const per = S.budget / Math.max(keys.length, 1);
+  const themedN = {};
+  [...new Set(keys.map(k => k.split(':')[1]))].forEach(meal => {
+    const t = themeOfMeal(meal);
+    themedN[meal] = t ? mealPool(meal, f).filter(r => r.cuisine === t).length : 0;
+  });
   let missing = [];
   for (const k of keys) {
     const meal = k.split(':')[1];
@@ -457,7 +617,7 @@ function generate() {
     const cur = needs(Object.values(slots), sv); const curT = minTotal(cur);
     let best = null, bs = -1e9;
     for (const r of pool) {
-      let s = scoreRecipe(r, { used, chosenIngs, f, goals, meal, native: true, limit: quickLimit(k), today: new Set(Object.entries(slots).filter(([kk]) => kk.split(':')[0] === k.split(':')[0]).map(([, v]) => v)) });
+      let s = scoreRecipe(r, { used, chosenIngs, f, goals, meal, native: true, limit: quickLimit(k), theme: themeOfMeal(meal), themedN: themedN[meal], today: new Set(Object.entries(slots).filter(([kk]) => kk.split(':')[0] === k.split(':')[0]).map(([, v]) => v)) });
       const n2 = new Map(cur); r.items.forEach(it => n2.set(it.id, (n2.get(it.id) || 0) + it.qty * sv));
       const marg = minTotal(n2) - curT;
       s -= Math.min(2, Math.max(0, marg / per - 1) * 0.9);
@@ -476,7 +636,8 @@ function generate() {
         if (r.id === slots[k]) continue;
         const trial = Object.assign({}, slots, { [k]: r.id });
         const day = k.split(':')[0]; const sameDay = Object.entries(slots).some(([kk, v]) => kk !== k && kk.split(':')[0] === day && v === r.id);
-        const t = minTotal(needs(Object.values(trial), sv)) + 1.2 * (cnt[r.id] || 0) + (sameDay ? 3 : 0) - 0.8 * (quickBonus(r, quickLimit(k)) > 1 ? 1 : 0);
+        const meal = k.split(':')[1];
+        const t = minTotal(needs(Object.values(trial), sv)) + 1.2 * (cnt[r.id] || 0) + (sameDay ? 3 : 0) - 0.8 * (quickBonus(r, quickLimit(k)) > 1 ? 1 : 0) - 0.8 * (themeBonus(r, meal, themedN[meal]) > 1 ? 1 : 0);
         if (t < bestT - 0.01) { bestT = t; bestK = k; bestR = r.id; }
       }
     }
@@ -495,7 +656,7 @@ function alternatives(key) {
   return mealPool(meal, f).filter(r => r.id !== S.plan.slots[key]).map(r => {
     const trial = Object.assign({}, S.plan.slots, { [key]: r.id });
     const delta = minTotal(needs(Object.values(trial), S.plan.sv)) - base;
-    return { r, delta, s: scoreRecipe(r, { used, chosenIngs, f, goals: goalMix(), meal, native: true, limit: quickLimit(key) }) - delta * 0.15 };
+    return { r, delta, s: scoreRecipe(r, { used, chosenIngs, f, goals: goalMix(), meal, native: true, limit: quickLimit(key), theme: themeOfMeal(meal), themedN: themeOfMeal(meal) ? mealPool(meal, f).filter(x => x.cuisine === S.theme).length : 0 }) - delta * 0.15 };
   }).sort((a, b) => b.s - a.s);
 }
 
@@ -517,7 +678,7 @@ function mealCard(key, rid, f, opts = {}) {
   const line = filterLine(f);
   const cost = recipeCost(r, S.plan.sv);
   return `<div class="meal fade" data-act="open-slot" data-key="${key}">
-    <div class="thumb">${r.emoji}</div>
+    ${thumbHtml(r)}
     <div class="grow"><div class="mt">${MEAL_NAME[meal]}</div><div class="mn">${esc(r.name)}</div>
     <div class="mx">${num(r.kcal)} kcal · ${num(r.protein)} g baltymų · ~${eur(cost)}</div>
     ${bad.length ? `<div class="mf" style="color:var(--red)">Netinka: ${esc(bad.join(', '))}</div>` : line.length ? `<div class="mf">✓ ${esc(line.slice(0, 3).join(', '))}${line.length > 3 ? ' ir kt.' : ''}</div>` : ''}
@@ -543,7 +704,7 @@ function viewStart() {
     <button class="btn block" data-act="qs-go">Sudaryti planą</button>
     <p class="start-link"><a href="#/seima" data-act="qs-seima">Nurodyti alergijas ir ko nevalgo</a></p>
     <p class="small muted" style="margin:12px 2px 0">Alergijas, mitybos apribojimus ir tikslus galėsite nurodyti skiltyje „Šeima“. Jokios registracijos – viskas lieka jūsų telefone.</p>
-  </div>`;
+  </div>` + disclaimer();
 }
 function viewPlan() {
   if (!S.started || !S.plan) return viewStart();
@@ -552,12 +713,15 @@ function viewPlan() {
   const need = needs(Object.values(S.plan.slots), S.plan.sv);
   const t = totals(need); const ch = cheapest(t); const tot = t[ch.id];
   const nMeals = Object.keys(S.plan.slots).length;
-  let html = `<div class="card fade">
+  const theme = S.theme && CUISINES.find(c => c.id === S.theme);
+  let html = '';
+  if (theme) html += `<div class="theme-banner fade" id="themebanner">${theme.emoji} ${esc(theme.name)} savaitė</div>`;
+  html += `<div class="card fade">
     <div class="row between"><h2 style="margin:0">Savaitės planas</h2><span class="tag ${tot > S.budget ? 'bad' : 'ok'}">${tot > S.budget ? 'Viršija biudžetą' : 'Telpa į biudžetą'}</span></div>
     <div class="row between small" style="margin:10px 0 6px"><span>Apytikslė kaina <b>${eur(tot)}</b> iš ${eur(S.budget)}</span><span class="muted">${ch.name}</span></div>
     ${budgetBar(tot, S.budget)}
     <div class="sum" style="margin-top:12px"><div><b>${nMeals}</b><span>patiekalų</span></div><div><b>${num(S.plan.sv, 1)}</b><span>porcijos</span></div><div><b>${S.members.length}</b><span>nariai</span></div></div>
-    <div class="row" style="margin-top:12px;gap:8px"><button class="btn ghost sm grow" data-act="regen">↻ Sudaryti iš naujo</button><a class="btn plain sm grow" href="#/pirkiniai">🛒 Pirkiniai</a></div>
+    <div class="row" style="margin-top:12px;gap:8px"><button class="btn ghost sm grow" data-act="regen">↻ Sudaryti iš naujo</button><a class="btn plain sm grow" href="#/pirkiniai">🛒 Pirkiniai</a><button class="btn plain sm grow no-print" data-act="print">🖨 Spausdinti</button></div>
   </div>`;
   if (!hasRestrictions()) html += `<div class="card fade hint-card"><p>Kas nors turi alergijų ar nevalgo kai kurių produktų? Nurodykite skiltyje „Šeima“</p><a class="btn ghost sm" href="#/seima">Eiti į skiltį „Šeima“</a></div>`;
   if (S.stale) html += `<div class="disc" style="background:var(--brand-soft);color:var(--brand-d)"><span>ℹ️</span><div>Šeima ar nustatymai pasikeitė. <a href="#" data-act="regen" style="font-weight:700;text-decoration:underline">Atnaujinti planą</a></div></div>`;
@@ -610,8 +774,14 @@ async function shareList() {
   try { await navigator.clipboard.writeText(text); toast('Nukopijuota'); return; } catch (e) { }
   try { const ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select(); const ok = document.execCommand('copy'); ta.remove(); toast(ok ? 'Nukopijuota' : 'Nepavyko nukopijuoti'); } catch (e) { toast('Nepavyko nukopijuoti'); }
 }
+function syncListHide() {
+  const pid = (S.plan && S.plan.id) || '';
+  const week = (S.days || []).slice().sort().join(',');
+  if (S.hideFor !== pid || S.hideWeek !== week) { S.hide = {}; S.hideFor = pid; S.hideWeek = week; }
+}
 function viewList() {
   RX = cacheRecipes();
+  syncListHide();
   const hasPlan = !!S.plan;
   const need = hasPlan ? needs(Object.values(S.plan.slots), S.plan.sv) : new Map();
   const forMap = new Map();
@@ -627,7 +797,9 @@ function viewList() {
   ${STORES.slice().sort((a, b) => t[a.id] - t[b.id]).map(s => `<div class="store ${s.id === ch.id ? 'best' : ''}"><div class="sn">${s.name}</div><div>${budgetBar(t[s.id], S.budget)}</div><div class="sv">${eur(t[s.id])}</div></div>`).join('')}
   <p class="tiny muted" style="margin:8px 0 0">Kainos yra apytikslės: dauguma jų – įverčiai, ne tikros lentynų kainos. Skiriasi pagal miestą, prekės ženklą ir akcijas.</p></div>`;
   }
-  const gen = [...need.entries()].map(([id, q]) => ({ g: DB.ings[id], q })).filter(x => x.g && !S.hide[x.g.id]);
+  const allGen = [...need.entries()].map(([id, q]) => ({ g: DB.ings[id], q })).filter(x => x.g);
+  const hidden = allGen.filter(x => S.hide[x.g.id]);
+  const gen = allGen.filter(x => !S.hide[x.g.id]);
   const cus = S.custom;
   const total = gen.length + cus.length;
   if (!total) {
@@ -636,7 +808,8 @@ function viewList() {
   const left = gen.filter(x => !S.ticks[x.g.id] && !isHome(x.g)).length + cus.filter(c => !c.done).length;
   const boughtN = gen.filter(x => S.ticks[x.g.id]).length + cus.filter(c => c.done).length;
   html += `<div class="row between" style="margin:18px 4px 0"><b>${total} prekių</b><span class="small muted" id="leftcnt">liko nupirkti: ${left}</span></div>
-  <div class="row" style="gap:8px;margin:10px 0 0"><button class="btn ghost sm grow" data-act="share-list">📤 Bendrinti</button><button class="btn ghost sm grow" data-act="clear-bought" ${boughtN ? '' : 'disabled'}>Pašalinti nupirktas</button></div>`;
+  <div class="row no-print" style="gap:8px;margin:10px 0 0"><button class="btn ghost sm grow" data-act="share-list">📤 Bendrinti</button><button class="btn ghost sm grow" data-act="clear-bought" ${boughtN ? '' : 'disabled'}>Pašalinti nupirktas</button><button class="btn ghost sm grow" data-act="print">🖨 Spausdinti</button></div>
+  ${hidden.length ? `<p class="tiny" style="margin:8px 4px 0"><button class="btn plain sm" data-act="toggle-hidden" id="showhidden">${S._showHidden ? 'Slėpti paslėptas' : 'Rodyti paslėptas'} (${hidden.length})</button></p>` : ''}`;
   CAT_ORDER.forEach(cid => {
     const cname = CATS.find(c => c[0] === cid)[1];
     const list = gen.filter(x => x.g.cat === cid).sort((a, b) => a.g.name.localeCompare(b.g.name, 'lt'));
@@ -662,39 +835,57 @@ function viewList() {
         <button class="homebtn" data-act="home" data-id="${esc(g.id)}">${home ? '✓ Turiu namie' : 'Jau turiu namie'}</button></div></div>`;
     });
   });
+  if (S._showHidden && hidden.length && hasPlan) {
+    html += `<div class="cat">Paslėptos</div>`;
+    hidden.forEach(({ g, q }) => {
+      const packs = Math.ceil(q / g.packSize - 1e-9);
+      const home = isHome(g);
+      html += `<div class="item done hidden-item">
+        <button class="check" data-act="tick" data-id="${esc(g.id)}" aria-label="Pažymėti">✓</button>
+        <div class="grow"><div class="iname">${esc(g.name)}</div>
+        <div class="iq">reikia ${fmtQty(q, g.unit)} · ${packs} × ${esc(packText(g))}</div>
+        <div class="ifor">Paslėpta iš sąrašo. Nuimkite varnelę, kad sugrįžtų.</div></div>
+        <div class="iright"><div class="iprice">${g.priced && ch ? eur(packs * g.prices[ch.id]) : '–'}</div>
+        <button class="homebtn" data-act="home" data-id="${esc(g.id)}">${home ? '✓ Turiu namie' : 'Jau turiu namie'}</button></div></div>`;
+    });
+  }
   html += `<p class="tiny muted" style="margin:14px 4px">${hasPlan ? `Kiekiai susumuoti visai savaitei ir suapvalinti iki pakuočių. Kaina eilutėje – ${ch.name} (pigiausia). Vanduo neįtrauktas, prieskoniai pažymėti kaip turimi namie.` : ''} Jūsų pridėtos prekės neturi kainos ir į sąmatą neįskaičiuojamos.</p>` + disclaimer();
   return html;
 }
 const TIME_FILTERS = [['visi', 'Bet kiek'], ['20', 'Iki 20 min.'], ['40', 'Iki 40 min.']];
 function recipePasses(r, f, st) {
-  const mf = st.mf || 'visi', only = st.only !== false, q = st.q || '', tf = st.tf || 'visi', df = st.df || 'visi';
+  const mf = st.mf || 'visi', only = st.only !== false, q = st.q || '', tf = st.tf || 'visi', df = st.df || 'visi', cf = st.cf || 'visi', fav = !!st.fav;
   if (mf !== 'visi' && !r.meals.includes(mf)) return false;
   if (only && !fits(r, f)) return false;
   if (q && !norm(r.name).includes(norm(q))) return false;
   if (tf !== 'visi' && !(r.time > 0 && r.time <= Number(tf))) return false;
   if (df !== 'visi' && r.difficulty !== df) return false;
+  if (cf !== 'visi' && r.cuisine !== cf) return false;
+  if (fav && !(S.favs || []).includes(r.id)) return false;
   return true;
 }
 const diffCls = d => d === 'Lengva' ? 'ok' : d === 'Vidutinė' ? 'warn' : 'bad';
 function viewRecipes() {
   const f = familyFilters();
-  const st = { q: S._q, mf: S._mf, only: S._only, tf: S._tf, df: S._df };
-  const q = S._q || '', mf = S._mf || 'visi', only = S._only !== false, tf = S._tf || 'visi', df = S._df || 'visi';
+  const st = { q: S._q, mf: S._mf, only: S._only, tf: S._tf, df: S._df, cf: S._cf, fav: S._fav };
+  const q = S._q || '', mf = S._mf || 'visi', only = S._only !== false, tf = S._tf || 'visi', df = S._df || 'visi', cf = S._cf || 'visi', fav = !!S._fav;
   const list = DB.recipes.filter(r => recipePasses(r, f, st));
   const chips = [['visi', 'Visi'], ...MEALS.filter(m => DB.hasMeal[m.id]).map(m => [m.id, m.name])].map(([id, n]) => `<button class="chip ${mf === id ? 'on' : ''}" data-act="mf" data-m="${id}">${n}</button>`).join('');
   const tchips = TIME_FILTERS.map(([id, n]) => `<button class="chip ${tf === id ? 'on' : ''}" data-act="tf" data-v="${id}">${n}</button>`).join('');
   const dchips = [['visi', 'Bet kokia'], ...DIFFS.map(d => [d, d])].map(([id, n]) => `<button class="chip ${df === id ? 'on' : ''}" data-act="df" data-v="${esc(id)}">${esc(n)}</button>`).join('');
-  const filtersOn = tf !== 'visi' || df !== 'visi';
+  const cchips = [['visi', 'Visos'], ...CUISINES.map(c => [c.id, c.emoji + ' ' + c.name])].map(([id, n]) => `<button class="chip ${cf === id ? 'on' : ''}" data-act="cf" data-v="${esc(id)}">${n}</button>`).join('');
+  const filtersOn = tf !== 'visi' || df !== 'visi' || cf !== 'visi' || fav;
   return `<div class="search fade" style="margin-top:8px"><input class="input" id="rsearch" type="search" placeholder="Ieškoti recepto" value="${esc(q)}" autocomplete="off"></div>
-  <div class="chips" style="margin:12px 0 4px">${chips}</div>
+  <div class="chips" style="margin:12px 0 4px">${chips}<button class="chip ${fav ? 'on' : ''}" data-act="fav-filter">❤️ Mėgstami${(S.favs || []).length ? ' · ' + (S.favs || []).length : ''}</button></div>
   <div class="filters"><div class="flabel">Laikas</div><div class="chips" data-grp="tfilter">${tchips}</div>
-  <div class="flabel">Sudėtingumas</div><div class="chips" data-grp="dfilter">${dchips}</div></div>
+  <div class="flabel">Sudėtingumas</div><div class="chips" data-grp="dfilter">${dchips}</div>
+  <div class="flabel">Virtuvė</div><div class="chips" id="cfilter" data-grp="cfilter">${cchips}</div></div>
   <label class="row small" style="margin:10px 4px;gap:8px;cursor:pointer"><input type="checkbox" data-act="only" ${only ? 'checked' : ''}> Tik tinkantys visai šeimai</label>
   <div class="small muted" style="margin:0 4px 6px" id="rcount">Rasta receptų: ${list.length}</div>
-  <div class="rlist">${list.map(r => { const bad = whyNot(r, f); return `<a class="meal" href="#/receptas/${encodeURIComponent(r.id)}"><div class="thumb">${r.emoji}</div><div class="grow">
-   <div class="mt">${r.meals.map(m => MEAL_NAME[m]).join(' · ')}</div><div class="mn">${esc(r.name)}</div>
+  <div class="rlist">${list.map(r => { const bad = whyNot(r, f); return `<a class="meal" href="#/receptas/${encodeURIComponent(r.id)}">${thumbHtml(r)}<div class="grow">
+   <div class="mt">${r.meals.map(m => MEAL_NAME[m]).join(' · ')}${r.cuisine ? ' · ' + esc(cuisineName(r.cuisine)) : ''}</div><div class="mn">${esc(r.name)}</div>
    <div class="mx">${r.time ? r.time + ' min. · ' : ''}${r.difficulty ? esc(r.difficulty.toLowerCase()) + ' · ' : ''}${num(r.kcal)} kcal · ${num(r.protein)} g baltymų</div>
-   ${bad.length ? `<div class="mf" style="color:var(--red)">Netinka: ${esc(bad.join(', '))}</div>` : ''}</div></a>`; }).join('') || `<div class="empty"><div class="e">🔍</div><p>Receptų nerasta.</p>${filtersOn ? '<button class="btn ghost sm" data-act="clear-filters">Išvalyti laiko ir sudėtingumo filtrus</button>' : ''}</div>`}</div>`;
+   ${bad.length ? `<div class="mf" style="color:var(--red)">Netinka: ${esc(bad.join(', '))}</div>` : ''}</div></a>`; }).join('') || `<div class="empty"><div class="e">🔍</div><p>Receptų nerasta.</p>${filtersOn ? '<button class="btn ghost sm" data-act="clear-filters">Išvalyti filtrus</button>' : ''}</div>`}</div>`;
 }
 function viewRecipe(id) {
   RX = cacheRecipes();
@@ -706,8 +897,12 @@ function viewRecipe(id) {
   if (r.time) meta.push(`<span class="tag meta">⏱ Iš viso ${r.time} min.</span>`);
   if (r.cookMin) meta.push(`<span class="tag meta">🔥 Gaminimas ${r.cookMin} min.</span>`);
   if (r.difficulty) meta.push(`<span class="tag ${diffCls(r.difficulty)}">👩‍🍳 ${esc(r.difficulty)}</span>`);
-  return `<div class="rhero fade">${r.emoji}</div>
-  <h2 class="rtitle">${esc(r.name)}</h2>
+  if (r.cuisine) meta.push(`<span class="tag meta">${cuisineEmoji(r.cuisine)} ${esc(cuisineName(r.cuisine))}</span>`);
+  const photo = imageSrc(r.id);
+  return `<div class="rhero fade${photo ? ' has-photo' : ''}" id="rhero">${photo ? `<img class="rphoto" src="${esc(photo)}" alt="${esc(r.name)}" width="640" height="480" loading="lazy" data-fallback="${esc(r.emoji)}">` : r.emoji}</div>
+  ${photo ? creditHtml(r.id) : ''}
+  <div class="row" style="align-items:flex-start;gap:8px"><h2 class="rtitle grow" style="margin:0">${esc(r.name)}</h2>
+  <button class="fav-btn" data-act="toggle-fav" data-id="${esc(r.id)}" aria-label="${(S.favs || []).includes(r.id) ? 'Pašalinti iš mėgstamų' : 'Įtraukti į mėgstamus'}" aria-pressed="${(S.favs || []).includes(r.id) ? 'true' : 'false'}">${(S.favs || []).includes(r.id) ? '❤️' : '🤍'}</button></div>
   <div class="chips" style="margin:0 0 12px">${bad.length ? `<span class="tag bad">Netinka: ${esc(bad.join(', '))}</span>` : `<span class="tag ok">✓ Tinka visai šeimai</span>`}
   ${r.meals.map(m => `<span class="tag">${MEAL_NAME[m]}</span>`).join('')}${r.vegan ? '<span class="tag ok">Veganiška</span>' : !r.meat.size ? '<span class="tag ok">Vegetariška</span>' : ''}</div>
   ${meta.length ? `<div class="chips metarow" id="rmeta">${meta.join('')}</div>` : ''}
@@ -790,12 +985,22 @@ function viewFamily() {
    <label class="f">Greiti patiekalai</label>
    <div class="chips" id="quickchips"><button class="chip ${S.quick && S.quick.bf ? 'on' : ''}" data-act="quick" data-k="bf">Darbo dienų pusryčiai ≤ 15 min</button><button class="chip ${S.quick && S.quick.dn ? 'on' : ''}" data-act="quick" data-k="dn">Vakarienė darbo dienomis ≤ 30 min</button></div>
    <div class="tiny muted" style="margin:6px 2px 0">Planuotojas pirmenybę teiks greitesniems patiekalams pirmadienį–penktadienį. Jei tinkamų nėra, riba švelninama.</div>
+   <label class="f">Savaitės tema</label>
+   <div class="chips" id="themechips"><button class="chip ${!S.theme ? 'on' : ''}" data-act="theme" data-v="ivairi">Įvairi</button>${CUISINES.map(c => `<button class="chip ${S.theme === c.id ? 'on' : ''}" data-act="theme" data-v="${c.id}">${c.emoji} ${esc(c.name)}</button>`).join('')}</div>
+   <div class="tiny muted" style="margin:6px 2px 0">Planuotojas pirmenybę teiks šios virtuvės pietums ir vakarienėms. Pusryčiai lieka įprasti. Jei tinkamų patiekalų mažai, tema švelninama.</div>
    <label class="f">Dienos</label><div class="chips">${dayChips}</div>
    <div class="row" style="gap:8px;margin-top:10px"><button class="btn plain sm" data-act="days-preset" data-v="all">Visa savaitė</button><button class="btn plain sm" data-act="days-preset" data-v="work">Darbo dienos</button><button class="btn plain sm" data-act="days-preset" data-v="wknd">Savaitgalis</button></div>
    <button class="btn block" style="margin-top:16px" data-act="regen">Sudaryti naują planą</button></div>
   ${disclaimer()}
   <div class="card fade"><h2>Apie</h2><p class="small muted" style="margin:0 0 10px">Receptų: ${DB.recipes.length}, produktų: ${Object.keys(DB.ings).length}. Planas sudaromas jūsų telefone pagal taisykles – be registracijos ir be mokesčių. Duomenys saugomi tik šiame įrenginyje.</p>
   <a class="linkrow" href="#/privatumas"><span>🔒 Privatumo politika</span><span class="muted">›</span></a>
+  <a class="linkrow" href="#/licencijos"><span>🖼️ Nuotraukų licencijos</span><span class="muted">›</span></a>
+  <div class="backup">
+    <h3 class="sec-title" style="margin:18px 0 8px">Atsarginė kopija</h3>
+    <p class="tiny muted" style="margin:0 0 10px">Atsisiųskite visus programėlės duomenis į failą arba atkurkite juos iš anksčiau išsaugotos kopijos.</p>
+    <div class="row" style="gap:8px;flex-wrap:wrap"><button class="btn ghost sm grow" data-act="backup-export">📥 Atsisiųsti kopiją</button><button class="btn ghost sm grow" data-act="backup-import">📤 Įkelti kopiją</button></div>
+    <input type="file" id="backupfile" accept="application/json,.json" hidden>
+  </div>
   <button class="btn danger sm" style="margin-top:14px" data-act="reset">Ištrinti visus duomenis</button></div>`;
 }
 let POLICY = null;
@@ -815,6 +1020,17 @@ function viewPolicy() {
   if (POLICY == null) { fetch('legal/privatumo-politika-lt.md').then(r => { if (!r.ok) throw 0; return r.text(); }).then(t => { POLICY = t; render(); }).catch(() => { POLICY = ''; render(); }); return '<div class="loading">Kraunama…</div>'; }
   if (!POLICY) return '<div class="empty"><div class="e">📄</div><p>Nepavyko įkelti privatumo politikos.</p></div>';
   return `<div class="card legal fade">${mdToHtml(POLICY)}</div>`;
+}
+function viewLicenses() {
+  const rows = Object.keys(DB.images || {}).map(id => {
+    const r = (RX[id] || (DB.recipes || []).find(x => x.id === id));
+    const credit = creditHtml(id);
+    if (!credit && !imageSrc(id)) return '';
+    return `<div class="card"><b>${esc(r ? r.name : id)}</b>${credit}</div>`;
+  }).filter(Boolean);
+  return `<div class="legal fade"><h2>Nuotraukų licencijos</h2>
+   ${rows.length ? rows.join('') : '<p class="muted">Kol kas nuotraukų nėra.</p>'}
+   <p class="tiny muted">Nuotraukos rodomos tik su nurodytu autoriumi ir licencija. Jei iliustracija sugeneruota mūsų, taip ir pažymima.</p></div>`;
 }
 function view404() { return `<div class="empty fade"><div class="e">🍲</div><h3>Puslapis nerastas</h3><p>Tokio puslapio nėra.</p><a class="btn" href="#/planas">Grįžti į planą</a></div>`; }
 
@@ -858,7 +1074,7 @@ function memberSheet(id) {
    <input class="input" id="mbanned" value="${esc(bannedOf(m))}" placeholder="pvz., brokoliai, svogūnai, grybai" style="margin-top:10px">
    <div class="tiny muted" style="margin:4px 2px 0">Pasirinkite dažniausius arba įrašykite savo, atskirdami kableliais. Ieškoma patiekalų pavadinimuose ir ingredientuose.</div>
    <label class="f">Tikslas</label><div class="seg" data-grp="goal">${GOALS.map(g => `<button data-v="${g.id}" class="${(tmp.goal || 'none') === g.id ? 'on' : ''}">${g.name}</button>`).join('')}</div>
-   <div class="row" style="gap:8px;margin-top:20px">${m.id ? `<button class="btn danger" data-act="del-member" data-id="${m.id}">Pašalinti</button>` : ''}<button class="btn grow" data-act="save-member">Išsaugoti</button></div>`,
+   <div class="sheet-actions">${m.id ? `<button class="btn danger" data-act="del-member" data-id="${m.id}">Pašalinti</button>` : ''}<button class="btn grow" data-act="save-member">Išsaugoti</button></div>`,
     sh => {
       const inp = sh.querySelector('#mbanned');
       const syncBanned = () => {
@@ -899,34 +1115,73 @@ function seedFamily(force) {
 function markStale() { if (S.plan) { S.stale = true; } save(); }
 
 /* ---------- Pranešimai ---------- */
-let tt; function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => el.classList.remove('show'), 2200); }
+function isFav(id) { return (S.favs || []).includes(id); }
+function toggleFav(id) {
+  S.favs = S.favs || [];
+  const i = S.favs.indexOf(id);
+  if (i >= 0) S.favs.splice(i, 1); else S.favs.push(id);
+  save(); render(); toast(i >= 0 ? 'Pašalinta iš mėgstamų' : 'Įtraukta į mėgstamus');
+}
+function exportBackup() {
+  const payload = { v: 1, app: 'Savaitės stalas', saved: new Date().toISOString(), data: S };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'savaites-stalas-kopija.json';
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  toast('Kopija atsisiųsta');
+}
+function validBackup(data) {
+  if (!data || typeof data !== 'object' || Array.isArray(data)) return false;
+  if (data.members && !Array.isArray(data.members)) return false;
+  if (data.budget != null && !(Number(data.budget) > 0)) return false;
+  if (data.favs && !Array.isArray(data.favs)) return false;
+  if (data.custom && !Array.isArray(data.custom)) return false;
+  return true;
+}
+function importBackupText(text) {
+  let raw; try { raw = JSON.parse(text); } catch (e) { toast('Netinkama kopija'); return false; }
+  const data = raw && raw.data && typeof raw.data === 'object' ? raw.data : raw;
+  if (!validBackup(data)) { toast('Netinkama kopija'); return false; }
+  if (!confirm('Pakeisti visus programėlės duomenis šia kopija? Dabartinis planas ir nustatymai bus pakeisti.')) return false;
+  const next = Object.assign(defaults(), data);
+  if (!Array.isArray(next.members)) next.members = [];
+  if (!Array.isArray(next.favs)) next.favs = [];
+  if (!Array.isArray(next.custom)) next.custom = [];
+  if (!['lietuviu', 'italu', 'azijos', 'meksikieciu', 'graiku', 'indu'].includes(next.theme)) next.theme = '';
+  S = next; migrateMembers(); save(); render(); toast('Kopija atkurta'); return true;
+}
+let tt; function toast(t) { const el = $('#toast'); t = String(t || ''); if (t.length > 42) t = t.slice(0, 40) + '…'; el.textContent = t; el.classList.toggle('over-sheet', !!document.querySelector('.sheet.show')); el.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => { el.classList.remove('show'); el.classList.remove('over-sheet'); }, 1400); }
 
 /* ---------- Maršrutai ---------- */
 function route() { const h = location.hash.replace(/^#\/?/, ''); const [p, ...rest] = h.split('/'); return { p: p || 'planas', arg: decodeURIComponent(rest.join('/')) }; }
 function render() {
   const { p, arg } = route();
-  const titles = { gaminti: 'Gaminimo režimas', planas: 'Savaitės stalas', privatumas: 'Privatumo politika', pirkiniai: 'Pirkinių sąrašas', receptai: 'Receptai', seima: 'Šeima ir nustatymai', receptas: 'Receptas' };
+  const titles = { gaminti: 'Gaminimo režimas', planas: 'Savaitės stalas', privatumas: 'Privatumo politika', licencijos: 'Nuotraukų licencijos', pirkiniai: 'Pirkinių sąrašas', receptai: 'Receptai', seima: 'Šeima ir nustatymai', receptas: 'Receptas' };
   let html;
   try {
-    html = p === 'planas' ? viewPlan() : p === 'pirkiniai' ? viewList() : p === 'receptai' ? viewRecipes() : p === 'seima' ? viewFamily() : p === 'receptas' ? viewRecipe(arg) : p === 'gaminti' ? viewCook(arg) : p === 'privatumas' ? viewPolicy() : view404();
+    html = p === 'planas' ? viewPlan() : p === 'pirkiniai' ? viewList() : p === 'receptai' ? viewRecipes() : p === 'seima' ? viewFamily() : p === 'receptas' ? viewRecipe(arg) : p === 'gaminti' ? viewCook(arg) : p === 'privatumas' ? viewPolicy() : p === 'licencijos' ? viewLicenses() : view404();
   } catch (e) { console.error(e); html = `<div class="empty"><div class="e">😕</div><h3>Įvyko klaida</h3><p>Pabandykite atnaujinti puslapį.</p></div>`; }
   $('#title').textContent = titles[p] || 'Puslapis nerastas';
   document.title = (p === 'receptas' && RX[arg] ? RX[arg].name + ' – ' : p !== 'planas' && titles[p] ? titles[p] + ' – ' : '') + 'Savaitės stalas';
   document.body.classList.toggle('cooking', p === 'gaminti');
-  $('#back').hidden = !(p === 'receptas' || p === 'privatumas');
+  $('#back').hidden = !(p === 'receptas' || p === 'privatumas' || p === 'licencijos');
   $('#logo').hidden = p !== 'planas'; $('#title').hidden = p === 'planas';
-  document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === p || (p === 'receptas' && a.dataset.tab === 'receptai') || (p === 'privatumas' && a.dataset.tab === 'seima')));
+  document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === p || (p === 'receptas' && a.dataset.tab === 'receptai') || ((p === 'privatumas' || p === 'licencijos') && a.dataset.tab === 'seima')));
   app.innerHTML = html;
+  bindImgFallback();
   const rs = $('#rsearch'); if (rs) rs.addEventListener('input', e => { S._q = e.target.value; const pos = e.target.selectionStart; render(); const n = $('#rsearch'); n.focus(); n.setSelectionRange(pos, pos); });
   const bi = $('#budget'); if (bi) bi.addEventListener('change', e => { const v = Math.max(10, Number(e.target.value) || S.budget); S.budget = v; markStale(); render(); toast('Biudžetas atnaujintas'); });
   const af = $('#addform'); if (af) af.addEventListener('submit', e => { e.preventDefault(); const nm = $('#addname').value, qy = $('#addqty').value; if (!nm.trim()) { $('#addname').focus(); return; } addCustom(nm, qy); render(); const n = $('#addname'); if (n) n.focus(); });
+  const bf = $('#backupfile'); if (bf) bf.addEventListener('change', e => { const f = e.target.files && e.target.files[0]; if (!f) return; const rd = new FileReader(); rd.onload = () => importBackupText(String(rd.result || '')); rd.readAsText(f); e.target.value = ''; });
   if (p === 'gaminti') { wlAcquire(); updateWlNote(); } else if (wlWanted || WL) wlRelease();
   const qb = $('#qbudget'); if (qb) qb.addEventListener('input', e => { const v = Number(e.target.value); if (v > 0) S.budget = v; });
 }
 let lastRoute = '';
 window.addEventListener('hashchange', () => { const r = location.hash; if (!r.startsWith('#/receptas')) window.scrollTo(0, 0); else window.scrollTo(0, 0); lastRoute = r; closeSheet(); render(); });
 window.addEventListener('scroll', () => $('#topbar').classList.toggle('scrolled', window.scrollY > 4), { passive: true });
-$('#back').addEventListener('click', () => { if (history.length > 1) history.back(); else location.hash = route().p === 'privatumas' ? '#/seima' : '#/receptai'; });
+$('#back').addEventListener('click', () => { if (history.length > 1) history.back(); else location.hash = (route().p === 'privatumas' || route().p === 'licencijos') ? '#/seima' : '#/receptai'; });
 
 /* ---------- Veiksmai ---------- */
 document.addEventListener('click', e => {
@@ -969,12 +1224,20 @@ document.addEventListener('click', e => {
     case 'clear-bought': { const n = S.custom.filter(c => c.done).length + Object.keys(S.ticks).filter(k => S.ticks[k] && !S.hide[k]).length; S.custom = S.custom.filter(c => !c.done); Object.keys(S.ticks).forEach(k => { if (S.ticks[k]) S.hide[k] = true; }); save(); render(); toast(n ? 'Nupirktos prekės pašalintos' : 'Nėra nupirktų prekių'); break; }
     case 'share-list': shareList(); break;
     case 'add-to-list': { const n = addRecipeToList(el.dataset.id); toast(n ? 'Pridėta prekių: ' + n : 'Visos prekės jau sąraše'); break; }
-    case 'tick': { const id = el.dataset.id; S.ticks[id] = !S.ticks[id]; save(); render(); break; }
+    case 'tick': { const id = el.dataset.id; S.ticks[id] = !S.ticks[id]; if (!S.ticks[id] && S.hide) delete S.hide[id]; save(); render(); break; }
     case 'home': { const g = DB.ings[el.dataset.id]; S.home[g.id] = !isHome(g); save(); render(); break; }
     case 'mf': S._mf = el.dataset.m; render(); break;
     case 'tf': S._tf = el.dataset.v; save(); render(); break;
     case 'df': S._df = el.dataset.v; save(); render(); break;
-    case 'clear-filters': S._tf = 'visi'; S._df = 'visi'; save(); render(); break;
+    case 'clear-filters': S._tf = 'visi'; S._df = 'visi'; S._cf = 'visi'; save(); render(); break;
+    case 'cf': S._cf = el.dataset.v; save(); render(); break;
+    case 'theme': S.theme = parseCuisine(el.dataset.v); markStale(); render(); break;
+    case 'toggle-hidden': S._showHidden = !S._showHidden; render(); break;
+    case 'toggle-fav': stop(); toggleFav(el.dataset.id); break;
+    case 'fav-filter': S._fav = !S._fav; render(); break;
+    case 'print': stop(); window.print(); break;
+    case 'backup-export': stop(); exportBackup(); break;
+    case 'backup-import': stop(); { const inp = $('#backupfile'); if (inp) inp.click(); } break;
     case 'quick': { S.quick = S.quick || { bf: false, dn: false }; S.quick[el.dataset.k] = !S.quick[el.dataset.k]; markStale(); render(); break; }
     case 'cook-start': stop(); COOK = { id: el.dataset.id, i: 0 }; location.hash = '#/gaminti/' + encodeURIComponent(el.dataset.id); break;
     case 'cook-next': stop(); if (COOK) { COOK.i++; render(); window.scrollTo(0, 0); } break;
@@ -1003,5 +1266,16 @@ document.addEventListener('keydown', e => {
 loadData().then(() => { RX = cacheRecipes(); if (S.plan && S.plan.slots && Object.values(S.plan.slots).some(id => !RX[id])) { S.plan = null; S.started = S.members.length > 0; } save(); render(); })
   .catch(e => { console.error(e); app.innerHTML = `<div class="empty"><div class="e">😕</div><h3>Nepavyko įkelti receptų</h3><p>Patikrinkite interneto ryšį ir atnaujinkite puslapį.</p></div>`; });
 if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => { }));
-window.__stalas = { norm, stemsOf, termHits, sameFood, whyNot, fits, familyFilters, recipeSourceUrl, bannedOf, DISLIKES, chipHits, chipOfTerm, adaptRecipe, adaptIngredient, build, quickBonus, quickLimit, addCustom, addRecipeToList, guessCat, listText, QUICK_LIMITS, minTotal, needs, servings, generate, recipePasses, get S() { return S; }, get DB() { return DB; }, get WL() { return WL; } };
+function cuisineCounts() {
+  const c = { explicit: {}, map: {}, inferred: {}, total: {}, untagged: 0, recipes: DB.recipes.length };
+  DB.recipes.forEach(r => {
+    if (!r.cuisine) { c.untagged++; return; }
+    const src = r.cuisineSource || 'inferred';
+    if (!c[src]) c[src] = {};
+    c[src][r.cuisine] = (c[src][r.cuisine] || 0) + 1;
+    c.total[r.cuisine] = (c.total[r.cuisine] || 0) + 1;
+  });
+  return c;
+}
+window.__stalas = { norm, stemsOf, termHits, sameFood, whyNot, fits, familyFilters, recipeSourceUrl, bannedOf, DISLIKES, chipHits, chipOfTerm, adaptRecipe, adaptIngredient, build, parseCuisineMap, quickBonus, quickLimit, addCustom, addRecipeToList, guessCat, listText, QUICK_LIMITS, minTotal, needs, servings, generate, recipePasses, inferCuisine, parseCuisine, themeBonus, themeOfMeal, imageSrc, creditHtml, safeHttp, cuisineCounts, CUISINES, cuisineName, applyPriceOverrides, isFav, toggleFav, exportBackup, importBackupText, validBackup, get S() { return S; }, get DB() { return DB; }, get WL() { return WL; } };
 })();

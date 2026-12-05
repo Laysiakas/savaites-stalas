@@ -1,0 +1,187 @@
+[
+ {
+  "id": "makaronai-bolonieciskai",
+  "cuisine": "italu",
+  "file": "new-recipes-kariuomene.json"
+ },
+ {
+  "id": "lazanija-su-malta-jautiena",
+  "cuisine": "italu",
+  "file": "new-recipes-kariuomene.json"
+ },
+ {
+  "id": "grikiu-rizotas-su-moliugais",
+  "cuisine": "italu",
+  "file": "new-recipes-kariuomene-2.json"
+ },
+ {
+  "id": "makaronai-su-spinatu-pesto",
+  "cuisine": "italu",
+  "file": "new-recipes-kariuomene-2.json"
+ },
+ {
+  "id": "fetos-salotos-su-pomidorais-ir-agurkais",
+  "cuisine": "graiku",
+  "file": "new-recipes-random-2.json"
+ },
+ {
+  "id": "cepelinai",
+  "cuisine": "lietuviu",
+  "file": "recipes.json"
+ },
+ {
+  "id": "kugelis",
+  "cuisine": "lietuviu",
+  "file": "recipes.json"
+ },
+ {
+  "id": "vedarai",
+  "cuisine": "lietuviu",
+  "file": "recipes.json"
+ },
+ {
+  "id": "balandeliai",
+  "cuisine": "lietuviu",
+  "file": "recipes.json"
+ },
+ {
+  "id": "bulviniai-blynai",
+  "cuisine": "lietuviu",
+  "file": "recipes.json"
+ },
+ {
+  "id": "bulviniai-blynai-be-pieno",
+  "cuisine": "lietuviu",
+  "file": "recipes.json"
+ },
+ {
+  "id": "saltibarsciai",
+  "cuisine": "lietuviu",
+  "file": "recipes.json"
+ },
+ {
+  "id": "balti-barsciai",
+  "cuisine": "lietuviu",
+  "file": "recipes.json"
+ },
+ {
+  "id": "burokeliu-sriuba",
+  "cuisine": "lietuviu",
+  "file": "recipes.json"
+ },
+ {
+  "id": "burokeliu-sriuba-be-grietines",
+  "cuisine": "lietuviu",
+  "file": "recipes.json"
+ },
+ {
+  "id": "koldunai",
+  "cuisine": "lietuviu",
+  "file": "recipes.json"
+ },
+ {
+  "id": "raugintu-kopustu-sriuba",
+  "cuisine": "lietuviu",
+  "file": "recipes.json"
+ },
+ {
+  "id": "kopustu-sriuba",
+  "cuisine": "lietuviu",
+  "file": "recipes.json"
+ },
+ {
+  "id": "svieziu-kopustu-sriuba",
+  "cuisine": "lietuviu",
+  "file": "new-recipes-random.json"
+ },
+ {
+  "id": "zirniu-kose-su-spirguciais",
+  "cuisine": "lietuviu",
+  "file": "recipes.json"
+ },
+ {
+  "id": "virtiniai-su-varskes",
+  "cuisine": "lietuviu",
+  "file": "recipes.json"
+ },
+ {
+  "id": "silke-su-bulvemis",
+  "cuisine": "lietuviu",
+  "file": "recipes.json"
+ },
+ {
+  "id": "varskeciai",
+  "cuisine": "lietuviu",
+  "file": "recipes.json"
+ },
+ {
+  "id": "zemaiciu-blynai",
+  "cuisine": "lietuviu",
+  "file": "new-recipes-kariuomene.json"
+ },
+ {
+  "id": "svilpikai-su-pievagrybiais-ir-kumpiu",
+  "cuisine": "lietuviu",
+  "file": "new-recipes-kariuomene.json"
+ },
+ {
+  "id": "bulviu-plokstainis",
+  "cuisine": "lietuviu",
+  "file": "new-recipes-kariuomene.json"
+ },
+ {
+  "id": "bulviu-plokstainis-su-vistiena",
+  "cuisine": "lietuviu",
+  "file": "new-recipes-kariuomene.json"
+ },
+ {
+  "id": "bulviu-kose-su-spirguciais",
+  "cuisine": "lietuviu",
+  "file": "new-recipes-kariuomene.json"
+ },
+ {
+  "id": "bulviene-su-desrelemis",
+  "cuisine": "lietuviu",
+  "file": "new-recipes-random.json"
+ },
+ {
+  "id": "barsciai-su-mesa-ir-grybais",
+  "cuisine": "lietuviu",
+  "file": "new-recipes-random.json"
+ },
+ {
+  "id": "rugstyniu-sriuba-su-kukuliais",
+  "cuisine": "lietuviu",
+  "file": "new-recipes-random-2.json"
+ },
+ {
+  "id": "kepta-duona-su-surio-padazu",
+  "cuisine": "lietuviu",
+  "file": "new-recipes-random-2.json"
+ },
+ {
+  "id": "silke-pataluose",
+  "cuisine": "lietuviu",
+  "file": "new-recipes-random.json"
+ },
+ {
+  "id": "balta-misraine",
+  "cuisine": "lietuviu",
+  "file": "new-recipes-random.json"
+ },
+ {
+  "id": "naminis-tinginys",
+  "cuisine": "lietuviu",
+  "file": "new-recipes-random.json"
+ },
+ {
+  "id": "trupiniuotis",
+  "cuisine": "lietuviu",
+  "file": "new-recipes-random.json"
+ },
+ {
+  "id": "naminiai-kuciukai",
+  "cuisine": "lietuviu",
+  "file": "new-recipes-random.json"
+ }
+]
