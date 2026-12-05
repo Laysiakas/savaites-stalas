@@ -294,6 +294,8 @@ body.vedlys-on{overflow:hidden}
   .app{max-width:720px}
 }
 .tip-card p{margin:0 0 10px;font-size:14.5px;line-height:1.4}
+.hint-q{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;margin-left:6px;border:0;border-radius:50%;background:var(--brand-soft);color:var(--brand-d);font:700 14px/1 inherit;vertical-align:middle;cursor:pointer}
+.hint-q:hover{filter:brightness(.96)}
 
 /* v7 */
 .reason{color:var(--green,#1f7a4d);font-weight:600;margin-top:2px}

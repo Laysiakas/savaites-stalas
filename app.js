@@ -279,6 +279,7 @@ function adaptRecipe(o, ings, cmap) {
     difficulty: normDifficulty(pick(o, ['difficulty_lt', 'difficulty', 'sudetingumas'])),
     tools: strList(pick(o, ['tools_lt', 'tools', 'irankiai'])), tips: strList(pick(o, ['tips_lt', 'tips', 'patarimai'])),
     items, steps: strList(pick(o, ['steps_lt', 'steps', 'zingsniai', 'instructions'])), kcal: kcal || 0, protein: protein || 0,
+    baseServings: servings,
     defaultPool: o.default_pool !== false && o.default_pool !== 'false', allergens, allergenVerified, checkLabel: o.check_label === true || items.some(it => ings[it.id].checkLabel), mainIng, legume, nameKey, season, meat, land, tags, vegan: tags.includes('vegan'), sourceUrl, cuisine, cuisineSource
   };
 }
@@ -446,7 +447,9 @@ async function loadData() {
     db.priceOverrides = applyPriceOverrides(db.ings, raw);
   } catch (e) { /* kainų pataisos neprivalomos */ }
   DB = db; computePriceDate();
-  S.meals = S.meals.filter(m => DB.hasMeal[m]);
+  /* Paliekame naudotojo valgymus net jei šiuo metu nėra tos kategorijos receptų (pvz. laikinai neįsikėlė failas). */
+  const mealIds = new Set(MEALS.map(m => m.id));
+  S.meals = (S.meals || []).filter(m => mealIds.has(m));
   if (!S.meals.length) S.meals = MEALS.filter(m => DB.hasMeal[m.id]).map(m => m.id).slice(0, 3);
 }
 
@@ -665,7 +668,7 @@ const MONTHS_GEN = ['sausio', 'vasario', 'kovo', 'balandžio', 'gegužės', 'bir
 function ltDate(iso) { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso || '')); if (!m) return ''; return `${m[1]} m. ${MONTHS_GEN[Number(m[2]) - 1]} ${Number(m[3])} d.`; }
 function priceNote() {
   const d = DB.priceDate ? ltDate(DB.priceDate) : '';
-  return d ? `Kainų duomenų data: ${d}` : 'Kainos apytikslės, surinktos 2026 m. gruodžio mėn.';
+  return d ? `Kainų duomenų data: ${d}` : 'Kainos apytikslės.';
 }
 function computePriceDate() {
   let max = '';
@@ -844,7 +847,7 @@ function mealCard(key, rid, f, opts = {}) {
     <div class="grow"><div class="mt">${MEAL_NAME[meal]}${locked ? ' · <span title="Užrakinta">🔒 užrakinta</span>' : ''}</div><div class="mn">${esc(r.name)}</div>
     <div class="mx">${num(r.kcal)} kcal · ${num(r.protein)} g baltymų · ~${eur(cost)}</div>
     ${bad.length ? `<div class="mf" style="color:var(--red)">Netinka: ${esc(bad.join(', '))}</div>` : ''}${algNote}
-    </div><button class="swap" data-act="slot" data-key="${key}" aria-label="Keisti patiekalą: kiti variantai">⇄</button></div>`;
+    </div><button class="swap" data-act="slot" data-key="${key}" aria-label="Keisti patiekalą: kiti variantai" title="Keisti patiekalą">⇄</button></div>`;
 }
 function budgetBar(total, budget) {
   const p = Math.min(100, total / Math.max(budget, 1) * 100);
@@ -860,33 +863,42 @@ function viewStart() {
     <div class="row between" style="margin-top:10px"><div><b>Vaikai</b></div><div class="stepper"><button data-act="qs" data-k="c" data-d="-1" aria-label="Mažiau">−</button><b>${c}</b><button data-act="qs" data-k="c" data-d="1" aria-label="Daugiau">+</button></div></div>
     <label class="f" for="qbudget">Savaitės biudžetas, €</label>
     <input class="input" id="qbudget" type="number" inputmode="decimal" min="10" step="5" value="${S.budget}">
-    <label class="f">Kiek kartų per dieną valgote</label><div class="chips">${mealChips}</div>
+    <label class="f">Kuriuos valgymus planuoti</label><div class="chips">${mealChips}</div>
     <label class="f">Dienos</label><div class="seg"><button class="${!wk ? 'on' : ''}" data-act="qs-days" data-v="all">Visa savaitė</button><button class="${wk ? 'on' : ''}" data-act="qs-days" data-v="work">Darbo dienos</button></div>
     <div style="height:16px"></div>
     <button class="btn block" data-act="qs-go">Sudaryti planą</button>
     <button type="button" class="btn ghost block" style="margin-top:10px" data-act="qs-seima">Alergijos ar ko nevalgote?</button>
     <p class="start-link"><button type="button" class="btn plain sm" data-act="onboard-start">Pritaikyti žingsnis po žingsnio</button></p>
-    <p class="small muted" style="margin:12px 2px 0">Alergijas, mitybos apribojimus ir tikslus galėsite nurodyti skiltyje „Šeima“. Jokios registracijos – viskas lieka jūsų telefone.</p>
+    <p class="small muted" style="margin:12px 2px 0">Alergijas, mitybos apribojimus ir tikslus galėsite nurodyti skiltyje „Šeima“. Jokios registracijos – šeimos duomenys lieka jūsų telefone. Renkama tik anonimiška lankytojų statistika.</p>
   </div>` + disclaimer();
 }
 /* „Šiandien“: šiandienos vakarienė (arba pietūs), laikas ir nuoroda į receptą. */
 function todayCard() {
   if (!S.plan || !S.plan.slots) return '';
   const d = (new Date().getDay() + 6) % 7;
-  const key = ['vakariene', 'pietus', 'pusryciai'].map(m => d + ':' + m).find(k => S.plan.slots[k]);
-  const r = key && RX[S.plan.slots[key]]; if (!r) return '';
-  return `<a class="card today-card fade" id="todaycard" href="#/receptas/${encodeURIComponent(r.id)}"><span class="today-e">${r.emoji}</span><span class="grow"><span class="tiny muted">Šiandien · ${DAYS[d].toLowerCase()} · ${MEAL_NAME[key.split(':')[1]].toLowerCase()}</span><b class="today-n">${esc(r.name)}</b><span class="tiny muted">${r.time ? '⏱ ' + r.time + ' min. · ' : ''}paspauskite receptui</span></span><span class="muted">›</span></a>`;
+  const key = ['vakariene', 'pietus', 'pusryciai', 'uzkandis'].map(m => d + ':' + m).find(k => S.plan.slots[k]);
+  const r = key && RX[S.plan.slots[key]];
+  if (r) return `<a class="card today-card fade" id="todaycard" href="#/receptas/${encodeURIComponent(r.id)}"><span class="today-e">${r.emoji}</span><span class="grow"><span class="tiny muted">Šiandien · ${DAYS[d].toLowerCase()} · ${MEAL_NAME[key.split(':')[1]].toLowerCase()}</span><b class="today-n">${esc(r.name)}</b><span class="tiny muted">${r.time ? '⏱ ' + r.time + ' min. · ' : ''}paspauskite receptui</span></span><span class="muted">›</span></a>`;
+  return `<div class="card today-card fade" id="todaycard"><span class="grow"><span class="tiny muted">Šiandien · ${DAYS[d].toLowerCase()}</span><b class="today-n">Šiandien plane neturite patiekalų</b></span></div>`;
 }
 /* Pigesnis planas: bando kelis kartus ir palieka pigiausią. Užrakinti valgiai išlieka. */
 function cheaperPlan() {
-  const cost = () => { const t = totals(needs(Object.values(S.plan.slots), S.plan.sv)); return t[activeStore(t).id]; };
-  const start = S.plan ? snapshot() : null; let best = null, bc = Infinity;
+  const costOf = plan => {
+    if (!plan || !plan.slots) return Infinity;
+    const tot = totals(needs(Object.values(plan.slots), plan.sv));
+    return tot[activeStore(tot).id];
+  };
+  const start = S.plan ? snapshot() : null;
+  if (!S.plan) return start;
+  let best = null, bc = costOf(S.plan);
   for (let i = 0; i < 3; i++) {
     const before = S.plan; generate();
     if (S.plan === before) break;
-    const c = cost(); if (c < bc) { bc = c; best = JSON.parse(JSON.stringify(S.plan)); }
+    const c = costOf(S.plan);
+    if (c < bc - 0.01) { bc = c; best = JSON.parse(JSON.stringify(S.plan)); }
   }
   if (best) { S.plan = best; save(); }
+  else if (start) { S.plan = start.plan; S.ticks = start.ticks || {}; S.hide = start.hide || {}; S.stale = !!start.stale; save(); }
   return start;
 }
 function viewPlan() {
@@ -902,19 +914,19 @@ function viewPlan() {
   let html = '';
   if (theme) html += `<div class="theme-banner fade" id="themebanner">${theme.emoji} ${esc(theme.name)} savaitė</div>`;
   html += `<div class="card fade" id="plancard">
-    <div class="row between"><h2 style="margin:0">Savaitės planas</h2><span class="tag ${tot > S.budget ? 'warn' : 'ok'}">${tot > S.budget ? 'Viršija biudžetą' : 'Telpa į biudžetą'}</span></div>
+    <div class="row between"><h2 style="margin:0">Savaitės planas <button type="button" class="hint-q" data-act="hint-show" aria-label="Kaip naudotis" title="Kaip naudotis">?</button></h2><span class="tag ${tot > S.budget ? 'warn' : 'ok'}">${tot > S.budget ? 'Viršija biudžetą' : 'Telpa į biudžetą'}</span></div>
     <div class="row between small" style="margin:10px 0 6px"><span>Orientacinė kaina <b>${eur(tot)}</b> (biudžetas ${eur(S.budget)})</span><span class="muted">${esc(as.name)}${prefStore() ? '' : ' · pagal apytiksles kainas'}</span></div>
     ${budgetBar(tot, S.budget)}
-    <p class="tiny muted" id="budgetnote" style="margin:8px 0 0">Visai šeimai, visiems savaitės valgiams. Skaičiuojamos pilnos pakuotės, be prekių, kurias jau turite namie.${est.n ? ` Iš jų ~${est.n} ${plw(est.n, 'prekė įvertinta', 'prekės įvertintos', 'prekių įvertinta')}.` : ''}</p>
+    <p class="tiny muted" id="budgetnote" style="margin:8px 0 0">Visai šeimai, visiems savaitės valgiams. Skaičiuojamos pilnos pakuotės, be prekių, kurias jau turite namie.${est.n ? ` Iš jų ~${est.n} ${plw(est.n, 'prekė įvertinta', 'prekės įvertintos', 'prekių įvertintos')}.` : ''}</p>
     <p class="tiny muted" id="portionnote" style="margin:6px 0 0">${portionNote(false)}</p>
     ${restr.length ? `<div class="restr" id="restr"><span class="tiny muted">Taikomi apribojimai:</span> ${restr.map(x => `<span class="tag ok">${esc(x)}</span>`).join(' ')}</div>` : ''}
     <div class="sum" style="margin-top:12px"><div><b>${nMeals}</b><span>${plw(nMeals,'patiekalas','patiekalai','patiekalų')}</span></div><div title="${esc(portionNote().replace(/&amp;/g, '&'))}"><b>${num(S.plan.sv, 1)}</b><span>${Number.isInteger(S.plan.sv) ? plw(S.plan.sv,'porcija','porcijos','porcijų') : 'porcijos'}</span></div><div><b>${S.members.length}</b><span>${plw(S.members.length,'narys','nariai','narių')}</span></div></div>
     <div class="row" style="margin-top:12px;gap:8px"><button class="btn ghost sm grow" data-act="regen">↻ Sudaryti iš naujo</button><a class="btn plain sm grow" href="#/pirkiniai">🛒 Pirkiniai</a><button class="btn plain sm grow no-print" data-act="print">🖨 Spausdinti</button></div>
   </div>`;
-  if (!S.hintSeen) html += `<div class="card fade tip-card" id="planhint"><p><b>Kaip naudotis:</b> paspauskite patiekalą – receptas, ⇄ – kitas variantas, 🛒 – pirkinių sąrašas.</p><p class="tiny">Įsidėkite programėlę į pagrindinį ekraną (naršyklės meniu → „Pridėti į pagrindinį ekraną“). Duomenys saugomi tik šiame telefone, todėl kartais pasidarykite atsarginę kopiją skiltyje „Šeima“.</p><button class="btn ghost sm" data-act="hint-ok">Supratau</button></div>`;
-  if (!hasRestrictions()) html += `<div class="card fade hint-card"><p>Ar kas nors šeimoje turi alergijų ar ko nors nevalgo? Nurodykite skiltyje „Šeima“.</p><a class="btn ghost sm" href="#/seima">Eiti į skiltį „Šeima“</a></div>`;
+  if (!S.hintSeen) html += `<div class="card fade tip-card" id="planhint"><p><b>Kaip naudotis:</b> paspauskite patiekalą – receptas, ⇄ – kitas variantas. Pirkinių sąrašas – mygtukas „Pirkiniai“.</p><p class="tiny">Įsidėkite programėlę į pagrindinį ekraną (naršyklės meniu → „Pridėti į pagrindinį ekraną“). Duomenys saugomi tik šiame telefone, todėl kartais pasidarykite atsarginę kopiją skiltyje „Šeima“.</p><button class="btn ghost sm" data-act="hint-ok">Supratau</button></div>`;
+  if (!hasRestrictions()) html += `<div class="card fade hint-card"><p>Ar kas nors šeimoje turi alergijų arba ko nors nevalgo? Nurodykite skiltyje „Šeima“.</p><a class="btn ghost sm" href="#/seima">Eiti į skiltį „Šeima“</a></div>`;
   if (S.stale) html += `<div class="disc" style="background:var(--brand-soft);color:var(--brand-d)"><span>ℹ️</span><div>Šeima ar nustatymai pasikeitė. <a href="#" data-act="regen" style="font-weight:700;text-decoration:underline">Atnaujinti planą</a></div></div>`;
-  if (tot > S.budget) { const over = tot - S.budget, up = Math.ceil(tot / 5) * 5; html += `<div class="disc over-note" id="overnote" style="background:var(--amber-soft,#fff4e0);color:#6b4500"><span>💶</span><div>Planas viršija biudžetą ${eur(over)}. Galite pabandyti pigesnį planą arba pakelti biudžetą.<div class="row" style="gap:8px;margin-top:8px;flex-wrap:wrap"><button type="button" class="btn ghost sm" data-act="cheaper">Pigesnis planas (−${eur(over)})</button><button type="button" class="btn ghost sm" data-act="raise-budget" data-v="${up}">Pakelti biudžetą iki ${eur(up)}</button></div></div></div>`; }
+  if (tot > S.budget) { const over = tot - S.budget, up = Math.ceil(tot / 5) * 5; html += `<div class="disc over-note" id="overnote" style="background:var(--amber-soft,#fff4e0);color:#6b4500"><span>💶</span><div>Planas viršija biudžetą ${eur(over)}. Galite pabandyti pigesnį planą arba pakelti biudžetą.<div class="row" style="gap:8px;margin-top:8px;flex-wrap:wrap"><button type="button" class="btn ghost sm" data-act="cheaper">Ieškoti pigesnio plano</button><button type="button" class="btn ghost sm" data-act="raise-budget" data-v="${up}">Pakelti biudžetą iki ${eur(up)}</button></div></div></div>`; }
   const poolMin = S.plan.meals.length ? Math.min(...S.plan.meals.map(m => mealPool(m, f).length)) : 99;
   if (hasRestrictions() && poolMin > 3 && poolMin < 10) html += `<div class="disc" id="fewnote"><span>🔁</span><div>Su šiais apribojimais receptai gali kartotis.</div></div>`;
   const skipped = S.plan.meals.filter(m => !mealPool(m, f).length);
@@ -929,9 +941,9 @@ function viewPlan() {
     keys.sort((a, b) => MEALS.findIndex(m => m.id === a.split(':')[1]) - MEALS.findIndex(m => m.id === b.split(':')[1]));
     const kc = keys.reduce((a, k) => a + ((RX[S.plan.slots[k]] || {}).kcal || 0), 0);
     const pr = keys.reduce((a, k) => a + ((RX[S.plan.slots[k]] || {}).protein || 0), 0);
-    html += `<section class="day" id="day-${d}"><div class="day-h"><h3>${DAYS[d]}</h3><span>Suaugusiajam: ${num(kc)} kcal · ${num(pr)} g baltymų</span></div>${keys.map(k => mealCard(k, S.plan.slots[k], f)).join('')}<button class="btn plain sm regen-day no-print" data-act="regen-day" data-d="${d}">↻ Perkurti dieną</button></section>`;
+    html += `<section class="day" id="day-${d}"><div class="day-h"><h3>${DAYS[d]}</h3><span>Suaugusiajam: ${num(kc)} kcal · ${num(pr)} g baltymų</span></div>${keys.map(k => mealCard(k, S.plan.slots[k], f)).join('')}<button class="btn plain sm regen-day no-print" data-act="regen-day" data-d="${d}">↻ Sudaryti dieną iš naujo</button></section>`;
   });
-  html += `</div><p class="tiny muted" style="margin:14px 4px">Kalorijos ir baltymai nurodyti vienai suaugusiojo porcijai. Porcijos šeimai perskaičiuojamos pagal narių skaičių, amžių ir tikslus.</p>` + disclaimer();
+  html += `</div><p class="tiny muted" style="margin:14px 4px">Kalorijos ir baltymai nurodyti vienai suaugusiojo porcijai. Porcijos šeimai perskaičiuojamos pagal narių skaičių ir tikslus.</p>` + disclaimer();
   return html;
 }
 /* ---------- Pirkinių sąrašas: savos prekės ---------- */
@@ -943,11 +955,13 @@ function addCustom(name, qty, cat) {
 }
 function addRecipeToList(rid) {
   RX = cacheRecipes(); const r = RX[rid]; if (!r) return 0;
-  const sv = (S.plan && S.plan.sv) || servings(); let n = 0;
+  const sv = (S.plan && S.plan.sv) || servings();
+  const need = S.plan ? needs(Object.values(S.plan.slots), S.plan.sv) : new Map();
+  let n = 0;
   r.items.forEach(it => {
     const g = DB.ings[it.id]; if (!g) return;
     const exists = S.custom.some(c => !c.done && norm(c.name) === norm(g.name));
-    if (exists) return;
+    if (exists || need.has(it.id)) return;
     S.custom.push({ id: uid(), name: g.name, qty: fmtQty(it.qty * sv, g.unit), cat: CATS_IDS_OK(g.cat) ? g.cat : 'kita', done: false }); n++;
   });
   save(); return n;
@@ -997,11 +1011,11 @@ function viewList() {
   const t = hasPlan ? totals(need) : {}; const ch = hasPlan ? cheapest(t) : null; const as = hasPlan ? activeStore(t) : null;
   let html = `<form class="card fade addform" id="addform" autocomplete="off"><h2 style="margin-bottom:8px">Pridėti prekę</h2>
    <div class="row" style="gap:8px"><input class="input grow" id="addname" placeholder="pvz., duona" maxlength="60" aria-label="Prekės pavadinimas"><input class="input" id="addqty" placeholder="Kiekis" maxlength="30" style="width:96px" aria-label="Kiekis (nebūtina)"></div>
-   <button class="btn block" type="submit" style="margin-top:10px">+ Pridėti prekę</button></form>`;
+   <button class="btn block" type="submit" style="margin-top:10px">＋ Pridėti prekę</button></form>`;
   if (hasPlan) {
     html += `<div class="card fade" id="storecmp"><div class="row between"><h2 style="margin:0">Parduotuvių palyginimas</h2><span class="tag warn">orientacinės kainos</span></div>
-  <p class="small muted" style="margin:6px 0 4px">Biudžetas ${eur(S.budget)}. Skaičiuojama visai savaitei, pilnomis pakuotėmis. Neįskaičiuoti produktai, kuriuos pažymėjote „jau turiu namie“, ir jūsų pačių pridėtos prekės.</p>
-  ${STORES.slice().sort((a, b) => t[a.id] - t[b.id]).map(s => { const e = estimatedCount(need, s.id); return `<div class="store ${s.id === ch.id ? 'best' : ''} ${s.id === as.id ? 'mine' : ''}"><div class="sn">${s.name}</div><div>${budgetBar(t[s.id], S.budget)}${e.n ? `<div class="tiny muted">iš jų ~${e.n} ${plw(e.n, 'prekė įvertinta', 'prekės įvertintos', 'prekių įvertinta')}</div>` : '<div class="tiny muted">visos kainos tikros</div>'}</div><div class="sv">${e.n ? '~' : ''}${eur(t[s.id])}</div></div>`; }).join('')}
+  <p class="small muted" style="margin:6px 0 4px">Biudžetas ${eur(S.budget)}. Skaičiuojama visai savaitei, pilnomis pakuotėmis. Neįskaičiuoti produktai, kuriuos pažymėjote „Turiu namie“, ir jūsų pačių pridėtos prekės.</p>
+  ${STORES.slice().sort((a, b) => t[a.id] - t[b.id]).map(s => { const e = estimatedCount(need, s.id); return `<div class="store ${s.id === ch.id ? 'best' : ''} ${s.id === as.id ? 'mine' : ''}"><div class="sn">${s.name}</div><div>${budgetBar(t[s.id], S.budget)}${e.n ? `<div class="tiny muted">iš jų ~${e.n} ${plw(e.n, 'prekė įvertinta', 'prekės įvertintos', 'prekių įvertintos')}</div>` : '<div class="tiny muted">visos kainos tikros</div>'}</div><div class="sv">${e.n ? '~' : ''}${eur(t[s.id])}</div></div>`; }).join('')}
   <p class="tiny muted" style="margin:8px 0 0" id="pricenote">${esc(priceNote())}. Tikros parduotuvių kainos žinomos tik daliai prekių, kitos – įverčiai. Kainos skiriasi pagal miestą, prekės ženklą ir akcijas.</p></div>`;
   }
   const allGen = [...need.entries()].map(([id, q]) => ({ g: DB.ings[id], q })).filter(x => x.g);
@@ -1142,12 +1156,12 @@ function viewRecipe(id) {
   <button class="btn ghost block" style="margin:8px 0 0" data-act="add-to-list" data-id="${esc(r.id)}">🛒 Pridėti į sąrašą</button>
   ${r.steps.length ? `<button class="btn block cook-start" data-act="cook-start" data-id="${esc(r.id)}">👩‍🍳 Gaminimo režimas</button>` : ''}
   <div class="card"><div class="row between"><h2 style="margin:0">Ingredientai</h2><span class="small muted">${num(sv, 1)} ${plw(Math.round(sv * 10) % 10 === 0 ? sv : 2, 'porcija', 'porcijos', 'porcijų')}</span></div>
-  <p class="tiny muted" style="margin:4px 0 2px">Kiekiai paskaičiuoti jūsų šeimai (${num(sv, 1)} porc.), o ne receptui rašytoms 4 porcijoms. Orientacinė kaina šeimai: <b>${eur(cost)}</b>.</p>
+  <p class="tiny muted" style="margin:4px 0 2px">Kiekiai paskaičiuoti jūsų šeimai (${num(sv, 1)} porc.), o ne receptui rašytoms ${num(r.baseServings || 4)} ${plw(r.baseServings || 4, 'porcijai', 'porcijoms', 'porcijoms')}. Orientacinė kaina šeimai: <b>${eur(cost)}</b>.</p>
   <p class="tiny muted" style="margin:0 0 6px" id="portionnote">${portionNote()}</p>
   ${r.items.map(it => { const g = DB.ings[it.id]; return `<div class="ing"><span>${esc(g.name)}</span><b>${fmtQty(it.qty * sv, g.unit)}</b></div>`; }).join('')}</div>
   <div class="card" id="ralg"><h2>Alergenai</h2>${allergenBlock(r, f)}</div>
   ${r.steps.length ? `<div class="card" id="rsteps"><h2>Gaminimas</h2><ol class="steps big">${r.steps.map(x => `<li><span>${esc(x)}</span></li>`).join('')}</ol>
-   <p class="tiny muted" style="margin:10px 0 0">Žingsniuose minimi kiekiai skaičiuoti 4 porcijoms. Jūsų šeimai (${num(sv, 1)} porc.) tikslūs kiekiai nurodyti ingredientų sąraše.</p></div>` : ''}
+   <p class="tiny muted" style="margin:10px 0 0">Žingsniuose minimi kiekiai skaičiuoti ${num(r.baseServings || 4)} ${plw(r.baseServings || 4, 'porcijai', 'porcijoms', 'porcijoms')}. Jūsų šeimai (${num(sv, 1)} porc.) tikslūs kiekiai nurodyti ingredientų sąraše.</p></div>` : ''}
   ${r.tips.length ? `<div class="card tips" id="rtips"><h2>💡 Patarimai pradedantiesiems</h2><ul>${r.tips.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
   ${r.sourceUrl ? `<p><a class="btn ghost block source-link" href="${esc(r.sourceUrl)}" target="_blank" rel="noopener noreferrer">Pilnas receptas su nuotraukomis → lamaistas.lt</a></p>` : ''}
   ${disclaimer()}`;
@@ -1222,7 +1236,7 @@ function viewFamily() {
    <label class="f" id="storelbl">Kurioje parduotuvėje daugiausia perkate?</label>
    <div class="chips" role="radiogroup" aria-labelledby="storelbl" id="storechips"><button type="button" role="radio" aria-checked="${!prefStore()}" class="chip ${!prefStore() ? 'on' : ''}" data-act="pref-store" data-v="">Pigiausia</button>${STORES.map(x => `<button type="button" role="radio" aria-checked="${prefStore() === x.id}" class="chip ${prefStore() === x.id ? 'on' : ''}" data-act="pref-store" data-v="${x.id}">${x.name}</button>`).join('')}</div>
    <div class="tiny muted" style="margin:6px 2px 0">Plano kaina ir „Telpa į biudžetą“ skaičiuojami pagal pasirinktą parduotuvę.</div>
-   <label class="f">Kiek kartų per dieną valgote</label><div class="chips">${mealChips}</div>
+   <label class="f">Kuriuos valgymus planuoti</label><div class="chips">${mealChips}</div>
    ${DB.hasMeal.uzkandis ? '' : '<p class="tiny muted" style="margin:6px 2px 0">Užkandžių receptų kol kas nėra.</p>'}
    <label class="f">Greiti patiekalai</label>
    <div class="chips" id="quickchips"><button type="button" class="chip ${S.quick && S.quick.bf ? 'on' : ''}" aria-pressed="${!!(S.quick && S.quick.bf)}" data-act="quick" data-k="bf">Darbo dienų pusryčiai iki 15 min.</button><button type="button" class="chip ${S.quick && S.quick.dn ? 'on' : ''}" aria-pressed="${!!(S.quick && S.quick.dn)}" data-act="quick" data-k="dn">Vakarienė darbo dienomis iki 30 min.</button></div>
@@ -1234,7 +1248,7 @@ function viewFamily() {
    <div class="row" style="gap:8px;margin-top:10px"><button class="btn plain sm" data-act="days-preset" data-v="all">Visa savaitė</button><button class="btn plain sm" data-act="days-preset" data-v="work">Darbo dienos</button><button class="btn plain sm" data-act="days-preset" data-v="wknd">Savaitgalis</button></div>
    <button class="btn block" style="margin-top:16px" data-act="regen">Sudaryti naują planą</button></div>
   ${disclaimer()}
-  <div class="card fade"><h2>Apie</h2><p class="small muted" style="margin:0 0 10px">Receptų: ${DB.recipes.length}, produktų: ${Object.keys(DB.ings).length}. Planas sudaromas jūsų telefone pagal taisykles – be registracijos ir be mokesčių. Duomenys saugomi tik šiame įrenginyje.</p>
+  <div class="card fade"><h2>Apie</h2><p class="small muted" style="margin:0 0 10px">Receptų: ${DB.recipes.length}, produktų: ${Object.keys(DB.ings).length}. Planas sudaromas jūsų telefone pagal taisykles – be registracijos ir be mokesčių. Šeimos duomenys saugomi tik šiame įrenginyje. Renkama tik anonimiška lankytojų statistika.</p>
   <p class="tiny muted" id="datafresh" style="margin:0 0 10px">${DB.priceDate ? `Kainos atnaujintos: ${ltDate(DB.priceDate)}. ` : 'Kainos apytikslės. '}Programėlė veikia ir be interneto – receptai bei kainos išsaugomi telefone.</p>
   <a class="linkrow" href="#/privatumas"><span>🔒 Privatumo politika</span><span class="muted">›</span></a>
   <a class="linkrow" href="#/licencijos"><span>🖼️ Nuotraukų licencijos</span><span class="muted">›</span></a>
@@ -1519,6 +1533,7 @@ document.addEventListener('click', e => {
     }
     case 'undo': stop(); doUndo(); break;
     case 'hint-ok': S.hintSeen = true; save(); render(); break;
+    case 'hint-show': stop(); S.hintSeen = false; save(); render(); break;
     case 'jump': { stop(); const sec = document.getElementById('day-' + el.dataset.d); if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' }); break; }
     case 'regen-day': {
       stop(); const snap = snapshot(), before = S.plan; generate({ onlyDay: Number(el.dataset.d) });
@@ -1528,6 +1543,8 @@ document.addEventListener('click', e => {
       stop();
       if (!S.meals.length) { toast('Pasirinkite bent vieną valgymą'); break; }
       if (!S.days.length) { toast('Pasirinkite bent vieną dieną'); break; }
+      const hasTicks = Object.keys(S.ticks || {}).some(k => S.ticks[k]) || Object.keys(S.hide || {}).length;
+      if (hasTicks && !confirm('Sudaryti planą iš naujo? Bus išvalytos nupirktų prekių varnelės.')) break;
       const snap = S.plan ? snapshot() : null, before = S.plan;
       S.started = true; generate();
       if (S.plan === before) { toast('Nepavyko sudaryti plano. Patikrinkite apribojimus arba palaukite, kol įsikels receptai.'); render(); break; }
