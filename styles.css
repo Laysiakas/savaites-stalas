@@ -144,3 +144,39 @@ input[type=checkbox]{accent-color:var(--brand);width:18px;height:18px}
 .start-link{text-align:center;margin:14px 0 0}
 .start-link a{color:var(--brand-d);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .source-link{margin:4px 0 12px}
+/* v1.3: gaminimas, filtrai, patarimai */
+.tag.meta{background:#f1e7d6;color:#5b3a22;font-size:13px;padding:5px 11px}
+.tag.tool{background:#fff;border:1px solid var(--line);color:var(--ink);font-size:13px;padding:5px 11px}
+.metarow{margin:0 0 12px}
+.tools h2{font-size:15px;margin-bottom:8px}
+.cook-start{margin:14px 0 4px;font-size:17px;padding:16px 18px}
+ol.steps.big li{padding:11px 0}
+ol.steps.big li span{font-size:17.5px;line-height:1.55}
+ol.steps.big li::before{width:30px;height:30px;font-size:15px}
+.tips ul{margin:0;padding-left:20px}.tips li{margin:6px 0;line-height:1.5}
+.tips{background:#fff7e6}
+.filters{margin:6px 0 4px}.flabel{font-size:12.5px;font-weight:700;color:var(--muted);margin:10px 4px 6px;text-transform:uppercase;letter-spacing:.05em}
+.filters .chip{padding:6px 12px;font-size:13.5px}
+body.cooking .topbar,body.cooking .tabs{display:none}
+body.cooking .app{padding-bottom:150px;padding-top:12px}
+.cook{display:flex;flex-direction:column;gap:12px}
+.cook-top{display:flex;align-items:center;gap:10px}
+.cook-x{border:0;background:var(--card);box-shadow:var(--shadow);border-radius:12px;padding:9px 13px;font-weight:700;color:var(--brand-d);cursor:pointer;flex:none}
+.cook-name{font-weight:700;font-family:Georgia,serif;font-size:17px;line-height:1.2}
+.cook-label{font-size:12px;text-transform:uppercase;letter-spacing:.08em;font-weight:750;color:var(--brand)}
+.cook-prog{display:flex;flex-direction:column;gap:6px;font-weight:700}
+.cook-card{background:var(--card);border-radius:24px;box-shadow:var(--shadow);padding:22px 20px;min-height:260px;display:flex;flex-direction:column;gap:14px}
+.cook-num{width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:22px;font-weight:800;flex:none}
+.cook-text{font-size:23px;line-height:1.45;margin:0;font-weight:560}
+.cook-extra{padding:0 4px}
+.cook-ings{align-self:flex-start}
+.cook-wl{min-height:16px;margin-left:2px}
+.cook-nav{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:12px;padding:12px 16px calc(14px + var(--safe-b));background:rgba(246,238,225,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);max-width:640px;margin:0 auto}
+.cook-nav .btn{flex:1;font-size:19px;padding:18px 10px}
+.cook-nav .btn:disabled{opacity:.4}
+/* v1.4: savos prekės */
+.addform .input{margin:0}
+.item.custom .iright{display:flex;align-items:center}
+.xbtn{border:0;background:transparent;color:var(--muted);font-size:20px;line-height:1;padding:10px 12px;border-radius:10px;cursor:pointer}
+.xbtn:active{background:var(--brand-soft);color:var(--brand-d)}
+.btn:disabled{opacity:.45}
