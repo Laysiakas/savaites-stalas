@@ -1,0 +1,242 @@
+[
+  {
+    "id": "cukinijos",
+    "name_lt": "Cukinijos",
+    "unit": "g",
+    "pack_size": 500,
+    "pack_label": "500 g",
+    "prices": {
+      "maxima": {
+        "eur": 1.49,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 1.29,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 1.59,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 1.69,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 1.19,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "lazanijos-lakstai",
+    "name_lt": "Lazanijos lakštai",
+    "unit": "g",
+    "pack_size": 250,
+    "pack_label": "250 g",
+    "prices": {
+      "maxima": {
+        "eur": 1.79,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 1.49,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 1.99,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 2.09,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 1.39,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "tunas-konservuotas",
+    "name_lt": "Konservuotas tunas",
+    "unit": "g",
+    "pack_size": 160,
+    "pack_label": "160 g",
+    "prices": {
+      "maxima": {
+        "eur": 1.89,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 1.59,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 2.09,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 2.19,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 1.49,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "kumpis",
+    "name_lt": "Virtas kumpis",
+    "unit": "g",
+    "pack_size": 150,
+    "pack_label": "150 g",
+    "prices": {
+      "maxima": {
+        "eur": 2.29,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 1.99,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 2.49,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 2.59,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 1.89,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "lasisos-file",
+    "name_lt": "Lašišos filė",
+    "unit": "g",
+    "pack_size": 400,
+    "pack_label": "400 g",
+    "prices": {
+      "maxima": {
+        "eur": 7.99,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 6.99,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 8.49,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 8.99,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 7.49,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "sojos-padazas",
+    "name_lt": "Sojų padažas",
+    "unit": "ml",
+    "pack_size": 150,
+    "pack_label": "150 ml",
+    "prices": {
+      "maxima": {
+        "eur": 1.79,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 1.49,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 1.99,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 2.09,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 1.39,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "vistienos-kepenelos",
+    "name_lt": "Vištienos kepenėlės",
+    "unit": "g",
+    "pack_size": 500,
+    "pack_label": "500 g",
+    "prices": {
+      "maxima": {
+        "eur": 2.49,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 2.19,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 2.69,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 2.79,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 2.09,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "batonas",
+    "name_lt": "Baltas batonas",
+    "unit": "g",
+    "pack_size": 300,
+    "pack_label": "300 g",
+    "prices": {
+      "maxima": {
+        "eur": 0.99,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 0.85,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 1.09,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 1.15,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 0.79,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  }
+]

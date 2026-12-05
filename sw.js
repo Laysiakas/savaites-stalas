@@ -1,11 +1,13 @@
-const VERSION = 'savaites-stalas-20261205102812';
+const VERSION = 'savaites-stalas-20261205103000';
 const SHELL = ['./', './index.html', './styles.css', './app.js', './manifest.webmanifest', './404.html',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon-180.png', './icons/logo.png', './legal/privatumo-politika-lt.md',
   './data/placeholder-recipes.json', './data/placeholder-ingredients.json'];
 const OPTIONAL = [
   './data/index.json',
   './data/ingredients.json',
+  './data/new-ingredients-kariuomene.json',
   './data/recipes.json',
+  './data/new-recipes-kariuomene.json',
   './data/placeholder-ingredients.json',
   './data/placeholder-recipes.json'
 ];
