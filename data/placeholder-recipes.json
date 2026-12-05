@@ -1,0 +1,1341 @@
+[
+ {
+  "id": "kose_uogos",
+  "name": "Avižinė košė su uogomis",
+  "emoji": "🥣",
+  "meals": [
+   "pusryciai"
+  ],
+  "timeMin": 10,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "avizos",
+    "qty": 60
+   },
+   {
+    "id": "pienas",
+    "qty": 200
+   },
+   {
+    "id": "uogos",
+    "qty": 70
+   },
+   {
+    "id": "medus",
+    "qty": 10
+   }
+  ],
+  "steps": [
+   "Supilkite pieną į puodą ir užvirinkite.",
+   "Suberkite avižinius dribsnius ir virkite 4–5 min. nuolat maišydami.",
+   "Įdėkite uogų, pakaitinkite dar minutę.",
+   "Patiekite pagardinę medumi."
+  ]
+ },
+ {
+  "id": "kose_obuoliai",
+  "name": "Avižinė košė su obuoliais ir cinamonu",
+  "emoji": "🍎",
+  "meals": [
+   "pusryciai"
+  ],
+  "timeMin": 12,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "avizos",
+    "qty": 60
+   },
+   {
+    "id": "obuoliai",
+    "qty": 120
+   },
+   {
+    "id": "medus",
+    "qty": 10
+   }
+  ],
+  "steps": [
+   "Obuolį nulupkite ir supjaustykite kubeliais.",
+   "Dribsnius užpilkite 250 ml vandens, sudėkite obuolį.",
+   "Virkite 5 min., kol košė sutirštės.",
+   "Pagardinkite medumi ir žiupsneliu cinamono."
+  ]
+ },
+ {
+  "id": "kiausiniene",
+  "name": "Kiaušinienė su pomidorais ir rugine duona",
+  "emoji": "🍳",
+  "meals": [
+   "pusryciai",
+   "vakariene"
+  ],
+  "timeMin": 10,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "kiausiniai",
+    "qty": 2
+   },
+   {
+    "id": "pomidorai",
+    "qty": 100
+   },
+   {
+    "id": "sviestas",
+    "qty": 5
+   },
+   {
+    "id": "duona",
+    "qty": 60
+   }
+  ],
+  "steps": [
+   "Keptuvėje ištirpinkite sviestą.",
+   "Supjaustykite pomidorus ir trumpai apkepkite.",
+   "Įmuškite kiaušinius, pasūdykite ir kepkite iki norimo standumo.",
+   "Patiekite su rugine duona."
+  ]
+ },
+ {
+  "id": "sirnikai",
+  "name": "Varškės blyneliai su grietine",
+  "emoji": "🥞",
+  "meals": [
+   "pusryciai"
+  ],
+  "timeMin": 25,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "varske",
+    "qty": 125
+   },
+   {
+    "id": "kiausiniai",
+    "qty": 0.5
+   },
+   {
+    "id": "miltai",
+    "qty": 25
+   },
+   {
+    "id": "aliejus",
+    "qty": 10
+   },
+   {
+    "id": "grietine",
+    "qty": 30
+   }
+  ],
+  "steps": [
+   "Varškę sutrinkite su kiaušiniu ir žiupsneliu druskos.",
+   "Įmaišykite miltus, kad masė būtų lipni, bet formuojama.",
+   "Suformuokite paplotėlius ir apvoliokite miltuose.",
+   "Kepkite aliejuje po 3 min. iš abiejų pusių.",
+   "Patiekite su grietine."
+  ]
+ },
+ {
+  "id": "jogurtas_bananas",
+  "name": "Jogurtas su avižomis, bananu ir medumi",
+  "emoji": "🍌",
+  "meals": [
+   "pusryciai",
+   "uzkandis"
+  ],
+  "timeMin": 5,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "jogurtas",
+    "qty": 150
+   },
+   {
+    "id": "avizos",
+    "qty": 30
+   },
+   {
+    "id": "bananai",
+    "qty": 100
+   },
+   {
+    "id": "medus",
+    "qty": 10
+   }
+  ],
+  "steps": [
+   "Bananą supjaustykite griežinėliais.",
+   "Į dubenėlį sluoksniais dėkite jogurtą, dribsnius ir bananą.",
+   "Apšlakstykite medumi."
+  ]
+ },
+ {
+  "id": "lietiniai",
+  "name": "Lietiniai blynai su uogomis",
+  "emoji": "🫓",
+  "meals": [
+   "pusryciai"
+  ],
+  "timeMin": 30,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "miltai",
+    "qty": 50
+   },
+   {
+    "id": "pienas",
+    "qty": 120
+   },
+   {
+    "id": "kiausiniai",
+    "qty": 0.5
+   },
+   {
+    "id": "aliejus",
+    "qty": 5
+   },
+   {
+    "id": "uogos",
+    "qty": 50
+   }
+  ],
+  "steps": [
+   "Išplakite kiaušinius su pienu ir žiupsneliu druskos.",
+   "Palaipsniui įmaišykite miltus, kad neliktų gumuliukų.",
+   "Leiskite tešlai pastovėti 10 min.",
+   "Kepkite plonus blynus įkaitintoje keptuvėje.",
+   "Patiekite su atšildytomis uogomis."
+  ]
+ },
+ {
+  "id": "sumustiniai",
+  "name": "Sumuštiniai su sūriu ir agurku",
+  "emoji": "🥪",
+  "meals": [
+   "pusryciai",
+   "uzkandis"
+  ],
+  "timeMin": 5,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "duona",
+    "qty": 80
+   },
+   {
+    "id": "sviestas",
+    "qty": 10
+   },
+   {
+    "id": "suris",
+    "qty": 40
+   },
+   {
+    "id": "agurkai",
+    "qty": 80
+   }
+  ],
+  "steps": [
+   "Duonos riekes plonai patepkite sviestu.",
+   "Uždėkite sūrio riekelių.",
+   "Papuoškite agurko griežinėliais."
+  ]
+ },
+ {
+  "id": "bananu_blynai",
+  "name": "Bananų ir avižų blyneliai",
+  "emoji": "🥞",
+  "meals": [
+   "pusryciai"
+  ],
+  "timeMin": 15,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "bananai",
+    "qty": 120
+   },
+   {
+    "id": "kiausiniai",
+    "qty": 1
+   },
+   {
+    "id": "avizos",
+    "qty": 40
+   },
+   {
+    "id": "aliejus",
+    "qty": 5
+   }
+  ],
+  "steps": [
+   "Bananą sutrinkite šakute.",
+   "Įmuškite kiaušinį ir suberkite dribsnius, išmaišykite.",
+   "Kepkite mažus blynelius po 2 min. iš abiejų pusių."
+  ]
+ },
+ {
+  "id": "tofu_plakinys",
+  "name": "Tofu plakinys su daržovėmis",
+  "emoji": "🫑",
+  "meals": [
+   "pusryciai",
+   "vakariene"
+  ],
+  "timeMin": 15,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "tofu",
+    "qty": 120
+   },
+   {
+    "id": "paprikos",
+    "qty": 80
+   },
+   {
+    "id": "svogunai",
+    "qty": 40
+   },
+   {
+    "id": "aliejus",
+    "qty": 10
+   },
+   {
+    "id": "spinatai",
+    "qty": 50
+   }
+  ],
+  "steps": [
+   "Svogūną ir papriką supjaustykite, apkepkite aliejuje.",
+   "Sutrupinkite tofu į keptuvę ir kepkite 5 min.",
+   "Sudėkite špinatus, pasūdykite, pagardinkite ciberžole.",
+   "Kepkite, kol špinatai suminkštės."
+  ]
+ },
+ {
+  "id": "saltibarsciai",
+  "name": "Šaltibarščiai su karštomis bulvėmis",
+  "emoji": "🩷",
+  "meals": [
+   "pietus"
+  ],
+  "timeMin": 30,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "burokeliai",
+    "qty": 120
+   },
+   {
+    "id": "kefyras",
+    "qty": 300
+   },
+   {
+    "id": "agurkai",
+    "qty": 80
+   },
+   {
+    "id": "kiausiniai",
+    "qty": 1
+   },
+   {
+    "id": "krapai",
+    "qty": 3
+   },
+   {
+    "id": "bulves",
+    "qty": 200
+   }
+  ],
+  "steps": [
+   "Burokėlius išvirkite (arba naudokite virtus) ir sutarkuokite.",
+   "Kiaušinius kietai išvirkite, agurkus supjaustykite.",
+   "Sumaišykite burokėlius, agurkus ir krapus su kefyru, pasūdykite.",
+   "Bulves išvirkite ir patiekite karštas šalia.",
+   "Įdėkite kiaušinio puselių."
+  ]
+ },
+ {
+  "id": "barsciai",
+  "name": "Burokėlių sriuba su grietine",
+  "emoji": "🍲",
+  "meals": [
+   "pietus",
+   "vakariene"
+  ],
+  "timeMin": 45,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "burokeliai",
+    "qty": 150
+   },
+   {
+    "id": "bulves",
+    "qty": 100
+   },
+   {
+    "id": "morkos",
+    "qty": 40
+   },
+   {
+    "id": "svogunai",
+    "qty": 30
+   },
+   {
+    "id": "kopustai",
+    "qty": 60
+   },
+   {
+    "id": "pomidoru_padazas",
+    "qty": 30
+   },
+   {
+    "id": "aliejus",
+    "qty": 5
+   },
+   {
+    "id": "grietine",
+    "qty": 20
+   }
+  ],
+  "steps": [
+   "Svogūną ir morką pakepinkite aliejuje.",
+   "Sudėkite sutarkuotus burokėlius ir pomidorų padažą, troškinkite 5 min.",
+   "Į verdantį vandenį suberkite bulves ir kopūstus, virkite 15 min.",
+   "Sudėkite troškintas daržoves ir virkite dar 10 min.",
+   "Patiekite su grietine."
+  ]
+ },
+ {
+  "id": "lesiu_sriuba",
+  "name": "Raudonųjų lęšių sriuba",
+  "emoji": "🥘",
+  "meals": [
+   "pietus",
+   "vakariene"
+  ],
+  "timeMin": 30,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "lesiai",
+    "qty": 70
+   },
+   {
+    "id": "morkos",
+    "qty": 60
+   },
+   {
+    "id": "svogunai",
+    "qty": 50
+   },
+   {
+    "id": "pomidoru_padazas",
+    "qty": 80
+   },
+   {
+    "id": "aliejus",
+    "qty": 10
+   },
+   {
+    "id": "cesnakai",
+    "qty": 5
+   }
+  ],
+  "steps": [
+   "Svogūną, česnaką ir morką pakepinkite aliejuje.",
+   "Suberkite nuplautus lęšius ir pomidorų padažą.",
+   "Užpilkite 400 ml vandens porcijai ir virkite 20 min.",
+   "Pasūdykite, pagardinkite kmynais ir, jei norite, sutrinkite."
+  ]
+ },
+ {
+  "id": "vistienos_sriuba",
+  "name": "Vištienos sriuba su makaronais",
+  "emoji": "🍜",
+  "meals": [
+   "pietus"
+  ],
+  "timeMin": 45,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "vistienos_slauneles",
+    "qty": 120
+   },
+   {
+    "id": "morkos",
+    "qty": 50
+   },
+   {
+    "id": "svogunai",
+    "qty": 30
+   },
+   {
+    "id": "makaronai",
+    "qty": 40
+   },
+   {
+    "id": "bulves",
+    "qty": 80
+   },
+   {
+    "id": "krapai",
+    "qty": 2
+   }
+  ],
+  "steps": [
+   "Vištieną užpilkite vandeniu ir virkite 25 min., nugriebkite putas.",
+   "Sudėkite pjaustytas bulves, morkas ir svogūną.",
+   "Po 10 min. suberkite makaronus.",
+   "Virkite, kol makaronai suminkštės, pagardinkite krapais."
+  ]
+ },
+ {
+  "id": "kotletai",
+  "name": "Maltinukai su bulvių koše ir agurkais",
+  "emoji": "🍽️",
+  "meals": [
+   "pietus",
+   "vakariene"
+  ],
+  "timeMin": 45,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "malta_mesa",
+    "qty": 150
+   },
+   {
+    "id": "kiausiniai",
+    "qty": 0.3
+   },
+   {
+    "id": "duona",
+    "qty": 20
+   },
+   {
+    "id": "svogunai",
+    "qty": 20
+   },
+   {
+    "id": "bulves",
+    "qty": 250
+   },
+   {
+    "id": "pienas",
+    "qty": 50
+   },
+   {
+    "id": "sviestas",
+    "qty": 10
+   },
+   {
+    "id": "agurkai",
+    "qty": 80
+   }
+  ],
+  "steps": [
+   "Duoną išmirkykite piene, sutarkuokite svogūną.",
+   "Sumaišykite mėsą su kiaušiniu, duona ir svogūnu, pasūdykite.",
+   "Suformuokite maltinukus ir kepkite po 5 min. iš abiejų pusių.",
+   "Bulves išvirkite ir sugrūskite su likusiu pienu ir sviestu.",
+   "Patiekite su agurkais."
+  ]
+ },
+ {
+  "id": "grikiai_vistiena",
+  "name": "Grikiai su vištiena ir daržovėmis",
+  "emoji": "🍗",
+  "meals": [
+   "pietus",
+   "vakariene"
+  ],
+  "timeMin": 30,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "grikiai",
+    "qty": 80
+   },
+   {
+    "id": "vistienos_file",
+    "qty": 150
+   },
+   {
+    "id": "morkos",
+    "qty": 60
+   },
+   {
+    "id": "svogunai",
+    "qty": 40
+   },
+   {
+    "id": "aliejus",
+    "qty": 10
+   }
+  ],
+  "steps": [
+   "Grikius išvirkite pasūdytame vandenyje.",
+   "Vištieną supjaustykite ir apkepkite aliejuje.",
+   "Sudėkite svogūną ir morką, troškinkite 10 min.",
+   "Sumaišykite su grikiais ir patiekite."
+  ]
+ },
+ {
+  "id": "troskinti_kopustai",
+  "name": "Troškinti kopūstai su dešrelėmis",
+  "emoji": "🥬",
+  "meals": [
+   "pietus",
+   "vakariene"
+  ],
+  "timeMin": 40,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "kopustai",
+    "qty": 250
+   },
+   {
+    "id": "desreles",
+    "qty": 100
+   },
+   {
+    "id": "morkos",
+    "qty": 40
+   },
+   {
+    "id": "svogunai",
+    "qty": 30
+   },
+   {
+    "id": "pomidoru_padazas",
+    "qty": 40
+   },
+   {
+    "id": "aliejus",
+    "qty": 10
+   }
+  ],
+  "steps": [
+   "Kopūstą susmulkinkite, morką sutarkuokite.",
+   "Pakepinkite svogūną aliejuje, sudėkite kopūstus ir morką.",
+   "Įpilkite pomidorų padažo ir truputį vandens, troškinkite 25 min.",
+   "Sudėkite pjaustytas dešreles ir troškinkite dar 5 min."
+  ]
+ },
+ {
+  "id": "lasisa_ryziai",
+  "name": "Kepta lašiša su ryžiais ir agurkais",
+  "emoji": "🐟",
+  "meals": [
+   "pietus",
+   "vakariene"
+  ],
+  "timeMin": 25,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "lasisa",
+    "qty": 150
+   },
+   {
+    "id": "ryziai",
+    "qty": 70
+   },
+   {
+    "id": "agurkai",
+    "qty": 100
+   },
+   {
+    "id": "aliejus",
+    "qty": 5
+   },
+   {
+    "id": "krapai",
+    "qty": 2
+   }
+  ],
+  "steps": [
+   "Ryžius išvirkite.",
+   "Lašišą pasūdykite, patepkite aliejumi.",
+   "Kepkite orkaitėje 200 °C temperatūroje 12–15 min.",
+   "Patiekite su ryžiais, agurkais ir krapais."
+  ]
+ },
+ {
+  "id": "plovas",
+  "name": "Plovas su kiauliena",
+  "emoji": "🍛",
+  "meals": [
+   "pietus"
+  ],
+  "timeMin": 60,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "kiauliena",
+    "qty": 130
+   },
+   {
+    "id": "ryziai",
+    "qty": 80
+   },
+   {
+    "id": "morkos",
+    "qty": 70
+   },
+   {
+    "id": "svogunai",
+    "qty": 50
+   },
+   {
+    "id": "cesnakai",
+    "qty": 5
+   },
+   {
+    "id": "aliejus",
+    "qty": 15
+   }
+  ],
+  "steps": [
+   "Mėsą supjaustykite kubeliais ir apkepkite aliejuje.",
+   "Sudėkite svogūną ir šiaudeliais pjaustytas morkas, kepkite 10 min.",
+   "Suberkite nuplautus ryžius, įdėkite česnako.",
+   "Užpilkite vandeniu (2 kartus daugiau nei ryžių), troškinkite uždengę 25 min."
+  ]
+ },
+ {
+  "id": "kugelis",
+  "name": "Bulvių plokštainis (kugelis)",
+  "emoji": "🥔",
+  "meals": [
+   "pietus"
+  ],
+  "timeMin": 80,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "bulves",
+    "qty": 350
+   },
+   {
+    "id": "kiauliena",
+    "qty": 60
+   },
+   {
+    "id": "svogunai",
+    "qty": 40
+   },
+   {
+    "id": "kiausiniai",
+    "qty": 0.5
+   },
+   {
+    "id": "pienas",
+    "qty": 50
+   },
+   {
+    "id": "grietine",
+    "qty": 30
+   }
+  ],
+  "steps": [
+   "Mėsą ir svogūną supjaustykite smulkiai ir apkepkite.",
+   "Bulves sutarkuokite smulkiai ir nusunkite skystį.",
+   "Sumaišykite bulves su kiaušiniais, karštu pienu ir mėsa, pasūdykite.",
+   "Kepkite formoje 180 °C temperatūroje apie 60 min.",
+   "Patiekite su grietine."
+  ]
+ },
+ {
+  "id": "makaronai_padazas",
+  "name": "Makaronai su pomidorų padažu ir sūriu",
+  "emoji": "🍝",
+  "meals": [
+   "pietus",
+   "vakariene"
+  ],
+  "timeMin": 20,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "makaronai",
+    "qty": 100
+   },
+   {
+    "id": "pomidoru_padazas",
+    "qty": 120
+   },
+   {
+    "id": "svogunai",
+    "qty": 30
+   },
+   {
+    "id": "cesnakai",
+    "qty": 3
+   },
+   {
+    "id": "suris",
+    "qty": 25
+   },
+   {
+    "id": "aliejus",
+    "qty": 5
+   }
+  ],
+  "steps": [
+   "Makaronus išvirkite pasūdytame vandenyje.",
+   "Svogūną ir česnaką pakepinkite aliejuje.",
+   "Įpilkite pomidorų padažo ir pavirkite 5 min.",
+   "Sumaišykite su makaronais, užbarstykite tarkuoto sūrio."
+  ]
+ },
+ {
+  "id": "avinzirniu_troskinys",
+  "name": "Avinžirnių troškinys su ryžiais",
+  "emoji": "🫘",
+  "meals": [
+   "pietus",
+   "vakariene"
+  ],
+  "timeMin": 30,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "avinzirniai",
+    "qty": 200
+   },
+   {
+    "id": "pomidoru_padazas",
+    "qty": 100
+   },
+   {
+    "id": "spinatai",
+    "qty": 80
+   },
+   {
+    "id": "svogunai",
+    "qty": 40
+   },
+   {
+    "id": "ryziai",
+    "qty": 70
+   },
+   {
+    "id": "aliejus",
+    "qty": 10
+   },
+   {
+    "id": "cesnakai",
+    "qty": 5
+   }
+  ],
+  "steps": [
+   "Ryžius išvirkite.",
+   "Svogūną ir česnaką pakepinkite aliejuje.",
+   "Sudėkite nusunktus avinžirnius, pomidorų padažą ir špinatus.",
+   "Troškinkite 10 min., pagardinkite kmynais ir paprika.",
+   "Patiekite su ryžiais."
+  ]
+ },
+ {
+  "id": "tortilijos_vistiena",
+  "name": "Vištienos tortilijos su daržovėmis",
+  "emoji": "🌯",
+  "meals": [
+   "pietus",
+   "vakariene"
+  ],
+  "timeMin": 25,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "tortilijos",
+    "qty": 107
+   },
+   {
+    "id": "vistienos_file",
+    "qty": 120
+   },
+   {
+    "id": "paprikos",
+    "qty": 60
+   },
+   {
+    "id": "pomidorai",
+    "qty": 60
+   },
+   {
+    "id": "agurkai",
+    "qty": 50
+   },
+   {
+    "id": "jogurtas",
+    "qty": 40
+   }
+  ],
+  "steps": [
+   "Vištieną supjaustykite juostelėmis ir apkepkite.",
+   "Supjaustykite daržoves.",
+   "Tortilijas pašildykite sausoje keptuvėje.",
+   "Įdėkite vištienos, daržovių, jogurto ir susukite."
+  ]
+ },
+ {
+  "id": "menke_orkaiteje",
+  "name": "Orkaitėje kepta menkė su bulvėmis",
+  "emoji": "🐠",
+  "meals": [
+   "pietus",
+   "vakariene"
+  ],
+  "timeMin": 40,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "menke",
+    "qty": 170
+   },
+   {
+    "id": "bulves",
+    "qty": 250
+   },
+   {
+    "id": "morkos",
+    "qty": 100
+   },
+   {
+    "id": "aliejus",
+    "qty": 10
+   },
+   {
+    "id": "krapai",
+    "qty": 2
+   }
+  ],
+  "steps": [
+   "Bulves ir morkas supjaustykite, apšlakstykite aliejumi, pasūdykite.",
+   "Kepkite 200 °C temperatūroje 20 min.",
+   "Uždėkite pasūdytą menkę ir kepkite dar 15 min.",
+   "Pabarstykite krapais."
+  ]
+ },
+ {
+  "id": "darzoviu_troskinys",
+  "name": "Daržovių troškinys su pupelėmis",
+  "emoji": "🍅",
+  "meals": [
+   "pietus",
+   "vakariene"
+  ],
+  "timeMin": 35,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "pupeles",
+    "qty": 200
+   },
+   {
+    "id": "cukinijos",
+    "qty": 150
+   },
+   {
+    "id": "paprikos",
+    "qty": 80
+   },
+   {
+    "id": "pomidoru_padazas",
+    "qty": 80
+   },
+   {
+    "id": "svogunai",
+    "qty": 40
+   },
+   {
+    "id": "aliejus",
+    "qty": 10
+   },
+   {
+    "id": "bulves",
+    "qty": 150
+   }
+  ],
+  "steps": [
+   "Bulves, cukiniją ir papriką supjaustykite kubeliais.",
+   "Pakepinkite svogūną aliejuje, sudėkite bulves ir troškinkite 10 min.",
+   "Sudėkite likusias daržoves, pupeles ir pomidorų padažą.",
+   "Troškinkite dar 15 min., pagardinkite žolelėmis."
+  ]
+ },
+ {
+  "id": "krevetes_ryziai",
+  "name": "Ryžiai su krevetėmis ir daržovėmis",
+  "emoji": "🍤",
+  "meals": [
+   "vakariene"
+  ],
+  "timeMin": 20,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "krevetes",
+    "qty": 100
+   },
+   {
+    "id": "ryziai",
+    "qty": 80
+   },
+   {
+    "id": "darzoviu_misinys",
+    "qty": 150
+   },
+   {
+    "id": "soju_padazas",
+    "qty": 15
+   },
+   {
+    "id": "aliejus",
+    "qty": 10
+   },
+   {
+    "id": "sezamas",
+    "qty": 3
+   }
+  ],
+  "steps": [
+   "Ryžius išvirkite ir atvėsinkite.",
+   "Keptuvėje aliejuje apkepkite daržoves 5 min.",
+   "Sudėkite krevetes ir kepkite 3 min.",
+   "Suberkite ryžius, įpilkite sojų padažo, išmaišykite.",
+   "Pabarstykite sezamu."
+  ]
+ },
+ {
+  "id": "jautienos_troskinys",
+  "name": "Jautienos troškinys su grikiais",
+  "emoji": "🥩",
+  "meals": [
+   "pietus",
+   "vakariene"
+  ],
+  "timeMin": 90,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "jautiena",
+    "qty": 150
+   },
+   {
+    "id": "grikiai",
+    "qty": 70
+   },
+   {
+    "id": "morkos",
+    "qty": 60
+   },
+   {
+    "id": "svogunai",
+    "qty": 50
+   },
+   {
+    "id": "pomidoru_padazas",
+    "qty": 50
+   },
+   {
+    "id": "aliejus",
+    "qty": 10
+   }
+  ],
+  "steps": [
+   "Jautieną supjaustykite ir apkepkite aliejuje.",
+   "Sudėkite svogūną ir morką, įpilkite pomidorų padažo ir vandens.",
+   "Troškinkite uždengę mažame ugnyje apie 70 min.",
+   "Grikius išvirkite ir patiekite su troškiniu."
+  ]
+ },
+ {
+  "id": "grybu_rizotas",
+  "name": "Grybų rizotas",
+  "emoji": "🍄",
+  "meals": [
+   "vakariene"
+  ],
+  "timeMin": 35,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "ryziai",
+    "qty": 80
+   },
+   {
+    "id": "grybai",
+    "qty": 150
+   },
+   {
+    "id": "svogunai",
+    "qty": 40
+   },
+   {
+    "id": "sviestas",
+    "qty": 10
+   },
+   {
+    "id": "suris",
+    "qty": 20
+   },
+   {
+    "id": "aliejus",
+    "qty": 5
+   }
+  ],
+  "steps": [
+   "Svogūną ir grybus pakepinkite aliejuje.",
+   "Suberkite ryžius ir pakaitinkite 1 min.",
+   "Po samtį pilkite karštą vandenį ar sultinį, maišykite 18–20 min.",
+   "Įmaišykite sviestą ir tarkuotą sūrį."
+  ]
+ },
+ {
+  "id": "silke_bulves",
+  "name": "Silkė su bulvėmis ir grietine",
+  "emoji": "🐟",
+  "meals": [
+   "pietus",
+   "vakariene"
+  ],
+  "timeMin": 30,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "silke",
+    "qty": 100
+   },
+   {
+    "id": "bulves",
+    "qty": 250
+   },
+   {
+    "id": "svogunai",
+    "qty": 30
+   },
+   {
+    "id": "grietine",
+    "qty": 30
+   }
+  ],
+  "steps": [
+   "Bulves išvirkite su lupenomis.",
+   "Silkę supjaustykite gabalėliais, svogūną žiedais.",
+   "Patiekite bulves su silke, svogūnu ir grietine."
+  ]
+ },
+ {
+  "id": "tofu_ryziai",
+  "name": "Tofu su ryžiais ir daržovėmis",
+  "emoji": "🥢",
+  "meals": [
+   "vakariene"
+  ],
+  "timeMin": 25,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "tofu",
+    "qty": 150
+   },
+   {
+    "id": "ryziai",
+    "qty": 70
+   },
+   {
+    "id": "darzoviu_misinys",
+    "qty": 150
+   },
+   {
+    "id": "soju_padazas",
+    "qty": 15
+   },
+   {
+    "id": "aliejus",
+    "qty": 10
+   }
+  ],
+  "steps": [
+   "Ryžius išvirkite.",
+   "Tofu supjaustykite kubeliais ir apkepkite aliejuje iki auksinės spalvos.",
+   "Sudėkite daržoves ir kepkite 5 min.",
+   "Įpilkite sojų padažo ir patiekite su ryžiais."
+  ]
+ },
+ {
+  "id": "obuolys_zrs",
+  "name": "Obuolys su žemės riešutų sviestu",
+  "emoji": "🍏",
+  "meals": [
+   "uzkandis"
+  ],
+  "timeMin": 3,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "obuoliai",
+    "qty": 150
+   },
+   {
+    "id": "zr_sviestas",
+    "qty": 20
+   }
+  ],
+  "steps": [
+   "Obuolį supjaustykite skiltelėmis.",
+   "Patiekite su žemės riešutų sviestu."
+  ]
+ },
+ {
+  "id": "varske_uogos",
+  "name": "Varškė su uogomis ir medumi",
+  "emoji": "🫐",
+  "meals": [
+   "uzkandis",
+   "pusryciai"
+  ],
+  "timeMin": 5,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "varske",
+    "qty": 125
+   },
+   {
+    "id": "uogos",
+    "qty": 60
+   },
+   {
+    "id": "medus",
+    "qty": 5
+   }
+  ],
+  "steps": [
+   "Uogas atšildykite.",
+   "Varškę sumaišykite su medumi.",
+   "Uždėkite uogų."
+  ]
+ },
+ {
+  "id": "humusas",
+  "name": "Morkų lazdelės su humusu",
+  "emoji": "🥕",
+  "meals": [
+   "uzkandis"
+  ],
+  "timeMin": 10,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "avinzirniai",
+    "qty": 80
+   },
+   {
+    "id": "morkos",
+    "qty": 120
+   },
+   {
+    "id": "sezamas",
+    "qty": 5
+   },
+   {
+    "id": "aliejus",
+    "qty": 5
+   },
+   {
+    "id": "cesnakai",
+    "qty": 2
+   }
+  ],
+  "steps": [
+   "Avinžirnius sutrinkite su sezamu, aliejumi, česnaku ir šlakeliu vandens.",
+   "Pasūdykite, pagardinkite citrinos sultimis.",
+   "Morkas supjaustykite lazdelėmis ir patiekite su humusu."
+  ]
+ },
+ {
+  "id": "kefyro_kokteilis",
+  "name": "Kefyro ir banano kokteilis",
+  "emoji": "🥤",
+  "meals": [
+   "uzkandis"
+  ],
+  "timeMin": 5,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "kefyras",
+    "qty": 250
+   },
+   {
+    "id": "bananai",
+    "qty": 100
+   }
+  ],
+  "steps": [
+   "Bananą supjaustykite.",
+   "Sutrinkite su kefyru trintuvu iki vientisos masės."
+  ]
+ },
+ {
+  "id": "riesutai_obuolys",
+  "name": "Graikiniai riešutai ir obuolys",
+  "emoji": "🌰",
+  "meals": [
+   "uzkandis"
+  ],
+  "timeMin": 2,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "riesutai",
+    "qty": 25
+   },
+   {
+    "id": "obuoliai",
+    "qty": 150
+   }
+  ],
+  "steps": [
+   "Obuolį supjaustykite.",
+   "Patiekite su sauja graikinių riešutų."
+  ]
+ },
+ {
+  "id": "glotnutis",
+  "name": "Bananų ir uogų glotnutis",
+  "emoji": "🍓",
+  "meals": [
+   "uzkandis",
+   "pusryciai"
+  ],
+  "timeMin": 5,
+  "servings": 1,
+  "ingredients": [
+   {
+    "id": "bananai",
+    "qty": 120
+   },
+   {
+    "id": "uogos",
+    "qty": 80
+   }
+  ],
+  "steps": [
+   "Sudėkite bananą ir uogas į trintuvą.",
+   "Įpilkite 100 ml vandens ir sutrinkite."
+  ]
+ }
+]

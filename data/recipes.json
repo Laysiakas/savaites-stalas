@@ -1,0 +1,3033 @@
+[
+  {
+    "id": "avizine-kose",
+    "name_lt": "Avižinė košė",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 15,
+    "ingredients": [
+      {
+        "ingredient_id": "avizos",
+        "qty": 160,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pienas",
+        "qty": 700,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "cukrus",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "medus",
+        "qty": 40,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Į puodą supilkite pieną, įberkite žiupsnelį druskos ir užvirinkite.",
+      "Suberkite avižinius dribsnius ir maišydami pavirkite 5–7 minutes, kol košė sutirštės.",
+      "Nuimkite nuo ugnies, įdėkite sviesto ir pagal skonį pasaldinkite cukrumi ar medumi.",
+      "Išdalinkite į dubenėlius ir tuoj pat patiekite."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "kcal": 320,
+    "protein_g": 11
+  },
+  {
+    "id": "blynai",
+    "name_lt": "Blynai",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 30,
+    "ingredients": [
+      {
+        "ingredient_id": "kvietiniai-miltai",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pienas",
+        "qty": 500,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "cukrus",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "uogiene",
+        "qty": 150,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Miltais, pienu, kiaušiniais, cukrumi ir druska išplakite glotnią tešlą ir palikite pastovėti 10 minučių.",
+      "Įkaitintoje keptuvėje su trupučiu aliejaus kepkite plonus blynus iš abiejų pusių.",
+      "Sudėkite krūvelę ir patiekite su uogiene."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 380,
+    "protein_g": 12
+  },
+  {
+    "id": "grikiu-kose",
+    "name_lt": "Grikių košė",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 25,
+    "ingredients": [
+      {
+        "ingredient_id": "grikiai",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pienas",
+        "qty": 400,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cukrus",
+        "qty": 15,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Grikius perplaukite, užpilkite vandeniu su žiupsniu druskos ir virkite, kol beveik išvirs.",
+      "Supilkite pieną ir pavirkite dar kelias minutes, kol kruopos suminkštės.",
+      "Įdėkite sviesto, pagal skonį pasaldinkite ir palikite po dangčiu kelioms minutėms.",
+      "Išmaišykite ir patiekite šiltą."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "kcal": 340,
+    "protein_g": 10
+  },
+  {
+    "id": "kefyro-blynai",
+    "name_lt": "Kefyro blynai",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 30,
+    "ingredients": [
+      {
+        "ingredient_id": "kefyras",
+        "qty": 400,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "kvietiniai-miltai",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "cukrus",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kepimo-milteliai",
+        "qty": 8,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 40,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "grietine",
+        "qty": 120,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Kefyrą išmaišykite su kiaušiniais, cukrumi ir druska.",
+      "Suberkite miltus su kepimo milteliais ir išplakite tirštoką tešlą.",
+      "Šaukštu dėkite į įkaitintą aliejų ir kepkite storokus blynelius iš abiejų pusių.",
+      "Patiekite su grietine."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 400,
+    "protein_g": 12
+  },
+  {
+    "id": "kiausiniene",
+    "name_lt": "Kiaušinienė",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 10,
+    "ingredients": [
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 8,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pienas",
+        "qty": 40,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "petrazoles",
+        "qty": 10,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Kiaušinius išplakite su pienu, druska ir pipirais.",
+      "Į keptuvę įdėkite sviesto ir palaikykite, kol išsilydys.",
+      "Supilkite kiaušinių masę ir maišydami kepkite, kol sutirštės, bet liks sultinga.",
+      "Pabarstykite petražolėmis ir patiekite šiltą."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "milk",
+      "eggs"
+    ],
+    "kcal": 260,
+    "protein_g": 16
+  },
+  {
+    "id": "kiausiniene-su-sonine",
+    "name_lt": "Kiaušinienė su šonine",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 15,
+    "ingredients": [
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 8,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "sonine",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "petrazoles",
+        "qty": 10,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Šoninę supjaustykite juostelėmis ir keptuvėje apkepkite, kol išsiskirs taukai.",
+      "Įdėkite smulkiai pjaustytą svogūną ir pakepinkite, kol suminkštės.",
+      "Įmuškite kiaušinius, pabarstykite pipirais ir trupučiu druskos, kepkite iki norimo minkštumo.",
+      "Pabarstykite petražolėmis ir patiekite karštą."
+    ],
+    "tags": [
+      "contains_pork"
+    ],
+    "allergens": [
+      "eggs"
+    ],
+    "kcal": 380,
+    "protein_g": 24
+  },
+  {
+    "id": "lietiniai-su-varskes",
+    "name_lt": "Lietiniai su varške",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 40,
+    "ingredients": [
+      {
+        "ingredient_id": "kvietiniai-miltai",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pienas",
+        "qty": 450,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 3,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "varske",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cukrus",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vanilinis-cukrus",
+        "qty": 8,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Iš miltų, pieno, vieno kiaušinio ir druskos išplakite lietinių tešlą ir iškepkite plonus blynelius.",
+      "Varškę išmaišykite su likusiais kiaušiniais, cukrumi ir vaniliniu cukrumi.",
+      "Į kiekvieną lietinį dėkite įdaro, susukite ritinėlius ir sudėkite į skardą.",
+      "Užtepkite sviestu ir kepkite orkaitėje apie 15 minučių, kol apskrus."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 450,
+    "protein_g": 22
+  },
+  {
+    "id": "manine-kose",
+    "name_lt": "Maninė košė",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 15,
+    "ingredients": [
+      {
+        "ingredient_id": "manu-kruopos",
+        "qty": 160,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pienas",
+        "qty": 800,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "cukrus",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cinamonas",
+        "qty": 3,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Pieną su žiupsniu druskos užvirinkite.",
+      "Plona srovele suberkite manų kruopas ir nuolat maišydami virkite 5–6 minutes, kad nesusidarytų gumuliukų.",
+      "Įdėkite sviesto ir cukraus, pabarstykite cinamonu.",
+      "Palikite minutę pastovėti ir dėkite į lėkštes."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "kcal": 300,
+    "protein_g": 9
+  },
+  {
+    "id": "omletas",
+    "name_lt": "Omletas",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 15,
+    "ingredients": [
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 8,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "pienas",
+        "qty": 80,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "fermentinis-suris",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunu-laiskai",
+        "qty": 20,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Kiaušinius išplakite su pienu, druska ir pipirais.",
+      "Svieste apkepkite masę po dangčiu, kol apačia sutvirtės.",
+      "Pabarstykite tarkuotu sūriu ir svogūnų laiškais, užlenkite pusiau ir trumpai palaikykite, kol sūris ištirps.",
+      "Supjaustykite porcijomis ir patiekite iš karto."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "milk",
+      "eggs"
+    ],
+    "kcal": 310,
+    "protein_g": 22
+  },
+  {
+    "id": "sumaustiniai-su-suriu",
+    "name_lt": "Sumuštiniai su sūriu",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 10,
+    "ingredients": [
+      {
+        "ingredient_id": "rugins-duona",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "fermentinis-suris",
+        "qty": 160,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "agurkai",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pomidorai",
+        "qty": 200,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Duoną perpjaukite riekėmis, jei dar nesupjaustyta, ir patepkite sviestu.",
+      "Uždėkite sūrio griežinėlius, pomidorą ir agurką.",
+      "Jei norite šilto sumuštinio, trumpai paskrudinkite keptuvėje ar orkaitėje, kol sūris pradės tirpti."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "kcal": 420,
+    "protein_g": 16
+  },
+  {
+    "id": "varskeciai",
+    "name_lt": "Varškėčiai",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 35,
+    "ingredients": [
+      {
+        "ingredient_id": "varske",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "kvietiniai-miltai",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cukrus",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "grietine",
+        "qty": 150,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Varškę išminkykite su kiaušiniais, miltais, cukrumi ir žiupsniu druskos, kol gausis lipni tešla.",
+      "Sudrėkintomis rankomis suformuokite nedidelius paplotėlius.",
+      "Kepkite svieste vidutinėje kaitroje iš abiejų pusių, kol apskrus.",
+      "Patiekite su grietine."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 390,
+    "protein_g": 22
+  },
+  {
+    "id": "varskes-apkepas",
+    "name_lt": "Varškės apkepas",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 55,
+    "ingredients": [
+      {
+        "ingredient_id": "varske",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 3,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "cukrus",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "manu-kruopos",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "razinos",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vanilinis-cukrus",
+        "qty": 8,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "grietine",
+        "qty": 100,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Razinas nuplaukite ir trumpai pamirkykite karštame vandenyje.",
+      "Varškę išmaišykite su kiaušiniais, cukrumi, manomis, vaniliniu cukrumi ir razinomis.",
+      "Masę sudėkite į sviestu pateptą formą ir kepkite 180 °C orkaitėje apie 35–40 minučių.",
+      "Truputį atvėsinkite ir patiekite su grietine."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 410,
+    "protein_g": 24
+  },
+  {
+    "id": "balti-barsciai",
+    "name_lt": "Balti barščiai",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 40,
+    "ingredients": [
+      {
+        "ingredient_id": "rugstyne",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 4,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "grietine",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 20,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "lauro-lapai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "petrazoles",
+        "qty": 15,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Bulves supjaustykite kubeliais ir užvirinkite pasūdytame vandenyje su lauro lapu.",
+      "Atskirai aliejuje pakepinkite svogūną ir tarkuotą morką, suberkite į puodą.",
+      "Įdėkite rūgštynes ir virkite dar 10 minučių, kol visos daržovės suminkštės.",
+      "Išvirkite kiaušinius, sriubą pagardinkite grietine, petražolėmis ir patiekite su kiaušinio puselėmis."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "milk",
+      "eggs"
+    ],
+    "kcal": 260,
+    "protein_g": 12
+  },
+  {
+    "id": "burokeliu-sriuba",
+    "name_lt": "Burokėlių sriuba",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 50,
+    "ingredients": [
+      {
+        "ingredient_id": "burokeliai",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kopustai",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pomidoru-pasta",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "actas",
+        "qty": 15,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 20,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "grietine",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "lauro-lapai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "krapai",
+        "qty": 15,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Burokėlius ir morkas sutarkuokite, svogūną smulkiai supjaustykite ir viską pakepinkite aliejuje su pomidorų pasta.",
+      "Į puodą sudėkite bulves ir kopūstus, užpilkite vandeniu ir užvirinkite.",
+      "Suberkite pakepintas daržoves, įdėkite lauro lapą, įpilkite truputį acto ir virkite, kol viskas suminkštės.",
+      "Pasūdykite ir patiekite su grietine bei krapais."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "kcal": 250,
+    "protein_g": 7
+  },
+  {
+    "id": "darzoviu-sriuba",
+    "name_lt": "Daržovių sriuba",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 40,
+    "ingredients": [
+      {
+        "ingredient_id": "bulves",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kopustai",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "salierai",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "zalieji-zirneliai",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pomidorai",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 25,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "lauro-lapai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "petrazoles",
+        "qty": 15,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Aliejuje pakepinkite svogūną, morką ir salierą.",
+      "Sudėkite į puodą su kopūstais ir bulvėmis, užpilkite vandeniu, įdėkite lauro lapą ir virkite apie 20 minučių.",
+      "Suberkite žirnelius ir pjaustytus pomidorus, pavirkite dar 8 minutes.",
+      "Pasūdykite ir pabarstykite petražolėmis. Mėsos į šią sriubą nedėkite."
+    ],
+    "tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "celery"
+    ],
+    "kcal": 180,
+    "protein_g": 6
+  },
+  {
+    "id": "grikiai-su-grybais",
+    "name_lt": "Grikiai su grybais",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 35,
+    "ingredients": [
+      {
+        "ingredient_id": "grikiai",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pievagrybiai",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 40,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "petrazoles",
+        "qty": 15,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Grikius perplaukite ir išvirkite pasūdytame vandenyje, kol suminkštės, tada nuvarvinkite.",
+      "Aliejuje pakepinkite svogūną ir morką, tada sudėkite pjaustytus grybus ir kepkite, kol apskrus.",
+      "Sumaišykite su grikiais, pipiruokite ir, jei reikia, dar truputį pasūdykite.",
+      "Pabarstykite petražolėmis. Šis patiekalas be gyvūninių produktų."
+    ],
+    "tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [],
+    "kcal": 360,
+    "protein_g": 11
+  },
+  {
+    "id": "grybu-sriuba",
+    "name_lt": "Grybų sriuba",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 40,
+    "ingredients": [
+      {
+        "ingredient_id": "pievagrybiai",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "grietinele",
+        "qty": 150,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "petrazoles",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sultinio-kubeliai",
+        "qty": 1,
+        "unit": "vnt"
+      }
+    ],
+    "steps_lt": [
+      "Svogūną ir morką pakepinkite svieste, tada sudėkite skiltelėmis pjaustytus pievagrybius ir pakepinkite, kol išgaruos skystis.",
+      "Sudėkite į puodą su pjaustytomis bulvėmis, užpilkite vandeniu, įmeskite sultinio kubelį ir virkite, kol bulvės išvirs.",
+      "Įpilkite grietinėlės, pasūdykite ir pipiruokite.",
+      "Pabarstykite petražolėmis ir patiekite karštą."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "soy",
+      "celery"
+    ],
+    "kcal": 270,
+    "protein_g": 8
+  },
+  {
+    "id": "koldunai",
+    "name_lt": "Koldūnai",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 70,
+    "ingredients": [
+      {
+        "ingredient_id": "kvietiniai-miltai",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "kiaulienos-farsas",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "jautienos-farsas",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 6,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "grietine",
+        "qty": 120,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Iš miltų, kiaušinio, vandens ir druskos išminkykite tešlą ir palikite pailsėti.",
+      "Kiaulienos ir jautienos faršą išmaišykite su smulkiai pjaustytu svogūnu, druska ir pipirais.",
+      "Tešlą iškočiokite, sudėkite įdarą, suformuokite koldūnus ir gerai užspauskite kraštus.",
+      "Virkite pasūdytame vandenyje 7–8 minutes nuo iškilimo, apšlakstykite sviestu ir patiekite su grietine."
+    ],
+    "tags": [
+      "contains_pork",
+      "contains_beef"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 560,
+    "protein_g": 26
+  },
+  {
+    "id": "kopustu-sriuba",
+    "name_lt": "Kopūstų sriuba",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 55,
+    "ingredients": [
+      {
+        "ingredient_id": "kopustai",
+        "qty": 700,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiauliena",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pomidoru-pasta",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 20,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "lauro-lapai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 6,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "petrazoles",
+        "qty": 15,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Kiaulieną užvirinkite vandenyje, nupilkite pirmąsias putas ir pavirkite apie 20 minučių.",
+      "Sudėkite kopūstus ir bulves, virkite kol pradės minkštėti.",
+      "Aliejuje pakepinkite svogūną, morką ir pomidorų pastą, suberkite į sriubą su lauro lapu.",
+      "Pavirkite dar 15 minučių, paragaudami pasūdykite, pipiruokite ir pabarstykite petražolėmis."
+    ],
+    "tags": [
+      "contains_pork"
+    ],
+    "allergens": [],
+    "kcal": 340,
+    "protein_g": 18
+  },
+  {
+    "id": "makaronai-su-suriu",
+    "name_lt": "Makaronai su sūriu",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 20,
+    "ingredients": [
+      {
+        "ingredient_id": "makaronai",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "fermentinis-suris",
+        "qty": 160,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pienas",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Makaronus išvirkite pasūdytame vandenyje pagal pakuotės laiką, nupilkite palikdami šiek tiek vandens.",
+      "Į puodą įdėkite sviesto, pieną ir tarkuotą sūrį, maišykite ant silpnos ugnies, kol ištirps.",
+      "Sumaišykite su makaronais, pipiruokite ir tuoj pat patiekite."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "kcal": 520,
+    "protein_g": 20
+  },
+  {
+    "id": "raugintu-kopustu-sriuba",
+    "name_lt": "Raugintų kopūstų sriuba",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 60,
+    "ingredients": [
+      {
+        "ingredient_id": "rauginti-kopustai",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiauliena",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 20,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "lauro-lapai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "kmynai",
+        "qty": 4,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 4,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "grietine",
+        "qty": 80,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Kiaulieną užvirinkite, nugraibykite putas ir pavirkite 20 minučių.",
+      "Sudėkite raugintus kopūstus ir virkite, kol pradės minkštėti.",
+      "Įdėkite bulves, o atskirai apkepkite svogūną su morka.",
+      "Viską sujunkite, įberkite kmynų ir lauro lapą, pavirkite iki minkštumo ir patiekite su grietine."
+    ],
+    "tags": [
+      "contains_pork"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "kcal": 360,
+    "protein_g": 20
+  },
+  {
+    "id": "saltibarsciai",
+    "name_lt": "Šaltibarščiai",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 25,
+    "ingredients": [
+      {
+        "ingredient_id": "kefyras",
+        "qty": 1000,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "burokeliai",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "rauginti-agurkai",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 4,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "krapai",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunu-laiskai",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "agurkai",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 4,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Burokėlius išvirkite, atvėsinkite, nulupkite ir sutarkuokite. Kiaušinius ir bulves išvirkite atskirai.",
+      "Į dubenį sudėkite burokėlius, pjaustytus raugintus ir šviežius agurkus, krapus bei svogūnų laiškus.",
+      "Supilkite šaltą kefyrą, įberkite druskos ir gerai išmaišykite. Jei per tiršta, įpilkite šalto vandens.",
+      "Patiekite atšaldytus su virtų bulvių puselėmis ir kiaušinio skiltelėmis."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "milk",
+      "eggs"
+    ],
+    "kcal": 280,
+    "protein_g": 13
+  },
+  {
+    "id": "silke-su-bulvemis",
+    "name_lt": "Silkė su bulvėmis",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 30,
+    "ingredients": [
+      {
+        "ingredient_id": "silkiu-file",
+        "qty": 420,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 1000,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "actas",
+        "qty": 10,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "krapai",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Bulves išvirkite su lupenomis arba nuluptas, nuvarvinkite ir palaikykite šiltas.",
+      "Silkių filė supjaustykite gabalėliais, svogūną – plonais pusžiedžiais.",
+      "Svogūną apšlakstykite actu ir aliejumi, sumaišykite su silke ir krapais.",
+      "Patiekite prie karštų bulvių, pagal skonį pipiruokite."
+    ],
+    "tags": [
+      "contains_fish"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "kcal": 420,
+    "protein_g": 22
+  },
+  {
+    "id": "virtiniai-su-varskes",
+    "name_lt": "Virtiniai su varške",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 50,
+    "ingredients": [
+      {
+        "ingredient_id": "kvietiniai-miltai",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "varske",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cukrus",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "grietine",
+        "qty": 150,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Iš miltų, kiaušinių, vandens ir druskos išminkykite elastingą tešlą ir palikite pailsėti 15 minučių.",
+      "Varškę išmaišykite su cukrumi ir žiupsniu druskos.",
+      "Tešlą iškočiokite, išpjaukite skrituliukus, dėkite įdaro ir gerai užspauskite kraštus.",
+      "Virkite pasūdytame vandenyje 5–7 minutes nuo iškilimo, apšlakstykite sviestu ir patiekite su grietine."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 480,
+    "protein_g": 24
+  },
+  {
+    "id": "vistienos-sriuba",
+    "name_lt": "Vištienos sriuba",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 70,
+    "ingredients": [
+      {
+        "ingredient_id": "vistiena",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "salierai",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "lauro-lapai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 6,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "petrazoles",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sultinio-kubeliai",
+        "qty": 1,
+        "unit": "vnt"
+      }
+    ],
+    "steps_lt": [
+      "Vištieną užpilkite šaltu vandeniu, užvirinkite, nugraibykite putas ir pavirkite apie pusvalandį su lauro lapu.",
+      "Sudėkite stambiai pjaustytas morkas, svogūną ir salierą, įmeskite sultinio kubelį.",
+      "Po 15 minučių suberkite bulves ir virkite, kol visos daržovės ir mėsa suminkštės.",
+      "Mėsą galite nuimti nuo kaulų ir grąžinti į puodą. Pasūdykite, pipiruokite ir pabarstykite petražolėmis."
+    ],
+    "tags": [
+      "contains_poultry"
+    ],
+    "allergens": [
+      "gluten",
+      "soy",
+      "celery"
+    ],
+    "kcal": 320,
+    "protein_g": 28
+  },
+  {
+    "id": "zirniu-sriuba",
+    "name_lt": "Žirnių sriuba",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 90,
+    "ingredients": [
+      {
+        "ingredient_id": "zirniai",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sonine",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "salierai",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "lauro-lapai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 15,
+        "unit": "ml"
+      }
+    ],
+    "steps_lt": [
+      "Žirnius per naktį pamirkykite, nupilkite vandenį ir užvirinkite švariame vandenyje su lauro lapu.",
+      "Virkite apie valandą, kol žirniai pradės trešti.",
+      "Sudėkite bulves, salierą, o atskirai apkepkite šoninę su svogūnu ir morka.",
+      "Viską sujunkite, pavirkite dar 15–20 minučių ir pagal skonį pasūdykite."
+    ],
+    "tags": [
+      "contains_pork"
+    ],
+    "allergens": [
+      "celery"
+    ],
+    "kcal": 430,
+    "protein_g": 24
+  },
+  {
+    "id": "zuvies-sriuba",
+    "name_lt": "Žuvies sriuba",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 40,
+    "ingredients": [
+      {
+        "ingredient_id": "zuvies-file",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "salierai",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "lauro-lapai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "krapai",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "citrina",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 15,
+        "unit": "ml"
+      }
+    ],
+    "steps_lt": [
+      "Vandenyje su lauro lapu užvirinkite pjaustytas bulves, morkas, svogūną ir salierą.",
+      "Kai daržovės beveik išvirs, sudėkite žuvies filė gabalėlius ir virkite dar 8–10 minučių.",
+      "Atsargiai pasūdykite, pipiruokite, kad žuvis nesuirtų.",
+      "Pabarstykite krapais ir patiekite su citrinos skiltelėmis."
+    ],
+    "tags": [
+      "contains_fish"
+    ],
+    "allergens": [
+      "fish",
+      "celery"
+    ],
+    "kcal": 240,
+    "protein_g": 24
+  },
+  {
+    "id": "balandeliai",
+    "name_lt": "Balandėliai",
+    "meal": "dinner",
+    "servings": 4,
+    "prep_minutes": 90,
+    "ingredients": [
+      {
+        "ingredient_id": "kopustai",
+        "qty": 1200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiaulienos-farsas",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "ryziai",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pomidoru-sultys",
+        "qty": 500,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "grietine",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 20,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 7,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "lauro-lapai",
+        "qty": 2,
+        "unit": "vnt"
+      }
+    ],
+    "steps_lt": [
+      "Kopūsto galvą trumpai pavirkite, atskirkite lapus ir plonai nupjaukite storas gyslas.",
+      "Ryžius apvirkite, sumaišykite su faršu, smulkiu svogūnu, druska ir pipirais. Į lapus suvyniokite įdarą.",
+      "Sudėkite į puodą ant pakepintos morkos ir svogūno, užpilkite pomidorų sultimis, įdėkite lauro lapą.",
+      "Troškinkite po dangčiu apie 45 minutes. Patiekite su grietine."
+    ],
+    "tags": [
+      "contains_pork"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "kcal": 540,
+    "protein_g": 26
+  },
+  {
+    "id": "bulviniai-blynai",
+    "name_lt": "Bulviniai blynai",
+    "meal": "dinner",
+    "servings": 4,
+    "prep_minutes": 40,
+    "ingredients": [
+      {
+        "ingredient_id": "bulves",
+        "qty": 1200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "kvietiniai-miltai",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 60,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "grietine",
+        "qty": 150,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Bulves ir svogūną sutarkuokite, jei daug skysčio – dalį nupilkite.",
+      "Įmuškite kiaušinius, suberkite miltus, druską ir pipirus, greitai išmaišykite.",
+      "Šaukštu dėkite į įkaitintą aliejų ir kepkite iš abiejų pusių, kol taps rudi ir traškūs.",
+      "Nuvarvinkite ant servetėlės ir patiekite su grietine."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 480,
+    "protein_g": 11
+  },
+  {
+    "id": "cepelinai",
+    "name_lt": "Cepelinai",
+    "meal": "dinner",
+    "servings": 4,
+    "prep_minutes": 90,
+    "ingredients": [
+      {
+        "ingredient_id": "bulves",
+        "qty": 2000,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiaulienos-farsas",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kvietiniai-miltai",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulviu-krakmolas",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sonine",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "grietine",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 8,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Apie trečdalį bulvių išvirkite ir sutrinkite, likusias žalias sutarkuokite ir gerai išspauskite sultis.",
+      "Abi mases sumaišykite su miltais, krakmolu ir druska. Faršą išmaišykite su dalimi svogūno, druska ir pipirais.",
+      "Suformuokite pailgus cepelinus su įdaru ir virkite ramiai verdančiame pasūdytame vandenyje apie 25 minutes.",
+      "Šoninę ir likusį svogūną apkepkite, sumaišykite su grietine ir šiuo padažu apšlakstykite paduodamus cepelinus."
+    ],
+    "tags": [
+      "contains_pork"
+    ],
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "kcal": 720,
+    "protein_g": 28
+  },
+  {
+    "id": "darzoviu-trosinys",
+    "name_lt": "Daržovių troškinys",
+    "meal": "dinner",
+    "servings": 4,
+    "prep_minutes": 45,
+    "ingredients": [
+      {
+        "ingredient_id": "bulves",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "paprikos",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pievagrybiai",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "zalieji-zirneliai",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pomidorai",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 40,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 3,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "paprika",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "petrazoles",
+        "qty": 15,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Aliejuje pakepinkite svogūną, morką ir česnaką, tada sudėkite paprikas, grybus ir bulvių kubelius.",
+      "Įberkite paprikos, druskos ir pipirų, įpilkite truputį vandens ir troškinkite apie 15 minučių.",
+      "Sudėkite pomidorus ir žirnelius, troškinkite, kol visos daržovės bus minkštos, bet nesuirs.",
+      "Pabarstykite petražolėmis ir patiekite kaip pagrindinį valgį."
+    ],
+    "tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [],
+    "kcal": 260,
+    "protein_g": 8
+  },
+  {
+    "id": "grikiai-su-vistiena",
+    "name_lt": "Grikiai su vištiena",
+    "meal": "dinner",
+    "servings": 4,
+    "prep_minutes": 45,
+    "ingredients": [
+      {
+        "ingredient_id": "grikiai",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vistienos-krutineles",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "paprika",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "petrazoles",
+        "qty": 15,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Vištieną supjaustykite juostelėmis, apkepkite aliejuje su druska, pipirais ir paprika.",
+      "Sudėkite svogūną ir morką, pakepinkite, kol daržovės suminkštės.",
+      "Atskirtame puode išvirkite grikius pasūdytame vandenyje ir nuvarvinkite.",
+      "Sumaišykite kruopas su vištiena, palikite po dangčiu kelioms minutėms ir pabarstykite petražolėmis."
+    ],
+    "tags": [
+      "contains_poultry"
+    ],
+    "allergens": [],
+    "kcal": 480,
+    "protein_g": 36
+  },
+  {
+    "id": "jautienos-trosinys",
+    "name_lt": "Jautienos troškinys",
+    "meal": "dinner",
+    "servings": 4,
+    "prep_minutes": 90,
+    "ingredients": [
+      {
+        "ingredient_id": "jautiena",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "salierai",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pomidoru-pasta",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "lauro-lapai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 6,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "paprika",
+        "qty": 4,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 600,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Jautieną supjaustykite kubeliais ir stiprioje kaitroje apkepkite aliejuje iš visų pusių.",
+      "Sudėkite svogūną, morką ir salierą, įdėkite pomidorų pastą ir trumpai pakepinkite.",
+      "Užpilkite vandeniu, įdėkite lauro lapą ir prieskonius, troškinkite po dangčiu, kol mėsa pradės minkštėti.",
+      "Sudėkite bulves ir troškinkite dar 25–30 minučių, kol viskas bus minkšta."
+    ],
+    "tags": [
+      "contains_beef"
+    ],
+    "allergens": [
+      "celery"
+    ],
+    "kcal": 500,
+    "protein_g": 40
+  },
+  {
+    "id": "kepta-vistiena",
+    "name_lt": "Kepta vištiena",
+    "meal": "dinner",
+    "servings": 4,
+    "prep_minutes": 70,
+    "ingredients": [
+      {
+        "ingredient_id": "vistiena",
+        "qty": 1200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 4,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "paprika",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 7,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "majoranas",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 200,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Vištieną įtrinkite aliejumi, druska, pipirais, paprika, majoranu ir smulkintu česnaku, palikite pastovėti 15 minučių.",
+      "Sudėkite į skardą kartu su bulvių ir morkų gabalėliais.",
+      "Kepkite 200 °C orkaitėje apie 45–50 minučių, kartais apšlakstydami išsiskyrusiomis sultimis.",
+      "Patikrinkite, ar sultys prie kaulo skaidrios, ir patiekite su daržovėmis."
+    ],
+    "tags": [
+      "contains_poultry"
+    ],
+    "allergens": [],
+    "kcal": 520,
+    "protein_g": 42
+  },
+  {
+    "id": "kepta-zuvis",
+    "name_lt": "Kepta žuvis",
+    "meal": "dinner",
+    "servings": 4,
+    "prep_minutes": 35,
+    "ingredients": [
+      {
+        "ingredient_id": "zuvies-file",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kvietiniai-miltai",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 40,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "citrina",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "garstycios",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "krapai",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 800,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Filė nusausinkite, pabarstykite druska ir pipirais, apliekite dalimi citrinos sulčių, patepkite garstyčiomis.",
+      "Lengvai apvoliokite miltuose ir kepkite įkaitintame aliejuje iš abiejų pusių, kol apskrus.",
+      "Bulves išvirkite ar iškepkite atskirai.",
+      "Žuvį patiekite su krapais, likusia citrina ir bulvėmis."
+    ],
+    "tags": [
+      "contains_fish"
+    ],
+    "allergens": [
+      "gluten",
+      "fish",
+      "mustard"
+    ],
+    "kcal": 430,
+    "protein_g": 36
+  },
+  {
+    "id": "keptas-upetakis",
+    "name_lt": "Keptas upėtakis",
+    "meal": "dinner",
+    "servings": 4,
+    "prep_minutes": 40,
+    "ingredients": [
+      {
+        "ingredient_id": "upetakis",
+        "qty": 1000,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "citrina",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 25,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 3,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "krapai",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 800,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Upėtakį nuplaukite, nusausinkite, įtrinkite druska, pipirais, aliejumi ir smulkintu česnaku.",
+      "Į pilvo ertmę įdėkite krapų ir citrinos skiltelių.",
+      "Kepkite 200 °C orkaitėje apie 20–25 minutes, kol odelė apskrus, o mėsa lengvai atsiskiria nuo ašakų.",
+      "Patiekite su virtomis ar keptomis bulvėmis ir likusia citrina."
+    ],
+    "tags": [
+      "contains_fish"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "kcal": 450,
+    "protein_g": 40
+  },
+  {
+    "id": "kiaulienos-trosinys",
+    "name_lt": "Kiaulienos troškinys",
+    "meal": "dinner",
+    "servings": 4,
+    "prep_minutes": 70,
+    "ingredients": [
+      {
+        "ingredient_id": "kiauliena",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "paprikos",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pomidoru-pasta",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "lauro-lapai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 6,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "paprika",
+        "qty": 4,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Kiaulieną supjaustykite kubeliais ir apkepkite aliejuje, kol apskrus.",
+      "Sudėkite svogūną, morką ir papriką, pakepinkite kartu, įdėkite pomidorų pastą.",
+      "Užpilkite trupučiu vandens, įdėkite lauro lapą, papriką, druską ir troškinkite po dangčiu apie 30 minučių.",
+      "Sudėkite bulves ir troškinkite, kol visos daržovės ir mėsa suminkštės."
+    ],
+    "tags": [
+      "contains_pork"
+    ],
+    "allergens": [],
+    "kcal": 550,
+    "protein_g": 36
+  },
+  {
+    "id": "kotletai",
+    "name_lt": "Kiaulienos kotletai",
+    "meal": "dinner",
+    "servings": 4,
+    "prep_minutes": 45,
+    "ingredients": [
+      {
+        "ingredient_id": "kiaulienos-farsas",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "dziuveseliai",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 6,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 40,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "garstycios",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 800,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Faršą sumaišykite su smulkiu svogūnu, trintu česnaku, kiaušiniu, dalimi džiūvėsėlių, druska, pipirais ir garstyčiomis.",
+      "Suformuokite kotletus, apvoliokite likusiuose džiūvėsėliuose.",
+      "Kepkite aliejuje vidutinėje kaitroje iš abiejų pusių, kol gerai iškeps vidus.",
+      "Patiekite su virtomis ar keptomis bulvėmis."
+    ],
+    "tags": [
+      "contains_pork"
+    ],
+    "allergens": [
+      "gluten",
+      "eggs",
+      "mustard"
+    ],
+    "kcal": 620,
+    "protein_g": 32
+  },
+  {
+    "id": "kugelis",
+    "name_lt": "Kugelis",
+    "meal": "dinner",
+    "servings": 4,
+    "prep_minutes": 90,
+    "ingredients": [
+      {
+        "ingredient_id": "bulves",
+        "qty": 2000,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sonine",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 3,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "pienas",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 8,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kmynai",
+        "qty": 4,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 15,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "grietine",
+        "qty": 150,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Šoninę ir svogūną smulkiai supjaustykite ir pakepinkite, kol apskrus.",
+      "Bulves sutarkuokite, greitai sumaišykite su kiaušiniais, pienu, druska, pipirais, kmynais ir dalimi spirgučių.",
+      "Masę sudėkite į riebalais pateptą skardą, viršų apibarstykite likusiais spirgučiais.",
+      "Kepkite 180–190 °C orkaitėje apie valandą, kol plutelė gerai apskrus. Patiekite su grietine."
+    ],
+    "tags": [
+      "contains_pork"
+    ],
+    "allergens": [
+      "milk",
+      "eggs"
+    ],
+    "kcal": 680,
+    "protein_g": 20
+  },
+  {
+    "id": "makaronai-su-farsu",
+    "name_lt": "Makaronai su faršu",
+    "meal": "dinner",
+    "servings": 4,
+    "prep_minutes": 35,
+    "ingredients": [
+      {
+        "ingredient_id": "makaronai",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiaulienos-farsas",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "pomidoru-pasta",
+        "qty": 70,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 20,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 6,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "petrazoles",
+        "qty": 10,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Makaronus išvirkite pasūdytame vandenyje ir nuvarvinkite.",
+      "Aliejuje pakepinkite faršą, kol pakeis spalvą, tada sudėkite svogūną, morką ir česnaką.",
+      "Įdėkite pomidorų pastą, įpilkite truputį vandens ir troškinkite 10 minučių, pasūdykite ir pipiruokite.",
+      "Sumaišykite su makaronais arba dėkite padažą ant viršaus, pabarstykite petražolėmis."
+    ],
+    "tags": [
+      "contains_pork"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "kcal": 610,
+    "protein_g": 28
+  },
+  {
+    "id": "plovas",
+    "name_lt": "Plovas",
+    "meal": "dinner",
+    "servings": 4,
+    "prep_minutes": 55,
+    "ingredients": [
+      {
+        "ingredient_id": "ryziai",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vistiena",
+        "qty": 700,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 4,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 40,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 6,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "paprika",
+        "qty": 4,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kmynai",
+        "qty": 3,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Vištieną apkepkite aliejuje, sudėkite svogūną ir šiaudeliais pjaustytas morkas, pakepinkite kartu.",
+      "Pabarstykite prieskoniais, sudėkite nuplautus ryžius ir išlyginkite paviršių.",
+      "Užpilkite karštu vandeniu taip, kad apsemtų apie pirštą virš ryžių, įspauskite česnako skilteles.",
+      "Troškinkite po dangčiu ant silpnos ugnies apie 20–25 minutes, kol ryžiai iškeps. Prieš patiekiant išmaišykite."
+    ],
+    "tags": [
+      "contains_poultry"
+    ],
+    "allergens": [],
+    "kcal": 580,
+    "protein_g": 32
+  },
+  {
+    "id": "troskinti-kopustai-su-kiauliena",
+    "name_lt": "Troškinti kopūstai su kiauliena",
+    "meal": "dinner",
+    "servings": 4,
+    "prep_minutes": 70,
+    "ingredients": [
+      {
+        "ingredient_id": "kopustai",
+        "qty": 1000,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiauliena",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pomidoru-pasta",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 25,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "lauro-lapai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "kmynai",
+        "qty": 4,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 6,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Kiaulieną supjaustykite ir apkepkite aliejuje, tada sudėkite svogūną ir morką.",
+      "Suberkite smulkiai pjaustytus kopūstus, įdėkite pomidorų pastą, kmynus ir lauro lapą.",
+      "Įpilkite truputį vandens, pasūdykite ir troškinkite po dangčiu 35–40 minučių, kol kopūstai suminkštės.",
+      "Pipiruokite ir, jei reikia, dar šiek tiek pasūdykite prieš patiekiant."
+    ],
+    "tags": [
+      "contains_pork"
+    ],
+    "allergens": [],
+    "kcal": 430,
+    "protein_g": 26
+  },
+  {
+    "id": "vedarai",
+    "name_lt": "Vėdarai",
+    "meal": "dinner",
+    "servings": 4,
+    "prep_minutes": 110,
+    "ingredients": [
+      {
+        "ingredient_id": "bulves",
+        "qty": 1500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "perliniu-kruopos",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sonine",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiauliu-zarnos",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 8,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "majoranas",
+        "qty": 4,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 10,
+        "unit": "ml"
+      }
+    ],
+    "steps_lt": [
+      "Žarneles gerai išplaukite ir palaikykite pasūdytame vandenyje. Perlines kruopas apvirkite.",
+      "Bulves sutarkuokite, sumaišykite su smulkia šonine, svogūnu, kruopomis, druska, pipirais ir majoranu.",
+      "Užpildykite žarneles ne per stangriai, užriškite galus ir keliose vietose pradurkite.",
+      "Pirma pavirkite ramiai verdančiame vandenyje apie 40 minučių, tada apkepkite orkaitėje ar keptuvėje, kol gražiai paruduos."
+    ],
+    "tags": [
+      "contains_pork"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "kcal": 700,
+    "protein_g": 18
+  },
+  {
+    "id": "vistienos-kukuliai",
+    "name_lt": "Vištienos kukuliai",
+    "meal": "dinner",
+    "servings": 4,
+    "prep_minutes": 45,
+    "ingredients": [
+      {
+        "ingredient_id": "vistienos-farsas",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "dziuveseliai",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "grietine",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "ryziai",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "petrazoles",
+        "qty": 10,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Faršą išmaišykite su svogūnu, česnaku, kiaušiniu, džiūvėsėliais, druska ir pipirais, suformuokite kukulius.",
+      "Apkepkite aliejuje iš visų pusių, tada įpilkite truputį vandens ir troškinkite po dangčiu 10 minučių.",
+      "Įpilkite grietinę ir dar kelias minutes pašildykite, kad susidarytų padažas.",
+      "Patiekite su virtais ryžiais, pabarstę petražolėmis."
+    ],
+    "tags": [
+      "contains_poultry"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 540,
+    "protein_g": 34
+  },
+  {
+    "id": "zirniu-kose-su-spirguciais",
+    "name_lt": "Žirnių košė su spirgučiais",
+    "meal": "dinner",
+    "servings": 4,
+    "prep_minutes": 80,
+    "ingredients": [
+      {
+        "ingredient_id": "zirniai",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sonine",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 10,
+        "unit": "ml"
+      }
+    ],
+    "steps_lt": [
+      "Žirnius per naktį pamirkykite, nupilkite vandenį ir virkite, kol visai treš ir taps koše.",
+      "Išmaišykite, pasūdykite ir, jei per tiršta, įpilkite truputį virimo vandens.",
+      "Šoninę ir svogūną pakepinkite iki traškių spirgučių.",
+      "Košę dėkite į lėkštes ir gausiai užberkite spirgučiais."
+    ],
+    "tags": [
+      "contains_pork"
+    ],
+    "allergens": [],
+    "kcal": 520,
+    "protein_g": 28
+  }
+]

@@ -1,0 +1,1054 @@
+[
+ {
+  "id": "kiausiniai",
+  "name": "Kiaušiniai",
+  "unit": "vnt",
+  "packSize": 10,
+  "prices": {
+   "maxima": 2.78,
+   "lidl": 2.65,
+   "iki": 2.79,
+   "rimi": 2.83,
+   "norfa": 2.71
+  },
+  "allergens": [
+   "egg"
+  ],
+  "meat": null,
+  "kcal": 72,
+  "protein": 6.3,
+  "nutritionPer": "1 vnt",
+  "category": "pieno"
+ },
+ {
+  "id": "pienas",
+  "name": "Pienas 2,5 %",
+  "unit": "ml",
+  "packSize": 1000,
+  "prices": {
+   "maxima": 1.22,
+   "lidl": 1.12,
+   "iki": 1.22,
+   "rimi": 1.29,
+   "norfa": 1.18
+  },
+  "allergens": [
+   "milk"
+  ],
+  "meat": null,
+  "kcal": 52,
+  "protein": 3.2,
+  "nutritionPer": "100",
+  "category": "pieno"
+ },
+ {
+  "id": "sviestas",
+  "name": "Sviestas",
+  "unit": "g",
+  "packSize": 200,
+  "prices": {
+   "maxima": 2.81,
+   "lidl": 2.38,
+   "iki": 2.66,
+   "rimi": 2.66,
+   "norfa": 2.64
+  },
+  "allergens": [
+   "milk"
+  ],
+  "meat": null,
+  "kcal": 740,
+  "protein": 0.6,
+  "nutritionPer": "100",
+  "category": "pieno"
+ },
+ {
+  "id": "varske",
+  "name": "Varškė 9 %",
+  "unit": "g",
+  "packSize": 500,
+  "prices": {
+   "maxima": 3.31,
+   "lidl": 2.96,
+   "iki": 3.39,
+   "rimi": 3.28,
+   "norfa": 3.17
+  },
+  "allergens": [
+   "milk"
+  ],
+  "meat": null,
+  "kcal": 160,
+  "protein": 17,
+  "nutritionPer": "100",
+  "category": "pieno"
+ },
+ {
+  "id": "grietine",
+  "name": "Grietinė 20 %",
+  "unit": "g",
+  "packSize": 400,
+  "prices": {
+   "maxima": 1.62,
+   "lidl": 1.6,
+   "iki": 1.75,
+   "rimi": 1.82,
+   "norfa": 1.53
+  },
+  "allergens": [
+   "milk"
+  ],
+  "meat": null,
+  "kcal": 205,
+  "protein": 2.6,
+  "nutritionPer": "100",
+  "category": "pieno"
+ },
+ {
+  "id": "suris",
+  "name": "Fermentinis sūris",
+  "unit": "g",
+  "packSize": 250,
+  "prices": {
+   "maxima": 3.32,
+   "lidl": 3.2,
+   "iki": 3.5,
+   "rimi": 3.53,
+   "norfa": 3.2
+  },
+  "allergens": [
+   "milk"
+  ],
+  "meat": null,
+  "kcal": 350,
+  "protein": 25,
+  "nutritionPer": "100",
+  "category": "pieno"
+ },
+ {
+  "id": "jogurtas",
+  "name": "Natūralus jogurtas",
+  "unit": "g",
+  "packSize": 400,
+  "prices": {
+   "maxima": 1.54,
+   "lidl": 1.38,
+   "iki": 1.59,
+   "rimi": 1.55,
+   "norfa": 1.45
+  },
+  "allergens": [
+   "milk"
+  ],
+  "meat": null,
+  "kcal": 65,
+  "protein": 4,
+  "nutritionPer": "100",
+  "category": "pieno"
+ },
+ {
+  "id": "kefyras",
+  "name": "Kefyras",
+  "unit": "ml",
+  "packSize": 1000,
+  "prices": {
+   "maxima": 1.35,
+   "lidl": 1.22,
+   "iki": 1.3,
+   "rimi": 1.4,
+   "norfa": 1.24
+  },
+  "allergens": [
+   "milk"
+  ],
+  "meat": null,
+  "kcal": 50,
+  "protein": 3,
+  "nutritionPer": "100",
+  "category": "pieno"
+ },
+ {
+  "id": "avizos",
+  "name": "Avižiniai dribsniai",
+  "unit": "g",
+  "packSize": 500,
+  "prices": {
+   "maxima": 0.94,
+   "lidl": 0.96,
+   "iki": 1.03,
+   "rimi": 1.0,
+   "norfa": 0.98
+  },
+  "allergens": [
+   "gluten"
+  ],
+  "meat": null,
+  "kcal": 370,
+  "protein": 13,
+  "nutritionPer": "100",
+  "category": "kruopos"
+ },
+ {
+  "id": "grikiai",
+  "name": "Grikiai",
+  "unit": "g",
+  "packSize": 1000,
+  "prices": {
+   "maxima": 2.33,
+   "lidl": 2.05,
+   "iki": 2.4,
+   "rimi": 2.38,
+   "norfa": 2.07
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 340,
+  "protein": 12,
+  "nutritionPer": "100",
+  "category": "kruopos"
+ },
+ {
+  "id": "ryziai",
+  "name": "Ryžiai",
+  "unit": "g",
+  "packSize": 1000,
+  "prices": {
+   "maxima": 1.8,
+   "lidl": 1.59,
+   "iki": 1.78,
+   "rimi": 1.8,
+   "norfa": 1.72
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 350,
+  "protein": 7,
+  "nutritionPer": "100",
+  "category": "kruopos"
+ },
+ {
+  "id": "makaronai",
+  "name": "Makaronai",
+  "unit": "g",
+  "packSize": 500,
+  "prices": {
+   "maxima": 1.04,
+   "lidl": 0.94,
+   "iki": 1.05,
+   "rimi": 1.03,
+   "norfa": 0.96
+  },
+  "allergens": [
+   "gluten"
+  ],
+  "meat": null,
+  "kcal": 355,
+  "protein": 12,
+  "nutritionPer": "100",
+  "category": "kruopos"
+ },
+ {
+  "id": "miltai",
+  "name": "Kvietiniai miltai",
+  "unit": "g",
+  "packSize": 1000,
+  "prices": {
+   "maxima": 0.88,
+   "lidl": 0.86,
+   "iki": 0.9,
+   "rimi": 0.9,
+   "norfa": 0.83
+  },
+  "allergens": [
+   "gluten"
+  ],
+  "meat": null,
+  "kcal": 340,
+  "protein": 10,
+  "nutritionPer": "100",
+  "category": "kruopos"
+ },
+ {
+  "id": "duona",
+  "name": "Ruginė duona",
+  "unit": "g",
+  "packSize": 800,
+  "prices": {
+   "maxima": 1.72,
+   "lidl": 1.63,
+   "iki": 1.66,
+   "rimi": 1.84,
+   "norfa": 1.61
+  },
+  "allergens": [
+   "gluten"
+  ],
+  "meat": null,
+  "kcal": 230,
+  "protein": 6,
+  "nutritionPer": "100",
+  "category": "kruopos"
+ },
+ {
+  "id": "tortilijos",
+  "name": "Kvietinės tortilijos",
+  "unit": "g",
+  "packSize": 320,
+  "prices": {
+   "maxima": 1.75,
+   "lidl": 1.62,
+   "iki": 1.8,
+   "rimi": 1.77,
+   "norfa": 1.55
+  },
+  "allergens": [
+   "gluten"
+  ],
+  "meat": null,
+  "kcal": 300,
+  "protein": 8,
+  "nutritionPer": "100",
+  "category": "kruopos"
+ },
+ {
+  "id": "bulves",
+  "name": "Bulvės",
+  "unit": "g",
+  "packSize": 2000,
+  "prices": {
+   "maxima": 1.75,
+   "lidl": 1.61,
+   "iki": 1.81,
+   "rimi": 1.8,
+   "norfa": 1.73
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 77,
+  "protein": 2,
+  "nutritionPer": "100",
+  "category": "darzoves"
+ },
+ {
+  "id": "morkos",
+  "name": "Morkos",
+  "unit": "g",
+  "packSize": 1000,
+  "prices": {
+   "maxima": 0.8,
+   "lidl": 0.71,
+   "iki": 0.83,
+   "rimi": 0.84,
+   "norfa": 0.76
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 41,
+  "protein": 1,
+  "nutritionPer": "100",
+  "category": "darzoves"
+ },
+ {
+  "id": "svogunai",
+  "name": "Svogūnai",
+  "unit": "g",
+  "packSize": 1000,
+  "prices": {
+   "maxima": 0.92,
+   "lidl": 0.83,
+   "iki": 0.95,
+   "rimi": 0.94,
+   "norfa": 0.84
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 40,
+  "protein": 1.1,
+  "nutritionPer": "100",
+  "category": "darzoves"
+ },
+ {
+  "id": "cesnakai",
+  "name": "Česnakai",
+  "unit": "g",
+  "packSize": 100,
+  "prices": {
+   "maxima": 0.68,
+   "lidl": 0.63,
+   "iki": 0.74,
+   "rimi": 0.7,
+   "norfa": 0.63
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 150,
+  "protein": 6,
+  "nutritionPer": "100",
+  "category": "darzoves"
+ },
+ {
+  "id": "kopustai",
+  "name": "Baltagūžiai kopūstai",
+  "unit": "g",
+  "packSize": 1000,
+  "prices": {
+   "maxima": 0.7,
+   "lidl": 0.67,
+   "iki": 0.72,
+   "rimi": 0.7,
+   "norfa": 0.63
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 25,
+  "protein": 1.3,
+  "nutritionPer": "100",
+  "category": "darzoves"
+ },
+ {
+  "id": "burokeliai",
+  "name": "Burokėliai",
+  "unit": "g",
+  "packSize": 1000,
+  "prices": {
+   "maxima": 0.78,
+   "lidl": 0.77,
+   "iki": 0.77,
+   "rimi": 0.84,
+   "norfa": 0.75
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 43,
+  "protein": 1.6,
+  "nutritionPer": "100",
+  "category": "darzoves"
+ },
+ {
+  "id": "agurkai",
+  "name": "Agurkai",
+  "unit": "g",
+  "packSize": 500,
+  "prices": {
+   "maxima": 1.45,
+   "lidl": 1.36,
+   "iki": 1.51,
+   "rimi": 1.5,
+   "norfa": 1.4
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 15,
+  "protein": 0.7,
+  "nutritionPer": "100",
+  "category": "darzoves"
+ },
+ {
+  "id": "pomidorai",
+  "name": "Pomidorai",
+  "unit": "g",
+  "packSize": 500,
+  "prices": {
+   "maxima": 1.96,
+   "lidl": 1.82,
+   "iki": 2.11,
+   "rimi": 2.17,
+   "norfa": 1.81
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 18,
+  "protein": 0.9,
+  "nutritionPer": "100",
+  "category": "darzoves"
+ },
+ {
+  "id": "paprikos",
+  "name": "Paprikos",
+  "unit": "g",
+  "packSize": 500,
+  "prices": {
+   "maxima": 2.37,
+   "lidl": 2.31,
+   "iki": 2.66,
+   "rimi": 2.54,
+   "norfa": 2.48
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 30,
+  "protein": 1,
+  "nutritionPer": "100",
+  "category": "darzoves"
+ },
+ {
+  "id": "cukinijos",
+  "name": "Cukinijos",
+  "unit": "g",
+  "packSize": 1000,
+  "prices": {
+   "maxima": 1.96,
+   "lidl": 1.81,
+   "iki": 1.93,
+   "rimi": 2.05,
+   "norfa": 1.83
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 17,
+  "protein": 1.2,
+  "nutritionPer": "100",
+  "category": "darzoves"
+ },
+ {
+  "id": "grybai",
+  "name": "Pievagrybiai",
+  "unit": "g",
+  "packSize": 500,
+  "prices": {
+   "maxima": 1.92,
+   "lidl": 1.91,
+   "iki": 2.05,
+   "rimi": 2.1,
+   "norfa": 1.96
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 22,
+  "protein": 3,
+  "nutritionPer": "100",
+  "category": "darzoves"
+ },
+ {
+  "id": "krapai",
+  "name": "Krapai",
+  "unit": "g",
+  "packSize": 30,
+  "prices": {
+   "maxima": 0.75,
+   "lidl": 0.7,
+   "iki": 0.83,
+   "rimi": 0.84,
+   "norfa": 0.74
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 40,
+  "protein": 3,
+  "nutritionPer": "100",
+  "category": "darzoves"
+ },
+ {
+  "id": "obuoliai",
+  "name": "Obuoliai",
+  "unit": "g",
+  "packSize": 1000,
+  "prices": {
+   "maxima": 1.3,
+   "lidl": 1.19,
+   "iki": 1.37,
+   "rimi": 1.4,
+   "norfa": 1.18
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 52,
+  "protein": 0.3,
+  "nutritionPer": "100",
+  "category": "darzoves"
+ },
+ {
+  "id": "bananai",
+  "name": "Bananai",
+  "unit": "g",
+  "packSize": 1000,
+  "prices": {
+   "maxima": 1.44,
+   "lidl": 1.31,
+   "iki": 1.39,
+   "rimi": 1.41,
+   "norfa": 1.26
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 89,
+  "protein": 1.1,
+  "nutritionPer": "100",
+  "category": "darzoves"
+ },
+ {
+  "id": "uogos",
+  "name": "Šaldytos uogos",
+  "unit": "g",
+  "packSize": 400,
+  "prices": {
+   "maxima": 2.49,
+   "lidl": 2.4,
+   "iki": 2.49,
+   "rimi": 2.59,
+   "norfa": 2.32
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 50,
+  "protein": 0.7,
+  "nutritionPer": "100",
+  "category": "saldyti"
+ },
+ {
+  "id": "darzoviu_misinys",
+  "name": "Šaldytų daržovių mišinys",
+  "unit": "g",
+  "packSize": 400,
+  "prices": {
+   "maxima": 1.32,
+   "lidl": 1.2,
+   "iki": 1.35,
+   "rimi": 1.29,
+   "norfa": 1.23
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 40,
+  "protein": 2,
+  "nutritionPer": "100",
+  "category": "saldyti"
+ },
+ {
+  "id": "spinatai",
+  "name": "Šaldyti špinatai",
+  "unit": "g",
+  "packSize": 450,
+  "prices": {
+   "maxima": 1.45,
+   "lidl": 1.39,
+   "iki": 1.52,
+   "rimi": 1.48,
+   "norfa": 1.45
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 25,
+  "protein": 3,
+  "nutritionPer": "100",
+  "category": "saldyti"
+ },
+ {
+  "id": "vistienos_file",
+  "name": "Vištienos krūtinėlės filė",
+  "unit": "g",
+  "packSize": 1000,
+  "prices": {
+   "maxima": 7.08,
+   "lidl": 6.49,
+   "iki": 7.21,
+   "rimi": 7.06,
+   "norfa": 6.36
+  },
+  "allergens": [],
+  "meat": "chicken",
+  "kcal": 110,
+  "protein": 23,
+  "nutritionPer": "100",
+  "category": "mesa"
+ },
+ {
+  "id": "vistienos_slauneles",
+  "name": "Vištienos šlaunelės",
+  "unit": "g",
+  "packSize": 1000,
+  "prices": {
+   "maxima": 4.29,
+   "lidl": 4.26,
+   "iki": 4.64,
+   "rimi": 4.57,
+   "norfa": 4.16
+  },
+  "allergens": [],
+  "meat": "chicken",
+  "kcal": 180,
+  "protein": 18,
+  "nutritionPer": "100",
+  "category": "mesa"
+ },
+ {
+  "id": "kiauliena",
+  "name": "Kiaulienos sprandinė",
+  "unit": "g",
+  "packSize": 1000,
+  "prices": {
+   "maxima": 6.44,
+   "lidl": 5.88,
+   "iki": 6.9,
+   "rimi": 6.47,
+   "norfa": 6.25
+  },
+  "allergens": [],
+  "meat": "pork",
+  "kcal": 250,
+  "protein": 17,
+  "nutritionPer": "100",
+  "category": "mesa"
+ },
+ {
+  "id": "malta_mesa",
+  "name": "Malta kiauliena ir jautiena",
+  "unit": "g",
+  "packSize": 500,
+  "prices": {
+   "maxima": 3.4,
+   "lidl": 3.28,
+   "iki": 3.68,
+   "rimi": 3.77,
+   "norfa": 3.18
+  },
+  "allergens": [],
+  "meat": "pork",
+  "kcal": 230,
+  "protein": 17,
+  "nutritionPer": "100",
+  "category": "mesa"
+ },
+ {
+  "id": "jautiena",
+  "name": "Jautiena troškinimui",
+  "unit": "g",
+  "packSize": 500,
+  "prices": {
+   "maxima": 6.79,
+   "lidl": 6.36,
+   "iki": 6.82,
+   "rimi": 7.02,
+   "norfa": 6.9
+  },
+  "allergens": [],
+  "meat": "beef",
+  "kcal": 200,
+  "protein": 20,
+  "nutritionPer": "100",
+  "category": "mesa"
+ },
+ {
+  "id": "desreles",
+  "name": "Dešrelės",
+  "unit": "g",
+  "packSize": 400,
+  "prices": {
+   "maxima": 2.47,
+   "lidl": 2.3,
+   "iki": 2.45,
+   "rimi": 2.72,
+   "norfa": 2.48
+  },
+  "allergens": [],
+  "meat": "pork",
+  "kcal": 270,
+  "protein": 11,
+  "nutritionPer": "100",
+  "category": "mesa"
+ },
+ {
+  "id": "lasisa",
+  "name": "Lašišos filė",
+  "unit": "g",
+  "packSize": 300,
+  "prices": {
+   "maxima": 6.75,
+   "lidl": 6.25,
+   "iki": 6.77,
+   "rimi": 7.02,
+   "norfa": 6.47
+  },
+  "allergens": [
+   "fish"
+  ],
+  "meat": "fish",
+  "kcal": 200,
+  "protein": 20,
+  "nutritionPer": "100",
+  "category": "mesa"
+ },
+ {
+  "id": "silke",
+  "name": "Silkės filė",
+  "unit": "g",
+  "packSize": 500,
+  "prices": {
+   "maxima": 3.01,
+   "lidl": 2.9,
+   "iki": 3.13,
+   "rimi": 3.17,
+   "norfa": 2.76
+  },
+  "allergens": [
+   "fish"
+  ],
+  "meat": "fish",
+  "kcal": 200,
+  "protein": 17,
+  "nutritionPer": "100",
+  "category": "mesa"
+ },
+ {
+  "id": "menke",
+  "name": "Šaldyta menkės filė",
+  "unit": "g",
+  "packSize": 500,
+  "prices": {
+   "maxima": 4.6,
+   "lidl": 4.05,
+   "iki": 4.42,
+   "rimi": 4.75,
+   "norfa": 4.08
+  },
+  "allergens": [
+   "fish"
+  ],
+  "meat": "fish",
+  "kcal": 80,
+  "protein": 18,
+  "nutritionPer": "100",
+  "category": "mesa"
+ },
+ {
+  "id": "krevetes",
+  "name": "Šaldytos krevetės",
+  "unit": "g",
+  "packSize": 250,
+  "prices": {
+   "maxima": 5.14,
+   "lidl": 4.42,
+   "iki": 5.23,
+   "rimi": 5.32,
+   "norfa": 4.63
+  },
+  "allergens": [
+   "shellfish"
+  ],
+  "meat": "shellfish",
+  "kcal": 80,
+  "protein": 18,
+  "nutritionPer": "100",
+  "category": "mesa"
+ },
+ {
+  "id": "lesiai",
+  "name": "Raudonieji lęšiai",
+  "unit": "g",
+  "packSize": 500,
+  "prices": {
+   "maxima": 1.94,
+   "lidl": 1.89,
+   "iki": 2.02,
+   "rimi": 2.03,
+   "norfa": 1.85
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 340,
+  "protein": 24,
+  "nutritionPer": "100",
+  "category": "kruopos"
+ },
+ {
+  "id": "avinzirniai",
+  "name": "Konservuoti avinžirniai",
+  "unit": "g",
+  "packSize": 400,
+  "prices": {
+   "maxima": 1.01,
+   "lidl": 0.88,
+   "iki": 0.97,
+   "rimi": 1.04,
+   "norfa": 0.94
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 120,
+  "protein": 7,
+  "nutritionPer": "100",
+  "category": "konservai"
+ },
+ {
+  "id": "pupeles",
+  "name": "Konservuotos pupelės",
+  "unit": "g",
+  "packSize": 400,
+  "prices": {
+   "maxima": 0.88,
+   "lidl": 0.81,
+   "iki": 0.91,
+   "rimi": 0.89,
+   "norfa": 0.86
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 100,
+  "protein": 7,
+  "nutritionPer": "100",
+  "category": "konservai"
+ },
+ {
+  "id": "pomidoru_padazas",
+  "name": "Pomidorų padažas",
+  "unit": "g",
+  "packSize": 500,
+  "prices": {
+   "maxima": 1.34,
+   "lidl": 1.21,
+   "iki": 1.29,
+   "rimi": 1.36,
+   "norfa": 1.23
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 30,
+  "protein": 1.5,
+  "nutritionPer": "100",
+  "category": "konservai"
+ },
+ {
+  "id": "tofu",
+  "name": "Tofu",
+  "unit": "g",
+  "packSize": 400,
+  "prices": {
+   "maxima": 2.37,
+   "lidl": 2.31,
+   "iki": 2.55,
+   "rimi": 2.6,
+   "norfa": 2.36
+  },
+  "allergens": [
+   "soy"
+  ],
+  "meat": null,
+  "kcal": 120,
+  "protein": 12,
+  "nutritionPer": "100",
+  "category": "kita"
+ },
+ {
+  "id": "aliejus",
+  "name": "Saulėgrąžų aliejus",
+  "unit": "ml",
+  "packSize": 1000,
+  "prices": {
+   "maxima": 2.44,
+   "lidl": 2.25,
+   "iki": 2.64,
+   "rimi": 2.52,
+   "norfa": 2.41
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 900,
+  "protein": 0,
+  "nutritionPer": "100",
+  "category": "kita"
+ },
+ {
+  "id": "medus",
+  "name": "Medus",
+  "unit": "g",
+  "packSize": 400,
+  "prices": {
+   "maxima": 4.46,
+   "lidl": 3.97,
+   "iki": 4.37,
+   "rimi": 4.55,
+   "norfa": 4.36
+  },
+  "allergens": [],
+  "meat": null,
+  "kcal": 304,
+  "protein": 0.3,
+  "nutritionPer": "100",
+  "category": "kita"
+ },
+ {
+  "id": "riesutai",
+  "name": "Graikiniai riešutai",
+  "unit": "g",
+  "packSize": 200,
+  "prices": {
+   "maxima": 2.98,
+   "lidl": 2.65,
+   "iki": 3.0,
+   "rimi": 2.99,
+   "norfa": 2.79
+  },
+  "allergens": [
+   "nuts"
+  ],
+  "meat": null,
+  "kcal": 650,
+  "protein": 15,
+  "nutritionPer": "100",
+  "category": "kita"
+ },
+ {
+  "id": "zr_sviestas",
+  "name": "Žemės riešutų sviestas",
+  "unit": "g",
+  "packSize": 340,
+  "prices": {
+   "maxima": 3.06,
+   "lidl": 2.82,
+   "iki": 2.92,
+   "rimi": 2.96,
+   "norfa": 2.73
+  },
+  "allergens": [
+   "nuts"
+  ],
+  "meat": null,
+  "kcal": 590,
+  "protein": 25,
+  "nutritionPer": "100",
+  "category": "kita"
+ },
+ {
+  "id": "sezamas",
+  "name": "Sezamo sėklos",
+  "unit": "g",
+  "packSize": 100,
+  "prices": {
+   "maxima": 0.98,
+   "lidl": 0.9,
+   "iki": 1.02,
+   "rimi": 1.03,
+   "norfa": 0.89
+  },
+  "allergens": [
+   "sesame"
+  ],
+  "meat": null,
+  "kcal": 570,
+  "protein": 18,
+  "nutritionPer": "100",
+  "category": "kita"
+ },
+ {
+  "id": "soju_padazas",
+  "name": "Sojų padažas",
+  "unit": "ml",
+  "packSize": 150,
+  "prices": {
+   "maxima": 1.48,
+   "lidl": 1.39,
+   "iki": 1.55,
+   "rimi": 1.56,
+   "norfa": 1.43
+  },
+  "allergens": [
+   "soy",
+   "gluten"
+  ],
+  "meat": null,
+  "kcal": 60,
+  "protein": 6,
+  "nutritionPer": "100",
+  "category": "kita"
+ }
+]

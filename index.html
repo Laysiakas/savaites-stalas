@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4e9d5">
+<meta name="description" content="Savaitės valgiaraštis ir pirkinių sąrašas visai šeimai">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Savaitės stalas">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>Savaitės stalas</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon-180.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar" id="topbar"><div class="topbar-in"><button class="back" id="back" aria-label="Atgal" hidden>‹</button><img id="logo" class="logo" src="icons/logo.png" alt="Savaitės stalas" width="172" height="40"><h1 id="title" hidden>Savaitės stalas</h1></div></header>
+<main id="app" class="app"><div class="loading">Kraunama…</div></main>
+<nav class="tabs" id="tabs">
+ <a href="#/planas" data-tab="planas"><span class="ti">📅</span><span>Planas</span></a>
+ <a href="#/pirkiniai" data-tab="pirkiniai"><span class="ti">🛒</span><span>Pirkiniai</span></a>
+ <a href="#/receptai" data-tab="receptai"><span class="ti">📖</span><span>Receptai</span></a>
+ <a href="#/seima" data-tab="seima"><span class="ti">👨‍👩‍👧</span><span>Šeima</span></a>
+</nav>
+<div id="sheet-root"></div>
+<div id="toast" class="toast" role="status"></div>
+<noscript>Kad programėlė veiktų, naršyklėje įjunkite scenarijų vykdymą.</noscript>
+<script src="app.js"></script>
+</body>
+</html>
