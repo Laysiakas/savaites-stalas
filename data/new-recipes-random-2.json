@@ -419,95 +419,6 @@
     "source_url": "https://www.lamaistas.lt/receptas/mieliniai-blynai-su-razinomis-19030"
   },
   {
-    "id": "saksuka",
-    "name_lt": "Šakšuka – kiaušinienė pomidorų padaže",
-    "meal": "breakfast",
-    "servings": 4,
-    "prep_minutes": 10,
-    "cook_minutes": 25,
-    "total_minutes": 35,
-    "difficulty_lt": "Lengva",
-    "tools_lt": [
-      "Plati keptuvė su dangčiu",
-      "Peilis",
-      "Šaukštas"
-    ],
-    "ingredients": [
-      {
-        "ingredient_id": "kiausiniai",
-        "qty": 6,
-        "unit": "vnt"
-      },
-      {
-        "ingredient_id": "konservuoti-pomidorai",
-        "qty": 800,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "paprikos",
-        "qty": 200,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "svogunai",
-        "qty": 150,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "cesnakai",
-        "qty": 3,
-        "unit": "vnt"
-      },
-      {
-        "ingredient_id": "paprika",
-        "qty": 4,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "kmynai",
-        "qty": 2,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "aliejus",
-        "qty": 30,
-        "unit": "ml"
-      },
-      {
-        "ingredient_id": "druska",
-        "qty": 4,
-        "unit": "g"
-      },
-      {
-        "ingredient_id": "pipirai",
-        "qty": 1,
-        "unit": "g"
-      }
-    ],
-    "steps_lt": [
-      "Svogūną ir papriką supjaustykite smulkiais kubeliais, česnaką sukapokite.",
-      "Plačioje keptuvėje ant vidutinės ugnies įkaitinkite aliejų. Kepkite svogūną ir papriką apie 6 minutes, kol suminkštės.",
-      "Įmaišykite česnaką, paprikos prieskonį ir kmynus, pakepinkite 1 minutę.",
-      "Supilkite konservuotus pomidorus, pasūdykite, pabarstykite pipirais ir pavirkite ant vidutinės–mažos ugnies apie 10 minučių, kol padažas sutirštės.",
-      "Šaukštu padaže padarykite 6 duobutes ir į kiekvieną įmuškite kiaušinį.",
-      "Uždenkite dangčiu ir kepkite ant mažos ugnies 5–7 minutes, kol baltymas sustings, o trynys liks minkštas.",
-      "Patiekite tiesiai iš keptuvės."
-    ],
-    "tips_lt": [
-      "Kiaušinius įmuškite į duobutes ir dangtį uždenkite – baltymas greitai sustings.",
-      "Patiekite su ruginės duonos riekėmis."
-    ],
-    "tags": [
-      "vegetarian"
-    ],
-    "allergens": [
-      "eggs"
-    ],
-    "kcal": 290,
-    "protein_g": 16,
-    "source_url": "https://www.lamaistas.lt/receptas/saksuka-izraelietiska-kiausiniene-47023"
-  },
-  {
     "id": "grikiai-su-darzovemis-ir-kiausiniu",
     "name_lt": "Grikiai su daržovėmis ir minkštai virtu kiaušiniu",
     "meal": "breakfast",
@@ -1823,8 +1734,7 @@
       "Sriuba skanesnė kitą dieną."
     ],
     "tags": [
-      "vegetarian",
-      "vegan"
+      "vegetarian"
     ],
     "allergens": [
       "gluten",
