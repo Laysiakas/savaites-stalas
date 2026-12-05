@@ -16,7 +16,7 @@
   function ready() { const T = api(); return !!(T && T.ready); }
 
   function defaultAns() {
-    return { adults: 2, children: 1, meat: 'all', allergies: [], algSome: false, algOnly: [], banned: [], budget: 80, store: '', quickBf: true, quickDn: true };
+    return { adults: 2, children: 1, meat: 'all', allergies: [], algSome: false, algOnly: [], banned: [], budget: 90, store: '', quickBf: true, quickDn: true };
   }
 
   function shouldShow() {

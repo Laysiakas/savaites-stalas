@@ -1,7 +1,7 @@
 {
  "source": "checked",
  "checked_date": "2026-12-05",
- "note": "Realios kainos iš research/prices-check.json, perskaičiuotos į mūsų pakuotės dydį. Ingredientų failai nekeisti.",
+ "note": "Patikrintos kainos (2026-12-05): ankstesnis patikros rinkinys + Random kainų patikra (mediana iš kelių produktų, Rimi kainos tikrintos produkto puslapyje). Įrašai su mirror_of_base yra generuojami iš ingredientų failų (nesutampa niekada); senieji pakeisti įrašai – lt-audit/removed-overrides.json. Promo kainos nenaudojamos.",
  "ingredients": {
   "varske": {
    "norfa": {
@@ -12,6 +12,54 @@
     "product_name": "PIEMENĖLIO varškė, 9 % rieb., 400 g",
     "checked_pack": "400 g",
     "checked_eur": 2.59
+   },
+   "iki": {
+    "eur": 7.99,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Varske-ROKISKIO-NAMINE-9percent-rieb-1-kg-292964",
+    "product_name": "Varškė ROKIŠKIO NAMINĖ, 9% rieb., 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 7.99,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "lidl": {
+    "eur": 5.18,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lidl.lt/p/varske/p11594329",
+    "product_name": "Varškė, 500 g",
+    "checked_pack": "1 kg",
+    "checked_eur": 5.18,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "maxima": {
+    "eur": 5.99,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/varske-well-done-9-proc-rieb-1-kg",
+    "product_name": "Varškė WELL DONE 9%, ~1kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 5.99,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "rimi": {
+    "eur": 5.99,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/varskes-produktai/varske/varske-rokiskio-namine-9-1-kg/p/995810",
+    "product_name": "Varškė ROKIŠKIO NAMINĖ, 9 %, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 5.99,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
    }
   },
   "rugins-duona": {
@@ -23,6 +71,54 @@
     "product_name": "Tamsi duona su raugu ir medumi",
     "checked_pack": "500 g",
     "checked_eur": 1.59
+   },
+   "iki": {
+    "eur": 1.99,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Sviesi-rugine-raikyta-duona-GUDOBELES-700-g-11899",
+    "product_name": "Šviesi ruginė raikyta duona GUDOBELĖS, 700 g",
+    "checked_pack": "700 g",
+    "checked_eur": 1.99,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "maxima": {
+    "eur": 1.61,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/sostines-tamsi-duona-800-g",
+    "product_name": "SOSTINĖS tamsi duona, 800 g",
+    "checked_pack": "700 g",
+    "checked_eur": 1.61,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "norfa": {
+    "eur": 1.66,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "Norfa leidinys Nr.24",
+    "product_name": "NAMINĖ 100% ruginė duona be mielių, 400 g",
+    "checked_pack": "700 g",
+    "checked_eur": 1.66,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "rimi": {
+    "eur": 2.73,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/sviesi-duona/mociutes-sviesi-rugine-duona-autentiskos-450g/p/979626",
+    "product_name": "MOČIUTĖS šviesi ruginė duona AUTENTIŠKOS,450g",
+    "checked_pack": "700 g",
+    "checked_eur": 2.73,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
    }
   },
   "silkiu-file": {
@@ -84,6 +180,1412 @@
     "checked_pack": "2 vnt.",
     "checked_eur": 1.39,
     "checked_note": "Pataisyta: 2 galvutės už 1,39 € = 0,70 € už mūsų pakuotę (1 galvutė)."
+   }
+  },
+  "aliejus": {
+   "iki": {
+    "eur": 2.79,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Saulegrazu-aliejus-KOROLIVSKYI-SMAK-1-l-273701",
+    "product_name": "Saulėgrąžų aliejus KOROLIVSKYI SMAK, 1 l",
+    "checked_pack": "1 l",
+    "checked_eur": 2.79,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "maxima": {
+    "eur": 2.69,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/saulegrazu-aliejus-natura-1-l",
+    "product_name": "Saulėgrąžų aliejus NATURA, 1 l",
+    "checked_pack": "1 l",
+    "checked_eur": 2.69,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "rimi": {
+    "eur": 2.94,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/aliejus-ir-actas/saulegrazu-aliejus-rimi-1l/p/801707",
+    "product_name": "Saulėgrąžų aliejus RIMI, 1l",
+    "checked_pack": "1 l",
+    "checked_eur": 2.94,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę"
+   }
+  },
+  "kiausiniai": {
+   "iki": {
+    "eur": 2.79,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Ant-kraiko-laikomu-vistu-kiausiniai-A-klase-skirtingu-dydziu-Audriaus-Banionio-ukis-10-vnt-292822",
+    "product_name": "Ant kraiko laikomų vištų kiaušiniai A klasė, skirtingų dydžių, Audriaus Banionio Ūkis, 10 vnt.",
+    "checked_pack": "10 vnt.",
+    "checked_eur": 2.79,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "maxima": {
+    "eur": 2.89,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/ant-kraiko-laikomu-vistu-kiausiniai-rido-10-vnt",
+    "product_name": "Ant kraiko laikomų vištų kiaušiniai RIDO, 10 vnt.",
+    "checked_pack": "10 vnt.",
+    "checked_eur": 2.89,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "rimi": {
+    "eur": 2.95,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/kiausiniai/2---ant-kraiko-laikomu-vistu-kiausiniai-/kiausiniai-zuju-paukstynas-l-10-vnt-/p/4006557",
+    "product_name": "Kiaušiniai ZUJŲ PAUKŠTYNAS, L, 10 vnt.",
+    "checked_pack": "10 vnt.",
+    "checked_eur": 2.95,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "vistienos-krutineles": {
+   "iki": {
+    "eur": 9.58,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Sviezia-vistienos-broileriu-file-IKI-500-g-253573",
+    "product_name": "Šviežia vištienos broilerių filė IKI, 500 g",
+    "checked_pack": "1 kg",
+    "checked_eur": 9.58,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "lidl": {
+    "eur": 6.94,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lidl.lt/p/visciuku-broileriu-krutineles-file/p11405244",
+    "product_name": "Viščiukų broilerių krūtinėlės filė, 500 g",
+    "checked_pack": "1 kg",
+    "checked_eur": 6.94,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "maxima": {
+    "eur": 8.98,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/sviez-visciuku-broileriu-file-well-done-uzaug-be-antib-500-g",
+    "product_name": "Šviežia viščiukų broilerių filė be antibiotikų WELL DONE, 500 g",
+    "checked_pack": "1 kg",
+    "checked_eur": 8.98,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "rimi": {
+    "eur": 8.79,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/svz-visciuku-broileriu-file-be-ant-rimi-1kg/p/813103",
+    "product_name": "Švž.viščiukų broilerių filė be  ant.RIMI, 1kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 8.79,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "svogunai": {
+   "maxima": {
+    "eur": 0.49,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/svogunai-1-kg-80990",
+    "product_name": "Svogūnai, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 0.49,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "rimi": {
+    "eur": 0.45,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/svogunai-porai-ir-cesnakai/svogunai-d-40-60mm-kg/p/937069",
+    "product_name": "Svogūnai d.40-60mm, kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 0.45,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę"
+   }
+  },
+  "bulves": {
+   "iki": {
+    "eur": 1.98,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Fasuotos-bulves-LAURA-IKI-uKIS-256704",
+    "product_name": "Fasuotos bulvės LAURA IKI ŪKIS (sveriama, kaina už 1 kg)",
+    "checked_pack": "2 kg",
+    "checked_eur": 1.98,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "maxima": {
+    "eur": 2.04,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/plautos-bulves-linkejimai-is-kaimo-50-70-mm-1-kg",
+    "product_name": "Plautos bulvės LINKĖJIMAI IŠ KAIMO, 50-70 mm, 1 kg",
+    "checked_pack": "2 kg",
+    "checked_eur": 2.04,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "rimi": {
+    "eur": 1.78,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/bulves/lietuviskos-fasuotos-bulves-rimi-d-45-1kg/p/816008",
+    "product_name": "Lietuviškos fasuotos bulvės RIMI, d. 45+, 1kg",
+    "checked_pack": "2 kg",
+    "checked_eur": 1.78,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "sviestas": {
+   "iki": {
+    "eur": 2.79,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Sviestas-ROKISKIO-82percent-rieb-200-g-54494",
+    "product_name": "Sviestas ROKIŠKIO, 82% rieb., 200 g",
+    "checked_pack": "200 g",
+    "checked_eur": 2.79,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "lidl": {
+    "eur": 1.19,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lidl.lt/p/pilos-sviestas/p11407850",
+    "product_name": "Pilos Sviestas, 300 g",
+    "checked_pack": "200 g",
+    "checked_eur": 1.19,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "maxima": {
+    "eur": 2.09,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/saldzios-grietineles-zemaitijos-sviestas-82-proc-rieb-200-g",
+    "product_name": "Saldžios grietinėlės ŽEMAITIJOS sviestas, 82 % rieb., 200 g",
+    "checked_pack": "200 g",
+    "checked_eur": 2.09,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "rimi": {
+    "eur": 2.67,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/sviestas/sviestas/rokiskio-sviestas-82-rieb-200-g/p/248955",
+    "product_name": "ROKIŠKIO sviestas, 82 % rieb., 200 g",
+    "checked_pack": "200 g",
+    "checked_eur": 2.67,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę"
+   }
+  },
+  "grietine": {
+   "iki": {
+    "eur": 2.49,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Grietine-BITUTE-30percent-rieb-400-g-210315",
+    "product_name": "Grietinė BITUTĖ, 30% rieb., 400 g",
+    "checked_pack": "400 g",
+    "checked_eur": 2.49,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "lidl": {
+    "eur": 1.48,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lidl.lt/p/pilos-grietine-12/p11405912",
+    "product_name": "Pilos Grietinė 12 %, 400 g",
+    "checked_pack": "400 g",
+    "checked_eur": 1.48,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "maxima": {
+    "eur": 1.52,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/grietine-farm-milk-18-proc-rieb-400-g",
+    "product_name": "Grietinė FARM MILK, 18 % rieb., 400 g",
+    "checked_pack": "400 g",
+    "checked_eur": 1.52,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "norfa": {
+    "eur": 2.14,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "Norfa leidinys Nr.24",
+    "product_name": "PIEMENĖLIO grietinė, 15 % rieb., 450 g",
+    "checked_pack": "400 g",
+    "checked_eur": 2.14,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "rimi": {
+    "eur": 2.27,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/grietine-ir-grietinele/grietine-/grietine-zaloji-karvute-12-rieb-400-g/p/297676",
+    "product_name": "Grietinė ŽALOJI KARVUTĖ, 12 % rieb., 400 g",
+    "checked_pack": "400 g",
+    "checked_eur": 2.27,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę"
+   }
+  },
+  "morkos": {
+   "iki": {
+    "eur": 0.84,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Fasuotos-morkos-1-kg-2630",
+    "product_name": "Fasuotos morkos, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 0.84,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "maxima": {
+    "eur": 0.84,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/plautos-morkos-linkejimai-is-kaimo-1-kg",
+    "product_name": "Plautos morkos LINKĖJIMAI IŠ KAIMO, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 0.84,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "rimi": {
+    "eur": 1.25,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/morkos/fasuotos-plautos-morkos-nkp-1-kg/p/283085",
+    "product_name": "Fasuotos plautos morkos NKP, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 1.25,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "fermentinis-suris": {
+   "iki": {
+    "eur": 2.89,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Suris-GERMANTAS-GOUDA-45percent-rieb-200-g-276137",
+    "product_name": "Sūris GERMANTAS GOUDA, 45% rieb., 200 g",
+    "checked_pack": "200 g",
+    "checked_eur": 2.89,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "maxima": {
+    "eur": 2.35,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/tikras-rokiskio-fermentinis-suris-45-proc-rieb-s-m-200-g",
+    "product_name": "TIKRAS ROKIŠKIO fermentinis sūris, 45 % rieb. s. m., 200 g",
+    "checked_pack": "200 g",
+    "checked_eur": 2.35,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "norfa": {
+    "eur": 2.49,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "Norfa leidinys Nr.24",
+    "product_name": "Sūris VALIO ATLEET ORIGINAAL, 200 g",
+    "checked_pack": "200 g",
+    "checked_eur": 2.49,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "rimi": {
+    "eur": 2.68,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/suris/fermentiniai-suriai/puskietis-suris-svalia-45-rieb-240-g/p/280774",
+    "product_name": "Puskietis sūris SVALIA, 45 % rieb., 240 g",
+    "checked_pack": "200 g",
+    "checked_eur": 2.68,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "kiauliena": {
+   "maxima": {
+    "eur": 4.29,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/lietuviska-kiaulienos-sprandine-be-kaulo-atsaldyta-1-kg",
+    "product_name": "LIETUVIŠKA kiaulienos sprandinė be kaulo, atšaldyta, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 4.29,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "rimi": {
+    "eur": 4.34,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-mesa/kiauliena/atsaldyta-kiaulienos-mente-be-kaulo-1-kg/p/289153",
+    "product_name": "Atšaldyta kiaulienos mentė be kaulo, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 4.34,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "jautienos-farsas": {
+   "iki": {
+    "eur": 4.49,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Smulkinta-jautiena-riebumas-ne-didesnis-kaip-15percent-IKI-400-g-276637",
+    "product_name": "Smulkinta jautiena riebumas ne didesnis kaip 15% IKI, 400 g",
+    "checked_pack": "400 g",
+    "checked_eur": 4.49,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "maxima": {
+    "eur": 3.74,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/jautienos-farsas-grynuoliai-400-g",
+    "product_name": "Jautienos faršas GRYNUOLIAI, 400 g",
+    "checked_pack": "400 g",
+    "checked_eur": 3.74,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę"
+   }
+  },
+  "ryziai": {
+   "iki": {
+    "eur": 2.36,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Ilgagrudziai-baltieji-ryziai-GRALLA-PREMIUM-800-g-290283",
+    "product_name": "Ilgagrūdžiai baltieji ryžiai GRALLA PREMIUM, 800 g",
+    "checked_pack": "1 kg",
+    "checked_eur": 2.36,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "maxima": {
+    "eur": 2.38,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/auksiniai-plikyti-ryziai-galinta-800-g",
+    "product_name": "Plikyti ryžiai AUKSINIAI GALINTA, 800g",
+    "checked_pack": "1 kg",
+    "checked_eur": 2.38,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "norfa": {
+    "eur": 1.38,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "Norfa leidinys Nr.24",
+    "product_name": "SODŽIAUS ilgagrūdžiai ryžiai, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 1.38,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "rimi": {
+    "eur": 2.29,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/kruopos/ryziai/ilgagrudziai-ryziai-galinta-delicat-800-g/p/146562",
+    "product_name": "Ilgagrūdžiai ryžiai GALINTA DELICAT, 800 g",
+    "checked_pack": "1 kg",
+    "checked_eur": 2.29,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "pomidorai": {
+   "iki": {
+    "eur": 2.99,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Slyviniai-pomidorai-BON-VIA-500-g-252575",
+    "product_name": "Slyviniai pomidorai BON VIA, 500 g",
+    "checked_pack": "500 g",
+    "checked_eur": 2.99,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "lidl": {
+    "eur": 2.99,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lidl.lt/p/smulkiavaisiai-slyviniai-pomidorai/p11029802",
+    "product_name": "Smulkiavaisiai slyviniai pomidorai, 500 g",
+    "checked_pack": "500 g",
+    "checked_eur": 2.99,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "maxima": {
+    "eur": 1.82,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/pomidorai-su-sakelemis-57-67-mm-1-kg",
+    "product_name": "Pomidorai su šakelėmis, 67-82 mm, 1 kg",
+    "checked_pack": "500 g",
+    "checked_eur": 1.82,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "rimi": {
+    "eur": 2.22,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/pomidorai/slyviniai-pomidorai-rimi-1-kl-500-g/p/295321",
+    "product_name": "Slyviniai pomidorai RIMI 1 kl., 500 g",
+    "checked_pack": "500 g",
+    "checked_eur": 2.22,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "sonine": {
+   "iki": {
+    "eur": 2.49,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Kiaulienos-sonine-atvesinta-IKI-300-g-285013",
+    "product_name": "Kiaulienos šoninė atvėsinta IKI, 300 g",
+    "checked_pack": "300 g",
+    "checked_eur": 2.49,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "maxima": {
+    "eur": 2.04,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/sviezia-plonai-pjaustyta-kiaulienos-sonine-well-done-300-g-300-g",
+    "product_name": "Šviežia plonai pjaustyta kiaulienos šoninė WELL DONE, 300 g",
+    "checked_pack": "300 g",
+    "checked_eur": 2.04,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "rimi": {
+    "eur": 2.33,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-mesa/kiauliena/kiaulienos-sonine-be-kaulo-rimi-320-g/p/811132",
+    "product_name": "Kiaulienos šoninė be kaulo RIMI, 320 g",
+    "checked_pack": "300 g",
+    "checked_eur": 2.33,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "kiaulienos-farsas": {
+   "maxima": {
+    "eur": 1.32,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/sviezias-kiaulienos-farsas-rieb-ne-daugiau-20-proc-400-g-400-g",
+    "product_name": "Šviežias kiaulienos faršas, rieb. ne daugiau 20 %, 400 g",
+    "checked_pack": "500 g",
+    "checked_eur": 1.32,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "rimi": {
+    "eur": 2.4,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/malta-mesa/atsaldyta-smulkinta-kiauliena-30-1kg/p/245422",
+    "product_name": "Atšaldyta smulkinta kiauliena, 30 %, 1kg",
+    "checked_pack": "500 g",
+    "checked_eur": 2.4,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "vistiena": {
+   "iki": {
+    "eur": 3.99,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Sviezi-visciuku-broileriu-ketvirciai-be-antibiotiku-RUMSISKIU-PAUKSTYNAS-1-kg-288341",
+    "product_name": "Švieži viščiukų broilerių ketvirčiai be antibiotikų RUMŠIŠKIŲ PAUKŠTYNAS, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 3.99,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "lidl": {
+    "eur": 4.69,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lidl.lt/p/sviezia-visciuku-broileriu-slauneliu-mesa/p11405233",
+    "product_name": "Šviežia viščiukų broilerių šlaunelių mėsa, 500 g",
+    "checked_pack": "1 kg",
+    "checked_eur": 4.69,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "maxima": {
+    "eur": 3.24,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/sv-visciuku-broileriu-blauzdeles-uzauginta-be-antibiotiku-1-kg",
+    "product_name": "Šv. viščiukų broilerių blauzdelės, užauginta be antibiotikų, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 3.24,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "rimi": {
+    "eur": 3.49,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-paukstiena/vistiena/visciuku-broileriu-blauzdeles-rimi-a-1kg/p/805637",
+    "product_name": "Viščiukų broilerių blauzdelės RIMI,A,1kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 3.49,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę"
+   }
+  },
+  "paprikos": {
+   "iki": {
+    "eur": 2.99,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Ivairiaspalves-paprikos-BON-VIA-500-g-252258",
+    "product_name": "Įvairiaspalvės paprikos BON VIA, 500 g",
+    "checked_pack": "500 g",
+    "checked_eur": 2.99,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "maxima": {
+    "eur": 3.38,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/pailgos-saldziosios-paprikos-well-done-250-g",
+    "product_name": "Pailgos saldžiosios paprikos WELL DONE, 250 g",
+    "checked_pack": "500 g",
+    "checked_eur": 3.38,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "rimi": {
+    "eur": 3.18,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/paprikos/pailgos-saldzios-paprikos-rimi-1kl-250g/p/900263",
+    "product_name": "Pailgos saldžios paprikos RIMI,1kl.,250g",
+    "checked_pack": "500 g",
+    "checked_eur": 3.18,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "pienas": {
+   "iki": {
+    "eur": 1.29,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Pienas-BITUTE-25percent-rieb-1-l-275543",
+    "product_name": "Pienas BITUTĖ, 2,5% rieb., 1 l",
+    "checked_pack": "1 l",
+    "checked_eur": 1.29,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "maxima": {
+    "eur": 1.09,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/rokiskio-naminis-pienas-2-5-proc-rieb-1-l",
+    "product_name": "ROKIŠKIO NAMINIS pienas, 2,5 % rieb., 1 l",
+    "checked_pack": "1 l",
+    "checked_eur": 1.09,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "norfa": {
+    "eur": 0.99,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "Norfa leidinys Nr.24",
+    "product_name": "PIEMENĖLIO natūralus pienas, 3,5 % rieb., 1 l, maišelis",
+    "checked_pack": "1 l",
+    "checked_eur": 0.99,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "rimi": {
+    "eur": 1.49,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/pienas/pasterizuotas-pienas/dvaro-pienas-2-5-rieb-1-l/p/226054",
+    "product_name": "DVARO pienas, 2,5 % rieb., 1 l",
+    "checked_pack": "1 l",
+    "checked_eur": 1.49,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę"
+   }
+  },
+  "kvietiniai-miltai": {
+   "iki": {
+    "eur": 1.49,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Kvietiniai-miltai-MALSENA-a-r-550-D-1-kg-239",
+    "product_name": "Kvietiniai miltai MALSENA, a. r., 550 D, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 1.49,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "maxima": {
+    "eur": 1.22,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/karaliski-kvietiniai-miltai-malsena-a-r-405-d-1-kg",
+    "product_name": "KARALIŠKI kvietiniai miltai MALSENA, a. r., 405 D, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 1.22,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "norfa": {
+    "eur": 1.05,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "Norfa leidinys Nr.24",
+    "product_name": "KARALIŠKI kvietiniai miltai 405D MALSENA, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 1.05,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "rimi": {
+    "eur": 1.36,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/miltai-ir-miltu-misiniai/kvietiniai-miltai/kvietiniai-miltai-ekstra-405-d-900-g/p/167124",
+    "product_name": "Kvietiniai miltai EKSTRA, 405 D, 900 g",
+    "checked_pack": "1 kg",
+    "checked_eur": 1.36,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "grietinele": {
+   "iki": {
+    "eur": 1.59,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Grietinele-ROKISKIO-Namine-35percent-200-ml-285018",
+    "product_name": "Grietinėlė ROKIŠKIO Naminė 35%, 200 ml",
+    "checked_pack": "200 ml",
+    "checked_eur": 1.59,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "maxima": {
+    "eur": 1.24,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/rokiskio-namine-grietinele-35-proc-rieb-200-ml",
+    "product_name": "ROKIŠKIO NAMINĖ grietinėlė, 35 % rieb., 200 ml",
+    "checked_pack": "200 ml",
+    "checked_eur": 1.24,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "rimi": {
+    "eur": 1.5,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/grietine-ir-grietinele/grietinele/pasterizuota-grietinele-rimi-30-200-ml/p/811005",
+    "product_name": "Pasterizuota grietinėlė RIMI, 30 %, 200 ml",
+    "checked_pack": "200 ml",
+    "checked_eur": 1.5,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "agurkai": {
+   "rimi": {
+    "eur": 1.58,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/agurkai/ilgavaisis-agurkas-rimi-300g/p/815307",
+    "product_name": "Ilgavaisis agurkas RIMI, 300g",
+    "checked_pack": "500 g",
+    "checked_eur": 1.58,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "kumpis": {
+   "maxima": {
+    "eur": 3.5,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/virtas-klaipedos-kiaulienos-kumpis-i-r-300-g",
+    "product_name": "Virtas KLAIPĖDOS kiaulienos kumpis, I r., 300 g",
+    "checked_pack": "300 g",
+    "checked_eur": 3.5,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "grikiai": {
+   "iki": {
+    "eur": 2.99,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Grikiu-kruopos-IKIBITUTE-1-kg-44746",
+    "product_name": "Grikių kruopos IKI/BITUTĖ, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 2.99,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "maxima": {
+    "eur": 2.61,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/grikiu-kruopos-galinta-neskrudintos-800-g",
+    "product_name": "Grikių kruopos GALINTA (neskrudintos), 800 g",
+    "checked_pack": "1 kg",
+    "checked_eur": 2.61,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "rimi": {
+    "eur": 3.74,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/kruopos/grikiai/grikiu-kruopos-galinta-800-g/p/133214",
+    "product_name": "Grikių kruopos GALINTA, 800 g",
+    "checked_pack": "1 kg",
+    "checked_eur": 3.74,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "cukrus": {
+   "iki": {
+    "eur": 0.75,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Cukrus-NS-1-kg-99271",
+    "product_name": "Cukrus NS, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 0.75,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "maxima": {
+    "eur": 0.75,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/baltasis-cukrus-well-done-1-kg",
+    "product_name": "Baltasis cukrus WELL DONE, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 0.75,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "rimi": {
+    "eur": 0.79,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/cukrus-ir-saldikliai/baltasis-cukrus-/cukrus-panevezio-plius-1-kg/p/148646",
+    "product_name": "Cukrus PANEVĖŽIO PLIUS, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 0.79,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę"
+   }
+  },
+  "vistienos-farsas": {
+   "iki": {
+    "eur": 2.49,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Vistienos-farsas-be-E-sviezias-NKPVP-400-g-284600",
+    "product_name": "Vištienos faršas be E, šviežias NKP/VP, 400 g",
+    "checked_pack": "400 g",
+    "checked_eur": 2.49,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "maxima": {
+    "eur": 2.09,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/sv-vistien-farsas-vilniaus-paukstynas-rieb-maz-nei-15-proc-400-g",
+    "product_name": "Šv. vištien. faršas VILNIAUS PAUKŠTYNAS, rieb. maž. nei 15 %, 400 g",
+    "checked_pack": "400 g",
+    "checked_eur": 2.09,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę"
+   }
+  },
+  "makaronai": {
+   "iki": {
+    "eur": 2.19,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Makaronai-rageliai-PASAKA-1-kg-290566",
+    "product_name": "Makaronai rageliai PASAKA, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 2.19,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "maxima": {
+    "eur": 2.58,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/makaronai-divella-farfalle-nr-85-spalvoti-kaspineliai-500-g",
+    "product_name": "Makaronai DIVELLA FARFALLE Nr. 85, spalvoti kaspinėliai, 500 g",
+    "checked_pack": "1 kg",
+    "checked_eur": 2.58,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "norfa": {
+    "eur": 1.25,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "Norfa leidinys Nr.24",
+    "product_name": "SODŽIAUS makaronai (5 rūšių), 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 1.25,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "rimi": {
+    "eur": 2.38,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/bakaleja/makaronai/figuriniai-makaronai/makaronai-rimi-cornetti-500-g/p/801170",
+    "product_name": "Makaronai RIMI CORNETTI, 500 g",
+    "checked_pack": "1 kg",
+    "checked_eur": 2.38,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "kopustai": {
+   "iki": {
+    "eur": 1.59,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Kopustai-CLEVER-256256",
+    "product_name": "Kopūstai CLEVER (sveriama, kaina už 1 kg)",
+    "checked_pack": "1 kg",
+    "checked_eur": 1.59,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "lidl": {
+    "eur": 1.99,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lidl.lt/p/sviezi-kopustai/p11214422",
+    "product_name": "Švieži kopūstai, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 1.99,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "maxima": {
+    "eur": 1.34,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/lietuviski-baltaguziai-kopustai-kg-1-kg",
+    "product_name": "Lietuviški švieži baltagūžiai kopūstai, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 1.34,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "rimi": {
+    "eur": 1.09,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/kopustai/lietuviski-baltaguziai-kopustai-1-kg/p/244676",
+    "product_name": "Lietuviški baltagūžiai kopūstai, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 1.09,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę"
+   }
+  },
+  "jogurtas": {
+   "iki": {
+    "eur": 0.94,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Naturalus-jogurtas-CLEVER-36percent-rieb-250-g-285231",
+    "product_name": "Natūralus jogurtas CLEVER 3,6% rieb., 250 g",
+    "checked_pack": "400 g",
+    "checked_eur": 0.94,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "maxima": {
+    "eur": 1.0,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/naturalus-jogurtas-vilvi-6-proc-rieb-350-g",
+    "product_name": "Natūralus VILVI jogurtas VILVI, 6 % rieb., 350 g",
+    "checked_pack": "400 g",
+    "checked_eur": 1.0,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "rimi": {
+    "eur": 1.59,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/jogurtai-ir-desertai/jogurtai-be-pagardu/naturalus-jogurtas-vilvi-350-g/p/4009746",
+    "product_name": "Natūralus jogurtas VILVI, 350 g",
+    "checked_pack": "400 g",
+    "checked_eur": 1.59,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "pievagrybiai": {
+   "iki": {
+    "eur": 2.27,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Pievagrybiai-250-g-27625",
+    "product_name": "Pievagrybiai, 250 g",
+    "checked_pack": "400 g",
+    "checked_eur": 2.27,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "maxima": {
+    "eur": 2.32,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/pievagrybiai-well-done-250-g",
+    "product_name": "Pievagrybiai WELL DONE, 250 g",
+    "checked_pack": "400 g",
+    "checked_eur": 2.32,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "rimi": {
+    "eur": 2.36,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/grybai/pievagrybiai-grill-500-g/p/966993",
+    "product_name": "Pievagrybiai GRILL, 500 g",
+    "checked_pack": "400 g",
+    "checked_eur": 2.36,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "jautiena": {
+   "maxima": {
+    "eur": 7.0,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/atsaldyta-jautienos-sprandine-meistro-kokybe-be-kaulo-1-kg",
+    "product_name": "Atšaldyta jautienos sprandinė MEISTRO KOKYBĖ be kaulo, 1 kg",
+    "checked_pack": "500 g",
+    "checked_eur": 7.0,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "rimi": {
+    "eur": 7.5,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezia-mesa/jautiena/atsaldyta-jautienos-mente-be-kaulo-1-kg/p/290199",
+    "product_name": "Atšaldyta jautienos mentė be kaulo, 1 kg",
+    "checked_pack": "500 g",
+    "checked_eur": 7.5,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "avizos": {
+   "iki": {
+    "eur": 1.25,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Avizu-dribsniai-DOBELE-500-g-247238",
+    "product_name": "Avižų dribsniai DOBELE, 500 g",
+    "checked_pack": "500 g",
+    "checked_eur": 1.25,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "maxima": {
+    "eur": 1.24,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/pilno-grudo-avizu-dribsniai-dobele-500-g",
+    "product_name": "Pilno grūdo avižų dribsniai DOBELE, 500 g",
+    "checked_pack": "500 g",
+    "checked_eur": 1.24,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "rimi": {
+    "eur": 1.27,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/-vikis-prekiu-krautuvele/bakaleja/aviziniai-dribsniai-vikis-500-g/p/995642",
+    "product_name": "Avižiniai dribsniai VIKIS, 500 g",
+    "checked_pack": "500 g",
+    "checked_eur": 1.27,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę"
+   }
+  },
+  "burokeliai": {
+   "iki": {
+    "eur": 0.49,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Burokeliai-CLEVER-256255",
+    "product_name": "Burokėliai CLEVER (sveriama, kaina už 1 kg)",
+    "checked_pack": "1 kg",
+    "checked_eur": 0.49,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "maxima": {
+    "eur": 0.45,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/lietuviski-burokeliai-1-kg",
+    "product_name": "Lietuviški burokėliai, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 0.45,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "rimi": {
+    "eur": 0.45,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/darzoves-ir-grybai/burokeliai-ir-kiti-sakniavaisiai/lietuviski-burokeliai-1-kg/p/920730",
+    "product_name": "Lietuviški burokėliai, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 0.45,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę"
+   }
+  },
+  "kefyras": {
+   "iki": {
+    "eur": 1.43,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Kefyras-BITUTE-25percent-rieb-900-g-265637",
+    "product_name": "Kefyras BITUTĖ, 2,5% rieb., 900 g",
+    "checked_pack": "1 l",
+    "checked_eur": 1.43,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "maxima": {
+    "eur": 1.81,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/kefyras-vilvi-2-5-proc-rieb-1-kg",
+    "product_name": "Kefyras VILVI 2,5% rieb., 1 kg",
+    "checked_pack": "1 l",
+    "checked_eur": 1.81,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "norfa": {
+    "eur": 1.19,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "Norfa leidinys Nr.24",
+    "product_name": "PIEMENĖLIO kefyras, 2,5 % rieb., 1 kg, maišelis",
+    "checked_pack": "1 l",
+    "checked_eur": 1.19,
+    "n_products": 1,
+    "mirror_of_base": true,
+    "note": "Mediana iš 1 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "rimi": {
+    "eur": 1.77,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/kefyras-rugpienis-ir-pasukos/kefyras/dvaro-kefyras-2-5-rieb-0-9-kg/p/918683",
+    "product_name": "DVARO kefyras, 2,5 % rieb., 0,9 kg",
+    "checked_pack": "1 l",
+    "checked_eur": 1.77,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "obuoliai": {
+   "iki": {
+    "eur": 2.39,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Obuoliai-GOLDEN-2293",
+    "product_name": "Obuoliai GOLDEN (sveriama, kaina už 1 kg)",
+    "checked_pack": "1 kg",
+    "checked_eur": 2.39,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "maxima": {
+    "eur": 1.87,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/obuoliai-golden-75-85-mm-1-kg",
+    "product_name": "Obuoliai GOLDEN, 75-85 mm, 1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 1.87,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "rimi": {
+    "eur": 2.29,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/vaisiai-darzoves-ir-geles/vaisiai-ir-uogos/obuoliai-/obuoliai-royal-gala-1-kg/p/269153",
+    "product_name": "Obuoliai ROYAL GALA,1 kg",
+    "checked_pack": "1 kg",
+    "checked_eur": 2.29,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę"
+   }
+  },
+  "zuvies-file": {
+   "maxima": {
+    "eur": 3.35,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/saldyta-alaskiniu-menkiu-file-well-done-475-g",
+    "product_name": "Aliaskinių menkių filė WELL DONE, 475 g",
+    "checked_pack": "500 g",
+    "checked_eur": 3.35,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   },
+   "rimi": {
+    "eur": 5.15,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/saldytas-maistas/saldyta-mesa-zuvis-ir-juru-gerybes/saldyta-zuvis/sald-menk-file-be-od-be-uod-rimi-msc-380g/p/813369",
+    "product_name": "Šald. menk. filė be od.,be uod. RIMI,MSC,380g",
+    "checked_pack": "500 g",
+    "checked_eur": 5.15,
+    "n_products": 2,
+    "mirror_of_base": true,
+    "note": "Mediana iš 2 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "sumustiniu-duona": {
+   "iki": {
+    "eur": 1.69,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.lastmile.lt/chain/IKI/product/Sumustiniu-duona-GARDESIO-500-g-73255",
+    "product_name": "Sumuštinių duona GARDĖSIO, 500 g",
+    "checked_pack": "500 g",
+    "checked_eur": 1.69,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "maxima": {
+    "eur": 1.47,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://barbora.lt/p/sumustiniu-duona-gardesis-500-g",
+    "product_name": "Sumuštinių duona GARDĖSIS, 500 g",
+    "checked_pack": "500 g",
+    "checked_eur": 1.47,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę"
+   },
+   "rimi": {
+    "eur": 1.52,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/sumustiniu-duona/plik-sumustiniu-duona-klaipedos-duona-450-g/p/4010412",
+    "product_name": "Plik. sumuštinių duona KLAIPĖDOS DUONA, 450 g",
+    "checked_pack": "500 g",
+    "checked_eur": 1.52,
+    "n_products": 4,
+    "mirror_of_base": true,
+    "note": "Mediana iš 4 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
+   }
+  },
+  "lasisos-file": {
+   "rimi": {
+    "eur": 13.58,
+    "source": "checked",
+    "checked_date": "2026-12-05",
+    "source_url": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezios-zuvys-ir-juru-gerybes/zuvu-file/lasisu-file-be-kaulu-be-odos-rimi-250-g/p/807654",
+    "product_name": "Lašišų filė be kaulų, be odos, RIMI, 250 g",
+    "checked_pack": "400 g",
+    "checked_eur": 13.58,
+    "n_products": 3,
+    "mirror_of_base": true,
+    "note": "Mediana iš 3 produktų, perskaičiuota į mūsų pakuotę pagal €/kg ar €/l"
    }
   }
  }

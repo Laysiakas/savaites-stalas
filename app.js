@@ -83,7 +83,7 @@ const EMOJI = [[/saltibar/, '🩷'], [/kose|kosė/, '🥣'], [/blyn|varskeciai|l
 
 /* ---------- Saugykla ---------- */
 const KEY = 'savaites-stalas-v1';
-const defaults = () => ({ started: false, onboarded: false, members: [], budget: 80, prefStore: '', hintSeen: false, meals: ['pusryciai', 'pietus', 'vakariene'], days: [0, 1, 2, 3, 4, 5, 6], plan: null, ticks: {}, home: {}, stale: false, quick: { bf: true, dn: true }, theme: '', favs: [], custom: [], hide: {}, hideFor: '', hideWeek: '' });
+const defaults = () => ({ started: false, onboarded: false, members: [], budget: 90, prefStore: '', hintSeen: false, meals: ['pusryciai', 'pietus', 'vakariene'], days: [0, 1, 2, 3, 4, 5, 6], plan: null, ticks: {}, home: {}, stale: false, quick: { bf: true, dn: true }, theme: '', favs: [], custom: [], hide: {}, hideFor: '', hideWeek: '' });
 let S;
 try { S = Object.assign(defaults(), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { S = defaults(); }
 if (!Array.isArray(S.custom)) S.custom = [];
