@@ -120,36 +120,6 @@
     "checked_date": "2026-12-05"
   },
   {
-    "id": "cukinija",
-    "name_lt": "Cukinija",
-    "unit": "g",
-    "pack_size": 500,
-    "pack_label": "500 g",
-    "prices": {
-      "maxima": {
-        "eur": 1.49,
-        "source": "estimate"
-      },
-      "lidl": {
-        "eur": 1.29,
-        "source": "estimate"
-      },
-      "iki": {
-        "eur": 1.69,
-        "source": "estimate"
-      },
-      "rimi": {
-        "eur": 1.79,
-        "source": "estimate"
-      },
-      "norfa": {
-        "eur": 1.19,
-        "source": "estimate"
-      }
-    },
-    "checked_date": "2026-12-05"
-  },
-  {
     "id": "desreles",
     "name_lt": "Šviežios kiaulienos dešrelės",
     "unit": "g",

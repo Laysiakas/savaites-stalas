@@ -90,36 +90,6 @@
     "checked_date": "2026-12-05"
   },
   {
-    "id": "kumpis",
-    "name_lt": "Virtas kumpis",
-    "unit": "g",
-    "pack_size": 150,
-    "pack_label": "150 g",
-    "prices": {
-      "maxima": {
-        "eur": 2.29,
-        "source": "estimate"
-      },
-      "lidl": {
-        "eur": 1.99,
-        "source": "estimate"
-      },
-      "iki": {
-        "eur": 2.49,
-        "source": "estimate"
-      },
-      "rimi": {
-        "eur": 2.59,
-        "source": "estimate"
-      },
-      "norfa": {
-        "eur": 1.89,
-        "source": "estimate"
-      }
-    },
-    "checked_date": "2026-12-05"
-  },
-  {
     "id": "lasisos-file",
     "name_lt": "Lašišos filė",
     "unit": "g",
@@ -204,36 +174,6 @@
       },
       "norfa": {
         "eur": 2.09,
-        "source": "estimate"
-      }
-    },
-    "checked_date": "2026-12-05"
-  },
-  {
-    "id": "batonas",
-    "name_lt": "Baltas batonas",
-    "unit": "g",
-    "pack_size": 300,
-    "pack_label": "300 g",
-    "prices": {
-      "maxima": {
-        "eur": 0.99,
-        "source": "estimate"
-      },
-      "lidl": {
-        "eur": 0.85,
-        "source": "estimate"
-      },
-      "iki": {
-        "eur": 1.09,
-        "source": "estimate"
-      },
-      "rimi": {
-        "eur": 1.15,
-        "source": "estimate"
-      },
-      "norfa": {
-        "eur": 0.79,
         "source": "estimate"
       }
     },

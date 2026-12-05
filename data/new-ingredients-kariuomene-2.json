@@ -1,0 +1,32 @@
+[
+  {
+    "id": "zuvies-pirsteliai",
+    "name_lt": "Šaldyti žuvų piršteliai",
+    "unit": "g",
+    "pack_size": 450,
+    "pack_label": "450 g (apie 12 vnt.)",
+    "prices": {
+      "maxima": {
+        "eur": 3.49,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 2.99,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 3.79,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 3.99,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 2.79,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  }
+]

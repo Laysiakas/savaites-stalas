@@ -1,0 +1,3847 @@
+[
+  {
+    "id": "amerikietiski-blyneliai-su-obuoliais",
+    "name_lt": "Amerikietiški blyneliai su obuoliais",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 15,
+    "total_minutes": 30,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Dubuo",
+      "Tarka",
+      "Keptuvė",
+      "Mentelė"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "pienas",
+        "qty": 300,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "kvietiniai-miltai",
+        "qty": 260,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "obuoliai",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 40,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "cukrus",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kepimo-milteliai",
+        "qty": 8,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cinamonas",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 2,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Obuolius nuplaukite, išimkite sėklalizdžius ir sutarkuokite stambia tarka.",
+      "Dideliame dubenyje sumaišykite miltus, cukrų, kepimo miltelius, cinamoną ir druską.",
+      "Kitame dubenyje išplakite kiaušinius su pienu ir 2 šaukštais aliejaus.",
+      "Skystą masę supilkite į miltų mišinį ir maišykite tik tol, kol išnyks sausi miltai – gumuliukai nieko tokio.",
+      "Įmaišykite tarkuotus obuolius ir palikite tešlą 5 minutes.",
+      "Keptuvę kaitinkite ant vidutinės ugnies ir lengvai patepkite aliejumi. Dėkite po pusę samčio tešlos.",
+      "Kepkite apie 2–3 minutes, kol paviršiuje atsiras burbuliukai ir kraštai taps matiniai. Apverskite ir kepkite dar 2 minutes iki auksinės spalvos.",
+      "Patiekite šiltus su medumi arba uogiene."
+    ],
+    "tips_lt": [
+      "Neplakite tešlos per ilgai – blyneliai bus purūs.",
+      "Obuolį tarkuokite prieš pat maišydami, kad netemptų."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 320,
+    "protein_g": 9,
+    "source_url": "https://www.lamaistas.lt/receptas/amerikietiski-blyneliai-su-obuoliais-64683"
+  },
+  {
+    "id": "jogurtiniai-blyneliai",
+    "name_lt": "Purūs jogurtiniai blyneliai",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 15,
+    "total_minutes": 35,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Dubuo",
+      "Plakiklis arba šakutė",
+      "Keptuvė",
+      "Mentelė"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "jogurtas",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kvietiniai-miltai",
+        "qty": 240,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 4,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "cukrus",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kepimo-milteliai",
+        "qty": 8,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vanilinis-cukrus",
+        "qty": 4,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 30,
+        "unit": "ml"
+      }
+    ],
+    "steps_lt": [
+      "Sviestą ištirpinkite mažame puode ant mažos ugnies ir šiek tiek atvėsinkite.",
+      "Dubenyje sumaišykite miltus, kepimo miltelius, vanilinį cukrų ir druską.",
+      "Kitame inde išplakite kiaušinius su cukrumi, kol cukrus išsiskirs.",
+      "Į kiaušinius įmaišykite jogurtą ir atvėsintą sviestą.",
+      "Palaipsniui maišydami suberkite miltų mišinį. Tešla turi būti kaip tiršta grietinė.",
+      "Palikite tešlą 10–15 minučių, kad ji sutirštėtų.",
+      "Keptuvę įkaitinkite ant vidutinės ugnies su aliejumi. Šaukštu dėkite tešlą ir kepkite 2–3 minutes iš kiekvienos pusės, kol blyneliai nuaugs ir paruduos.",
+      "Patiekite su uogomis arba grietine."
+    ],
+    "tips_lt": [
+      "Jei tešla per skysta, įberkite šaukštą miltų, jei per tiršta – šlakelį jogurto.",
+      "Kepkite ant nedidelės ugnies."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 330,
+    "protein_g": 13,
+    "source_url": "https://www.lamaistas.lt/receptas/jogurtiniai-blynai-14336"
+  },
+  {
+    "id": "lietiniai-blynai-su-bananais",
+    "name_lt": "Lietiniai blynai su bananais",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 25,
+    "total_minutes": 45,
+    "difficulty_lt": "Vidutinė",
+    "tools_lt": [
+      "Dubuo",
+      "Plakiklis arba šakutė",
+      "Keptuvė",
+      "Peilis"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "pienas",
+        "qty": 250,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 3,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "kvietiniai-miltai",
+        "qty": 125,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "bananai",
+        "qty": 4,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Dubenyje išplakite kiaušinius su pieno puse ir žiupsniu druskos.",
+      "Pamažu suberkite miltus ir maišykite, kol neliks gumuliukų.",
+      "Supilkite likusį pieną ir 1 šaukštą aliejaus. Tešla turi būti skysta kaip riebi grietinėlė. Palikite 10 minučių.",
+      "Keptuvę įkaitinkite ant vidutinės ugnies, lengvai patepkite aliejumi.",
+      "Įpilkite puslinkę tešlos ir pakreipdami išskirstykite plonai. Kepkite apie 1 minutę, kol kraštai atsiskirs, apverskite ir kepkite dar 30 sekundžių.",
+      "Taip iškepkite visus lietinius, keptuvę retkarčiais patepdami aliejumi.",
+      "Bananus nulupkite ir supjaustykite griežinėliais.",
+      "Ant kiekvieno lietinio dėkite bananų, susukite ir patiekite."
+    ],
+    "tips_lt": [
+      "Pirmą blyną laikykite bandomuoju – keptuvė dar neįšilusi.",
+      "Bananus pjaustykite prieš pat patiekiant."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 290,
+    "protein_g": 10,
+    "source_url": "https://www.lamaistas.lt/receptas/lietiniai-blynai-su-bananais-12960"
+  },
+  {
+    "id": "moliugu-blyneliai-su-obuoliais",
+    "name_lt": "Moliūgų blyneliai su obuoliais",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 20,
+    "total_minutes": 40,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Tarka",
+      "Dubuo",
+      "Keptuvė",
+      "Mentelė"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "moliugai",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kvietiniai-miltai",
+        "qty": 130,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "obuoliai",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pienas",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "cukrus",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kepimo-milteliai",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 1,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 40,
+        "unit": "ml"
+      }
+    ],
+    "steps_lt": [
+      "Moliūgą nulupkite, išimkite sėklas ir sutarkuokite smulkia tarka.",
+      "Obuolius nuplaukite ir taip pat sutarkuokite.",
+      "Dubenyje sumaišykite moliūgą, obuolius, pieną, cukrų ir druską.",
+      "Įmaišykite miltus su kepimo milteliais. Tešla turi būti tiršta, bet minkšta.",
+      "Keptuvę įkaitinkite ant vidutinės ugnies su aliejumi.",
+      "Šaukštu dėkite tešlą ir kepkite apie 3–4 minutes, kol apačia gražiai paruduos.",
+      "Apverskite, sumažinkite ugnį ir kepkite dar 3–4 minutes, kad vidus išsikeptų.",
+      "Patiekite šiltus, galima su grietine ar medumi."
+    ],
+    "tips_lt": [
+      "Moliūgą sutarkuokite smulkiai – blyneliai geriau išsilaikys.",
+      "Jei tešla per skysta, įberkite šaukštą miltų."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "kcal": 280,
+    "protein_g": 6,
+    "source_url": "https://www.lamaistas.lt/receptas/moliugu-blynai-su-obuoliais-31459"
+  },
+  {
+    "id": "mieliniai-blynai-su-razinomis",
+    "name_lt": "Mieliniai blynai su razinomis",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 65,
+    "cook_minutes": 25,
+    "total_minutes": 90,
+    "difficulty_lt": "Vidutinė",
+    "tools_lt": [
+      "Dubuo",
+      "Šaukštas",
+      "Keptuvė",
+      "Mentelė"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "pienas",
+        "qty": 500,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "kvietiniai-miltai",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "razinos",
+        "qty": 70,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "cukrus",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "mieles",
+        "qty": 7,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 40,
+        "unit": "ml"
+      }
+    ],
+    "steps_lt": [
+      "Pieną pašildykite iki drungno, sviestą ištirpinkite.",
+      "Dubenyje sumaišykite mieles su šaukštu cukraus ir puse pieno, palikite 10 minučių, kol atsiras putos.",
+      "Suberkite miltus, likusį cukrų, druską ir kiaušinius, supilkite likusį pieną ir ištirpintą sviestą.",
+      "Gerai išmaišykite iki lygios tirštos tešlos be gumulų.",
+      "Razinas nuplaukite karštu vandeniu, nusausinkite ir įmaišykite.",
+      "Uždenkite dubenį ir palikite šiltoje vietoje 45–60 minučių, kol tešla pakils ir pasipūs.",
+      "Keptuvę įkaitinkite ant vidutinės ugnies su aliejumi. Dėkite po šaukštą tešlos ir kepkite 2–3 minutes iš kiekvienos pusės, kol gražiai paruduos.",
+      "Patiekite šiltus su grietine ar uogiene."
+    ],
+    "tips_lt": [
+      "Pienas turi būti drungnas, ne karštas – karštas užmuša mieles.",
+      "Tešla turi pasikelti bent iki pusantro karto."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 400,
+    "protein_g": 11,
+    "source_url": "https://www.lamaistas.lt/receptas/mieliniai-blynai-su-razinomis-19030"
+  },
+  {
+    "id": "saksuka",
+    "name_lt": "Šakšuka – kiaušinienė pomidorų padaže",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 10,
+    "cook_minutes": 25,
+    "total_minutes": 35,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Plati keptuvė su dangčiu",
+      "Peilis",
+      "Šaukštas"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 6,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "konservuoti-pomidorai",
+        "qty": 800,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "paprikos",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 3,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "paprika",
+        "qty": 4,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kmynai",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 4,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Svogūną ir papriką supjaustykite smulkiais kubeliais, česnaką sukapokite.",
+      "Plačioje keptuvėje ant vidutinės ugnies įkaitinkite aliejų. Kepkite svogūną ir papriką apie 6 minutes, kol suminkštės.",
+      "Įmaišykite česnaką, paprikos prieskonį ir kmynus, pakepinkite 1 minutę.",
+      "Supilkite konservuotus pomidorus, pasūdykite, pabarstykite pipirais ir pavirkite ant vidutinės–mažos ugnies apie 10 minučių, kol padažas sutirštės.",
+      "Šaukštu padaže padarykite 6 duobutes ir į kiekvieną įmuškite kiaušinį.",
+      "Uždenkite dangčiu ir kepkite ant mažos ugnies 5–7 minutes, kol baltymas sustings, o trynys liks minkštas.",
+      "Patiekite tiesiai iš keptuvės."
+    ],
+    "tips_lt": [
+      "Kiaušinius įmuškite į duobutes ir dangtį uždenkite – baltymas greitai sustings.",
+      "Patiekite su ruginės duonos riekėmis."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "eggs"
+    ],
+    "kcal": 290,
+    "protein_g": 16,
+    "source_url": "https://www.lamaistas.lt/receptas/saksuka-izraelietiska-kiausiniene-47023"
+  },
+  {
+    "id": "grikiai-su-darzovemis-ir-kiausiniu",
+    "name_lt": "Grikiai su daržovėmis ir minkštai virtu kiaušiniu",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 10,
+    "cook_minutes": 20,
+    "total_minutes": 30,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Puodas",
+      "Keptuvė",
+      "Peilis"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "grikiai",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 4,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "salierai",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "petrazoles",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sojos-padazas",
+        "qty": 20,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 3,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Grikius nuplaukite, supilkite į puodą su 500 ml vandens ir druska. Užvirinkite, uždenkite ir virkite ant mažos ugnies apie 15 minučių.",
+      "Kiaušinius dėkite į verdantį vandenį ir virkite 6–7 minutes, kad tryniai liktų minkšti. Atvėsinkite šaltame vandenyje ir nulupkite.",
+      "Morkas ir salierą supjaustykite smulkiais kubeliais, svogūną – plonais pusžiedžiais.",
+      "Keptuvėje ištirpinkite sviestą ant vidutinės ugnies ir kepkite daržoves 8 minutes, kol suminkštės.",
+      "Sumaišykite grikius su daržovėmis ir sojų padažu.",
+      "Išdėliokite į lėkštes, ant viršaus dėkite perpjautus kiaušinius.",
+      "Pabarstykite petražolėmis ir patiekite."
+    ],
+    "tips_lt": [
+      "Kiaušinių laiką pasirinkite pagal norimą trynio tirštumą.",
+      "Kruopos geriau išsilaiko, jei jų nevirinsite per ilgai."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs",
+      "soy",
+      "celery"
+    ],
+    "kcal": 410,
+    "protein_g": 17,
+    "source_url": "https://www.lamaistas.lt/receptas/grikiai-su-darzovemis-ir-minkstai-virtu-kiausiniu-greitiems-skaniems-ir-maistingiems-pusryciams-58581"
+  },
+  {
+    "id": "vienos-skardos-blynas-su-uogomis",
+    "name_lt": "Vienos skardos blynas su uogomis",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 20,
+    "total_minutes": 35,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Dubuo",
+      "Kepimo skarda",
+      "Kepimo popierius",
+      "Orkaitė"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "pienas",
+        "qty": 300,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "kvietiniai-miltai",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cukrus",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kepimo-milteliai",
+        "qty": 12,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vanilinis-cukrus",
+        "qty": 8,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bananai",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "uogos",
+        "qty": 150,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Orkaitę įkaitinkite iki 200 °C, skardą išklokite kepimo popieriumi.",
+      "Sviestą ištirpinkite ir šiek tiek atvėsinkite.",
+      "Dubenyje sumaišykite miltus, cukrų, kepimo miltelius, vanilinį cukrų ir druską.",
+      "Įmuškite kiaušinius, supilkite pieną ir ištirpintą sviestą, maišykite, kol neliks sausų miltų.",
+      "Tešlą paskleiskite ant skardos.",
+      "Bananą supjaustykite griežinėliais ir kartu su uogomis išdėliokite ant tešlos.",
+      "Kepkite 15–20 minučių, kol viršus pagels, o įsmeigtas dantų krapštukas lieka sausas.",
+      "Atvėsinkite 5 minutes ir pjaustykite kvadratėliais."
+    ],
+    "tips_lt": [
+      "Tešlą išmaišykite tik trumpai.",
+      "Gerai tinka ir šaldytos uogos."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 340,
+    "protein_g": 9,
+    "source_url": "https://www.lamaistas.lt/receptas/vienos-skardos-blynas-orkaiteje-82586"
+  },
+  {
+    "id": "karstieji-sumustiniai-su-cukinijomis",
+    "name_lt": "Karšti sumuštiniai su cukinijomis ir sūriu",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 10,
+    "total_minutes": 25,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Tarka",
+      "Dubuo",
+      "Kepimo skarda",
+      "Orkaitė"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "batonas",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cukinijos",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "fermentinis-suris",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "petrazoles",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "majonezas",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Orkaitę įkaitinkite iki 200 °C.",
+      "Cukiniją sutarkuokite, pasūdykite ir palikite 5 minutes, tada gerai išspauskite skystį.",
+      "Sūrį sutarkuokite, petražoles ir česnaką smulkiai sukapokite.",
+      "Dubenyje sumaišykite cukiniją, pusę sūrio, petražoles, česnaką, majonezą ir pipirus.",
+      "Batono riekes išdėliokite ant skardos ir paskleiskite mišinį.",
+      "Apibarstykite likusiu sūriu.",
+      "Kepkite apie 10 minučių, kol sūris išsilydys ir pasidarys auksinis.",
+      "Patiekite karštus."
+    ],
+    "tips_lt": [
+      "Sutarkavę cukiniją, išspauskite skystį – sumuštiniai bus traškesni.",
+      "Galima kepti ir keptuvėje."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 310,
+    "protein_g": 14,
+    "source_url": "https://www.lamaistas.lt/receptas/karsti-sumustiniai-su-cukinijomis-ir-suriu-83877"
+  },
+  {
+    "id": "brokoliu-ir-surio-keksiukai",
+    "name_lt": "Brokolių, kiaušinių ir sūrio keksiukai",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 25,
+    "total_minutes": 40,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Puodas",
+      "Dubuo",
+      "Keksiukų forma",
+      "Orkaitė"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "brokoliai",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 8,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "fermentinis-suris",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "jogurtas",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunu-laiskai",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 10,
+        "unit": "ml"
+      }
+    ],
+    "steps_lt": [
+      "Orkaitę įkaitinkite iki 180 °C, keksiukų formą patepkite aliejumi.",
+      "Brokolius supjaustykite smulkiais žiedynais ir 3 minutes pavirkite pasūdytame vandenyje. Nusunkite ir atvėsinkite.",
+      "Brokolius smulkiai sukapokite, svogūnų laiškus sukapokite, sūrį sutarkuokite, česnaką suspauskite.",
+      "Dubenyje išplakite kiaušinius su jogurtu, druska ir pipirais.",
+      "Įmaišykite brokolius, svogūnų laiškus, česnaką ir sūrį.",
+      "Masę paskirstykite į formeles iki 3/4 aukščio.",
+      "Kepkite 20–25 minutes, kol keksiukai nuaugs ir viduryje nebeliks skystos masės.",
+      "Prieš traukdami iš formų palaukite 5 minutes."
+    ],
+    "tips_lt": [
+      "Keksiukai skanūs ir šalti – tinka į kelionę.",
+      "Formelės turi būti gerai ištepamos aliejumi."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "milk",
+      "eggs"
+    ],
+    "kcal": 250,
+    "protein_g": 19,
+    "source_url": "https://www.lamaistas.lt/receptas/greiti-brokoliu-ir-surio-keksiukai-61941"
+  },
+  {
+    "id": "kepti-sumustiniai-su-varske-ir-kumpiu",
+    "name_lt": "Kepti sumuštiniai su varške ir kumpiu",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 10,
+    "total_minutes": 25,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Dubuo",
+      "Keptuvė",
+      "Tarka",
+      "Peilis"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "batonas",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "fermentinis-suris",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kumpis",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "varske",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "majonezas",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "krapai",
+        "qty": 10,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 20,
+        "unit": "ml"
+      }
+    ],
+    "steps_lt": [
+      "Sūrį sutarkuokite, kumpį supjaustykite smulkiais kubeliais.",
+      "Krapus ir česnaką smulkiai sukapokite.",
+      "Dubenyje sumaišykite varškę, sūrį, kumpį, majonezą, krapus ir česnaką.",
+      "Batoną supjaustykite riekėmis, kiekvieną storai patepkite mase.",
+      "Keptuvę įkaitinkite ant vidutinės ugnies su aliejumi.",
+      "Dėkite sumuštinius užtepta puse į viršų ir kepkite apie 3–4 minutes, kol apačia taps traški ir auksinė.",
+      "Uždenkite dangčiu 2 minutes, kad sūris išsilydytų.",
+      "Patiekite karštus."
+    ],
+    "tips_lt": [
+      "Keptuvė turi būti vidutinės kaitros, kad sūris spėtų išsilydyti.",
+      "Užtepą galima paruošti iš vakaro."
+    ],
+    "tags": [
+      "contains_pork"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 360,
+    "protein_g": 20,
+    "source_url": "https://www.lamaistas.lt/receptas/kepti-sumustiniai-su-varske-ir-mesyte-62474"
+  },
+  {
+    "id": "kiausiniai-su-skrebuciais",
+    "name_lt": "Kiaušiniai su skrebučiais",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 4,
+    "cook_minutes": 8,
+    "total_minutes": 12,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Keptuvė",
+      "Skrudintuvas",
+      "Mentelė"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 4,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "sumustiniu-duona",
+        "qty": 160,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "petrazoles",
+        "qty": 10,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Paruoškite visus produktus: kiaušinius išimkite iš šaldytuvo, petražoles smulkiai sukapokite.",
+      "Duonos riekes paskrudinkite skrudintuve arba sausoje keptuvėje, kol taps auksinės.",
+      "Karštas riekes patepkite plonu sviesto sluoksniu ir sudėkite ant lėkščių.",
+      "Keptuvėje ištirpinkite likusį sviestą ant vidutinės ugnies.",
+      "Įmuškite kiaušinius vieną po kito ir kepkite apie 3 minutes, kol baltymas taps visiškai baltas, o trynys liks minkštas.",
+      "Pasūdykite ir pabarstykite pipirais.",
+      "Kiaušinius mentele perkelkite ant skrebučių, pabarstykite petražolėmis ir tuoj pat patiekite."
+    ],
+    "tips_lt": [
+      "Norint minkštesnių trynių, kepkite uždengę dangčiu 2 minutes.",
+      "Skrebučius patepkite sviestu dar karštus."
+    ],
+    "tags": [
+      "vegetarian",
+      "greita"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 330,
+    "protein_g": 16
+  },
+  {
+    "id": "minkstai-virti-kiausiniai-su-duona",
+    "name_lt": "Minkštai virti kiaušiniai su duona ir sviestu",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 5,
+    "cook_minutes": 7,
+    "total_minutes": 12,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Puodas",
+      "Šaukštas",
+      "Laikmatis"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 4,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "sumustiniu-duona",
+        "qty": 160,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Puode užvirinkite apie 1,5 l vandens.",
+      "Kiaušinius atsargiai paskandinkite šaukštu, kad neįtrūktų.",
+      "Įjunkite laikmatį: virkite 6 minutes ant vidutinės ugnies.",
+      "Per tą laiką duoną paskrudinkite ir patepkite sviestu.",
+      "Išimkite kiaušinius ir 1 minutei panardinkite į šaltą vandenį.",
+      "Kiaušinį pastatykite į lėkštutę, viršų nukirskite peiliu arba šaukštu.",
+      "Pasūdykite, pabarstykite pipirais ir valgykite šaukšteliu su duona."
+    ],
+    "tips_lt": [
+      "Minkštam tryniui – 6 minutės, kietesniam – 8 minutės.",
+      "Kiaušinius išimkite iš šaldytuvo likus 10 minučių iki virimo, kad neįtrūktų."
+    ],
+    "tags": [
+      "vegetarian",
+      "greita"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 260,
+    "protein_g": 15
+  },
+  {
+    "id": "sumustiniai-su-kumpiu-ir-pomidorais",
+    "name_lt": "Sumuštiniai su kumpiu ir pomidorais",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 8,
+    "cook_minutes": 0,
+    "total_minutes": 8,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Peilis",
+      "Pjaustymo lentelė"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "sumustiniu-duona",
+        "qty": 240,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kumpis",
+        "qty": 160,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pomidorai",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "agurkai",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 1,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Pomidorus ir agurką nuplaukite.",
+      "Pomidorus supjaustykite griežinėliais, agurką – plonais ratukais.",
+      "Duonos riekes patepkite plonu sviesto sluoksniu.",
+      "Ant pusės riekių dėkite kumpį.",
+      "Ant kumpio išdėliokite pomidorų ir agurkų griežinėlius, lengvai pasūdykite ir pabarstykite pipirais.",
+      "Uždenkite kitomis riekėmis, perpjaukite įstrižai ir patiekite."
+    ],
+    "tips_lt": [
+      "Pomidorus pjaustykite aštriu peiliu, kad nespaustumėte sulčių.",
+      "Tinka į darbą ar mokyklą."
+    ],
+    "tags": [
+      "contains_pork",
+      "greita"
+    ],
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "kcal": 330,
+    "protein_g": 18
+  },
+  {
+    "id": "varske-su-grietine-ir-uogiene",
+    "name_lt": "Varškė su grietine ir uogiene",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 5,
+    "cook_minutes": 0,
+    "total_minutes": 5,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Dubenėlis",
+      "Šaukštas"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "varske",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "grietine",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "uogiene",
+        "qty": 80,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Varškę sudėkite į dubenį ir šaukštu sutrinkite, kad neliktų didelių gumulų.",
+      "Įmaišykite grietinę ir išmaišykite iki kreminės tekstūros.",
+      "Masę padalinkite į keturis dubenėlius.",
+      "Ant kiekvieno uždėkite šaukštą uogienės.",
+      "Prieš valgydami lengvai pamaišykite.",
+      "Patiekite iš karto arba trumpai atvėsinkite."
+    ],
+    "tips_lt": [
+      "Jei varškė sausa, įpilkite šlakelį pieno.",
+      "Uogienę galite pakeisti šviežiomis uogomis."
+    ],
+    "tags": [
+      "vegetarian",
+      "greita"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "kcal": 330,
+    "protein_g": 24
+  },
+  {
+    "id": "kefyras-su-avizomis-ir-obuoliu",
+    "name_lt": "Kefyras su avižiniais dribsniais ir obuoliu",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 10,
+    "cook_minutes": 0,
+    "total_minutes": 10,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Dubuo",
+      "Tarka",
+      "Šaukštas"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "kefyras",
+        "qty": 600,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "avizos",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "obuoliai",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "medus",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cinamonas",
+        "qty": 2,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Obuolius nuplaukite ir sutarkuokite stambia tarka.",
+      "Į keturis dubenėlius suberkite avižinius dribsnius.",
+      "Užpilkite kefyru ir išmaišykite.",
+      "Palikite 5 minutes, kad dribsniai prisigertų.",
+      "Įmaišykite obuolį ir medų.",
+      "Pabarstykite cinamonu ir valgykite."
+    ],
+    "tips_lt": [
+      "Kuo ilgiau dribsniai pastovės, tuo minkštesni bus.",
+      "Galima pridėti saują uogų."
+    ],
+    "tags": [
+      "vegetarian",
+      "greita"
+    ],
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "kcal": 220,
+    "protein_g": 9
+  },
+  {
+    "id": "avizine-kose-mikrobangu-krosnele",
+    "name_lt": "Avižinė košė mikrobangų krosnelėje su bananu",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 5,
+    "cook_minutes": 3,
+    "total_minutes": 8,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Didelis mikrobangoms tinkamas indas",
+      "Šaukštas"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "avizos",
+        "qty": 160,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pienas",
+        "qty": 600,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "bananai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "medus",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cinamonas",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Į didelį mikrobangoms tinkamą indą suberkite dribsnius ir žiupsnelį druskos.",
+      "Supilkite pieną ir išmaišykite.",
+      "Šildykite mikrobangų krosnelėje 90 sekundžių ant didžiausios galios.",
+      "Išimkite, išmaišykite ir šildykite dar 60–90 sekundžių, kol košė sutirštės.",
+      "Bananus supjaustykite griežinėliais.",
+      "Košę išdalinkite į dubenėlius, papuoškite bananais.",
+      "Apšlakstykite medumi ir pabarstykite cinamonu."
+    ],
+    "tips_lt": [
+      "Indas turi būti pakankamai didelis – košė pakyla.",
+      "Po pirmųjų 90 sekundžių išmaišykite."
+    ],
+    "tags": [
+      "vegetarian",
+      "greita"
+    ],
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "kcal": 330,
+    "protein_g": 12
+  },
+  {
+    "id": "karstieji-sumustiniai-su-kumpiu-ir-suriu",
+    "name_lt": "Karšti sumuštiniai su kumpiu ir sūriu",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 6,
+    "cook_minutes": 6,
+    "total_minutes": 12,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Keptuvė",
+      "Tarka",
+      "Mentelė"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "sumustiniu-duona",
+        "qty": 240,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kumpis",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "fermentinis-suris",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 20,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Sūrį sutarkuokite.",
+      "Pusę duonos riekių dėkite ant lentelės ir uždėkite kumpio.",
+      "Ant kumpio paskleiskite tarkuotą sūrį.",
+      "Uždenkite likusiomis riekėmis ir lengvai prispauskite.",
+      "Keptuvėje ištirpinkite sviestą ant vidutinės ugnies, dėkite sumuštinius.",
+      "Kepkite apie 3 minutes, kol apačia pagels, apverskite ir kepkite dar 2–3 minutes, kol sūris išsilydys.",
+      "Perpjaukite pusiau ir patiekite karštus."
+    ],
+    "tips_lt": [
+      "Kepkite ant vidutinės ugnies – per stipri paskrudins duoną, bet sūris neišsilydys.",
+      "Galima kepti ir skrudintuve."
+    ],
+    "tags": [
+      "contains_pork",
+      "greita"
+    ],
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "kcal": 390,
+    "protein_g": 22
+  },
+  {
+    "id": "greiti-bananu-ir-avizu-blyneliai",
+    "name_lt": "Greiti bananų ir avižų blyneliai",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 7,
+    "cook_minutes": 8,
+    "total_minutes": 15,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Dubuo",
+      "Šakutė",
+      "Keptuvė",
+      "Mentelė"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "bananai",
+        "qty": 3,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "avizos",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 15,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "cinamonas",
+        "qty": 2,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Bananus nulupkite ir šakute sutrinkite dubenyje iki košės.",
+      "Įmuškite kiaušinius ir išmaišykite.",
+      "Suberkite avižinius dribsnius ir cinamoną, išmaišykite ir palikite 3 minutes.",
+      "Keptuvę su aliejumi įkaitinkite ant vidutinės ugnies.",
+      "Šaukštu dėkite tešlą mažomis krūvelėmis.",
+      "Kepkite apie 2 minutes, kol apačia taps auksinė, atsargiai apverskite ir kepkite dar 1–2 minutes.",
+      "Patiekite šiltus."
+    ],
+    "tips_lt": [
+      "Blynai labai minkšti – neverskite jų per anksti.",
+      "Gerai tinka ir mažesni blyneliai."
+    ],
+    "tags": [
+      "vegetarian",
+      "greita"
+    ],
+    "allergens": [
+      "gluten",
+      "eggs"
+    ],
+    "kcal": 270,
+    "protein_g": 9
+  },
+  {
+    "id": "sumustiniai-su-tunu-ir-agurku",
+    "name_lt": "Sumuštiniai su tunu ir agurku",
+    "meal": "dinner",
+    "servings": 4,
+    "prep_minutes": 10,
+    "cook_minutes": 0,
+    "total_minutes": 10,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Šakutė",
+      "Dubuo",
+      "Peilis"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "sumustiniu-duona",
+        "qty": 240,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "tunas-konservuotas",
+        "qty": 160,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "agurkai",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "majonezas",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunu-laiskai",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Tuną nusausinkite ir šakute sutrinkite dubenyje.",
+      "Svogūnų laiškus smulkiai sukapokite.",
+      "Į tuną įmaišykite majonezą, svogūnų laiškus ir pipirus.",
+      "Agurką supjaustykite plonais griežinėliais.",
+      "Duonos riekes paskrudinkite, jei norite.",
+      "Ant pusės riekių paskleiskite tuno masę, uždėkite agurkų ir uždenkite kitomis riekėmis.",
+      "Perpjaukite pusiau ir patiekite."
+    ],
+    "tips_lt": [
+      "Tuną gerai nusausinkite, kad duona nesušlaptų.",
+      "Galima pridėti kelis kukurūzų grūdus."
+    ],
+    "tags": [
+      "contains_fish",
+      "greita"
+    ],
+    "allergens": [
+      "gluten",
+      "eggs",
+      "fish"
+    ],
+    "kcal": 340,
+    "protein_g": 20
+  },
+  {
+    "id": "fetos-salotos-su-pomidorais-ir-agurkais",
+    "name_lt": "Fetos salotos su pomidorais ir agurkais",
+    "meal": "dinner",
+    "servings": 4,
+    "prep_minutes": 10,
+    "cook_minutes": 0,
+    "total_minutes": 10,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Dubuo",
+      "Peilis",
+      "Pjaustymo lentelė"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "fetos-suris",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pomidorai",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "agurkai",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 1,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Pomidorus ir agurkus nuplaukite.",
+      "Pomidorus supjaustykite stambiais gabalais, agurkus – pusmėnuliais.",
+      "Svogūną supjaustykite plonais pusžiedžiais.",
+      "Visas daržoves sudėkite į dubenį.",
+      "Fetą sugniaužykite ar supjaustykite kubeliais ir dėkite ant viršaus.",
+      "Apšlakstykite aliejumi, lengvai pasūdykite ir pabarstykite pipirais.",
+      "Švelniai pamaišykite ir patiekite."
+    ],
+    "tips_lt": [
+      "Salotas sūdykite saikingai – feta jau sūri.",
+      "Patiekite su duonos riekėmis."
+    ],
+    "tags": [
+      "vegetarian",
+      "greita"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "kcal": 230,
+    "protein_g": 9
+  },
+  {
+    "id": "sumustiniai-su-kreminiu-suriu-ir-ridikeliais",
+    "name_lt": "Sumuštiniai su kreminiu sūriu ir ridikėliais",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 8,
+    "cook_minutes": 0,
+    "total_minutes": 8,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Peilis",
+      "Pjaustymo lentelė"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "rugins-duona",
+        "qty": 240,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kreminis-suris",
+        "qty": 160,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "ridikeliai",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunu-laiskai",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Ridikėlius nuplaukite, nupjaukite galiukus.",
+      "Ridikėlius supjaustykite plonais griežinėliais.",
+      "Svogūnų laiškus smulkiai sukapokite.",
+      "Duonos riekes storai patepkite kreminiu sūriu.",
+      "Ant sūrio išdėliokite ridikėlių griežinėlius.",
+      "Pabarstykite svogūnų laiškais ir žiupsneliu druskos, patiekite."
+    ],
+    "tips_lt": [
+      "Ridikėlius pjaustykite labai plonai.",
+      "Galima pabarstyti krapais."
+    ],
+    "tags": [
+      "vegetarian",
+      "greita"
+    ],
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "kcal": 250,
+    "protein_g": 9
+  },
+  {
+    "id": "varske-su-bananu-ir-kakava",
+    "name_lt": "Varškė su bananu ir kakava",
+    "meal": "breakfast",
+    "servings": 4,
+    "prep_minutes": 7,
+    "cook_minutes": 0,
+    "total_minutes": 7,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Dubuo",
+      "Šakutė"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "varske",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bananai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "kakava",
+        "qty": 12,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "medus",
+        "qty": 20,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Bananus nulupkite ir supjaustykite griežinėliais.",
+      "Varškę šakute gerai sutrinkite dubenyje.",
+      "Įmaišykite kakavą ir medų, kol masė taps tolygiai ruda.",
+      "Masę padalinkite į keturis dubenėlius.",
+      "Ant viršaus išdėliokite bananų griežinėlius.",
+      "Patiekite iš karto arba atvėsinkite."
+    ],
+    "tips_lt": [
+      "Jei norite saldžiau, įdėkite daugiau medaus.",
+      "Tinka ir kaip desertas."
+    ],
+    "tags": [
+      "vegetarian",
+      "greita"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "kcal": 220,
+    "protein_g": 19
+  },
+  {
+    "id": "burokeliu-sriuba-su-avinzirniais",
+    "name_lt": "Burokėlių sriuba su avinžirniais",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 35,
+    "total_minutes": 50,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Puodas",
+      "Peilis",
+      "Šaukštas"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "sultinio-kubeliai",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "burokeliai",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "avinzirniai",
+        "qty": 240,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pomidoru-pasta",
+        "qty": 45,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 15,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "paprika",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kmynai",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "actas",
+        "qty": 15,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 4,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Burokėlius, morkas ir bulves nulupkite ir supjaustykite nedideliais kubeliais, svogūną – smulkiai.",
+      "Puode ant vidutinės ugnies įkaitinkite aliejų ir kepkite svogūną 4 minutes, kol taps skaidrus.",
+      "Įmaišykite pomidorų pastą, paprikos prieskonį, kmynus ir smulkintą česnaką, pakepinkite 1 minutę.",
+      "Sudėkite burokėlius, morkas ir bulves, užpilkite apie 1,2 l vandens ir įmeskite sultinio kubelį.",
+      "Užvirinkite, sumažinkite ugnį ir virkite 20 minučių, kol daržovės suminkštės.",
+      "Įdėkite nuplautus avinžirnius ir virkite dar 5 minutes.",
+      "Įpilkite actą, pasūdykite ir paragaukite.",
+      "Patiekite karštą."
+    ],
+    "tips_lt": [
+      "Actą dėkite pabaigoje – spalva bus ryškesnė.",
+      "Sriuba skanesnė kitą dieną."
+    ],
+    "tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "gluten",
+      "soy",
+      "celery"
+    ],
+    "kcal": 260,
+    "protein_g": 10,
+    "source_url": "https://www.lamaistas.lt/receptas/burokeliu-sriuba-su-avinzirniais-82133"
+  },
+  {
+    "id": "grikiu-sriuba-su-vistienos-kukuliukais",
+    "name_lt": "Grikių sriuba su vištienos kukuliukais",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 50,
+    "total_minutes": 70,
+    "difficulty_lt": "Vidutinė",
+    "tools_lt": [
+      "Puodas",
+      "Dubuo",
+      "Šaukštas"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "sultinio-kubeliai",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "grietinele",
+        "qty": 200,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "grikiai",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "salierai",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 3,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "lauro-lapai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "vistienos-farsas",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "fermentinis-suris",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "dziuveseliai",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Faršą išmaišykite su kiaušiniu, tarkuotu sūriu, džiūvėsėliais, pusės česnako kiekiu, druska ir pipirais.",
+      "Suformuokite nedidelius kukuliukus ir padėkite į šalį.",
+      "Svogūną, morkas, saliero stiebus ir bulves supjaustykite kubeliais.",
+      "Puode ant vidutinės ugnies kepkite svogūną, morkas ir salierą su aliejumi 6 minutes.",
+      "Įdėkite likusį česnaką, užpilkite 1,5 l vandens, įmeskite sultinio kubelį, lauro lapus, grikius ir bulves. Užvirinkite.",
+      "Sumažinkite ugnį ir virkite 10 minučių, tada įleiskite kukuliukus.",
+      "Virkite dar 15 minučių, kol kukuliukai iškils, o grikiai ir bulvės suminkštės.",
+      "Supilkite grietinėlę, pašildykite 2 minutes ir patiekite."
+    ],
+    "tips_lt": [
+      "Kukuliukus formuokite drėgnomis rankomis.",
+      "Grietinėlę pilkite pabaigoje."
+    ],
+    "tags": [
+      "contains_poultry"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs",
+      "soy",
+      "celery"
+    ],
+    "kcal": 420,
+    "protein_g": 26,
+    "source_url": "https://www.lamaistas.lt/receptas/grikiu-sriuba-su-vistienos-kukuliukais-87793"
+  },
+  {
+    "id": "moliugu-ir-pupeliu-sriuba",
+    "name_lt": "Moliūgų ir pupelių sriuba",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 30,
+    "total_minutes": 45,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Puodas",
+      "Panardinamasis blenderis"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "sultinio-kubeliai",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "moliugai",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pupeles",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "grietinele",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "fermentinis-suris",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "salierai",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 3,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "spinatai",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "paprika",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Moliūgą nulupkite ir supjaustykite kubeliais, svogūną ir salierą smulkiai supjaustykite.",
+      "Puode ant vidutinės ugnies įkaitinkite aliejų ir kepkite svogūną su saleru 5 minutes.",
+      "Dėkite česnaką ir paprikos prieskonį, pakepinkite 1 minutę.",
+      "Sudėkite moliūgą, užpilkite 1 l vandens, įmeskite sultinio kubelį ir virkite 15 minučių, kol moliūgas suminkštės.",
+      "Įdėkite nusunktas pupeles ir pavirkite 5 minutes.",
+      "Pusę sriubos sutrinkite blenderiu, kad ji taptų tiršta, o dalis pupelių liktų sveikų.",
+      "Įmaišykite grietinėlę ir špinatus, pavirkite 2 minutes, kol špinatai suglebs.",
+      "Patiekite pabarstę tarkuotu sūriu ir pipirais."
+    ],
+    "tips_lt": [
+      "Pupeles galite įmaišyti ir nesutrintas, kad sriuba būtų stambesnė.",
+      "Špinatus dėkite paskutinius."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "soy",
+      "celery"
+    ],
+    "kcal": 330,
+    "protein_g": 13,
+    "source_url": "https://www.lamaistas.lt/receptas/moliugu-sriuba-su-pupelemis-84365"
+  },
+  {
+    "id": "lasisos-sriuba-su-bulvemis-ir-krapais",
+    "name_lt": "Lašišos sriuba su bulvėmis ir krapais",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 30,
+    "total_minutes": 45,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Puodas",
+      "Peilis"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "sultinio-kubeliai",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 560,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "lasisos-file",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 240,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "grietinele",
+        "qty": 200,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "poras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "krapai",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 15,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "lauro-lapai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Bulves ir morkas nulupkite ir supjaustykite kubeliais, porą – žiedeliais, lašišą – kąsnio dydžio gabalėliais.",
+      "Puode ant vidutinės ugnies įkaitinkite aliejų ir pakepinkite porą 3 minutes.",
+      "Sudėkite morkas ir bulves, užpilkite apie 1,5 l vandens, įmeskite sultinio kubelį ir lauro lapus.",
+      "Užvirinkite ir virkite ant vidutinės ugnies apie 15 minučių, kol bulvės beveik minkštos.",
+      "Supilkite grietinėlę ir pašildykite, neleisdami smarkiai virti.",
+      "Įdėkite lašišą ir virkite ant mažos ugnies 5 minutes, kol žuvis taps šviesi ir lengvai skils.",
+      "Pasūdykite, pabarstykite pipirais ir smulkintais krapais.",
+      "Išimkite lauro lapus ir patiekite."
+    ],
+    "tips_lt": [
+      "Žuvį dėkite paskutinę – ji greitai iškepa.",
+      "Pabaigoje paspauskite šiek tiek citrinos."
+    ],
+    "tags": [
+      "contains_fish"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "fish",
+      "soy",
+      "celery"
+    ],
+    "kcal": 420,
+    "protein_g": 28,
+    "source_url": "https://www.lamaistas.lt/receptas/pati-skaniausia-lasisos-sriuba-su-bulvemis-ir-krapais-88174"
+  },
+  {
+    "id": "rugstyniu-sriuba-su-kukuliais",
+    "name_lt": "Rūgštynių sriuba su vištienos kukuliais",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 35,
+    "total_minutes": 55,
+    "difficulty_lt": "Vidutinė",
+    "tools_lt": [
+      "Puodas",
+      "Dubuo",
+      "Šaukštas"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "rugstyne",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 3,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vistienos-farsas",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "manu-kruopos",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "grietine",
+        "qty": 110,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "lauro-lapai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Du kiaušinius kietai išvirkite (10 minučių), atvėsinkite ir nulupkite.",
+      "Faršą išmaišykite su trečiuoju kiaušiniu, manų kruopomis, 1 šaukštu grietinės, druska ir pipirais. Suformuokite smulkius kukulius.",
+      "Bulves, morkas supjaustykite kubeliais, svogūną – smulkiai, rūgštynes stambiai sukapokite.",
+      "Puode ištirpinkite sviestą ant vidutinės ugnies, kepkite svogūną ir morkas 5 minutes.",
+      "Supilkite 1,5 l vandens, dėkite bulves ir lauro lapus, užvirinkite ir virkite 10 minučių.",
+      "Įleiskite kukulius ir virkite dar 10 minučių.",
+      "Suberkite rūgštynes ir virkite 3 minutes.",
+      "Pasūdykite, patiekite su perpjautu kiaušiniu ir likusia grietine."
+    ],
+    "tips_lt": [
+      "Rūgštynes dėkite paskutines, kad nepabustų spalva.",
+      "Patiekite su kietai virtais kiaušiniais."
+    ],
+    "tags": [
+      "contains_poultry"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 410,
+    "protein_g": 27,
+    "source_url": "https://www.lamaistas.lt/receptas/rugstyniu-sriuba-su-paukstienos-kukuliais-87638"
+  },
+  {
+    "id": "salta-ridikeliu-sriuba",
+    "name_lt": "Šalta ridikėlių sriuba",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 0,
+    "total_minutes": 15,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Dubuo",
+      "Peilis",
+      "Tarka"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "kefyras",
+        "qty": 1000,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "ridikeliai",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "agurkai",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "krapai",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunu-laiskai",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "citrina",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 4,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Ridikėlius ir agurkus nuplaukite.",
+      "Ridikėlius ir agurkus sutarkuokite stambia tarka arba supjaustykite smulkiais šiaudeliais.",
+      "Krapus ir svogūnų laiškus smulkiai sukapokite.",
+      "Dideliame dubenyje sumaišykite daržoves ir žalumynus.",
+      "Užpilkite kefyru ir išmaišykite.",
+      "Pasūdykite, pabarstykite pipirais ir įspauskite citrinos sulčių.",
+      "Palaikykite šaldytuve bent 20 minučių ir patiekite šaltą."
+    ],
+    "tips_lt": [
+      "Sriuba skanesnė gerai atšaldyta.",
+      "Patiekite su karštomis bulvėmis."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "kcal": 120,
+    "protein_g": 7,
+    "source_url": "https://www.lamaistas.lt/receptas/salta-ridikeliu-sriuba-39524"
+  },
+  {
+    "id": "pievagrybiu-ir-ryziu-sriuba",
+    "name_lt": "Tiršta pievagrybių ir ryžių sriuba",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 40,
+    "total_minutes": 55,
+    "difficulty_lt": "Vidutinė",
+    "tools_lt": [
+      "Puodas",
+      "Keptuvė",
+      "Peilis"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "sultinio-kubeliai",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "pievagrybiai",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "ryziai",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "grietinele",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "salierai",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 4,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "kvietiniai-miltai",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "paprika",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "majoranas",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "krapai",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 4,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Svogūną, morką ir salierą smulkiai supjaustykite, pievagrybius supjaustykite griežinėliais.",
+      "Dideliame puode ištirpinkite sviestą su aliejumi ant vidutinės ugnies ir kepkite svogūną, morką ir salierą 6 minutes.",
+      "Dėkite grybus ir kepkite 8 minutes, kol skystis išgaruos ir grybai paruduos.",
+      "Įmaišykite česnaką, paprikos prieskonį, raudonėlį ir miltus, kepkite 1 minutę.",
+      "Pamažu supilkite 1,3 l vandens, įmeskite sultinio kubelį ir užvirinkite.",
+      "Suberkite nuplautus ryžius, sumažinkite ugnį ir virkite 20 minučių, kol ryžiai suminkštės.",
+      "Supilkite grietinėlę, pasūdykite, pabarstykite pipirais ir krapais ir pašildykite 2 minutes.",
+      "Patiekite karštą."
+    ],
+    "tips_lt": [
+      "Miltai sriubai suteikia kremiškumo.",
+      "Grybus kepkite nesutalpindami keptuvėje."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "soy",
+      "celery"
+    ],
+    "kcal": 380,
+    "protein_g": 12,
+    "source_url": "https://www.lamaistas.lt/receptas/tirsta-pievagrybiu-ryziu-sriuba-82046"
+  },
+  {
+    "id": "vistienos-ir-ryziu-sriuba",
+    "name_lt": "Tiršta vištienos ir ryžių sriuba",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 55,
+    "total_minutes": 70,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Didelis puodas",
+      "Peilis",
+      "Šaukštas"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "vistiena",
+        "qty": 700,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "ryziai",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "grietinele",
+        "qty": 60,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "lauro-lapai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 2,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Vištieną užpilkite 2 l šalto vandens ir užvirinkite, nugraibykite putas.",
+      "Įdėkite lauro lapus, nuluptą svogūną ir virkite ant mažos ugnies apie 30 minučių.",
+      "Bulves ir morkas nulupkite ir supjaustykite kubeliais.",
+      "Išimkite vištieną, atvėsinkite, nuimkite mėsą nuo kaulų.",
+      "Į sultinį dėkite daržoves ir nuplautus ryžius, virkite 15 minučių.",
+      "Grąžinkite mėsą ir supilkite grietinėlę, pašildykite 3 minutes.",
+      "Pasūdykite, pabarstykite pipirais, išimkite lauro lapus.",
+      "Patiekite karštą."
+    ],
+    "tips_lt": [
+      "Putas nugraibykite iš pradžių.",
+      "Ryžiai sriuboje pučia – skystį galima papildyti."
+    ],
+    "tags": [
+      "contains_poultry"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "kcal": 380,
+    "protein_g": 30,
+    "source_url": "https://www.lamaistas.lt/receptas/tirsta-vistienos-ir-ryziu-sriuba-61710"
+  },
+  {
+    "id": "trinta-pievagrybiu-sriuba",
+    "name_lt": "Trinta pievagrybių sriuba per 20 minučių",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 10,
+    "cook_minutes": 20,
+    "total_minutes": 30,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Puodas",
+      "Panardinamasis blenderis"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "pievagrybiai",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "bulves",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "grietinele",
+        "qty": 100,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "sultinio-kubeliai",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Svogūną ir česnaką smulkiai supjaustykite, bulves nulupkite ir supjaustykite kubeliais, grybus – griežinėliais.",
+      "Puode ištirpinkite sviestą ant vidutinės ugnies, kepkite svogūną 3 minutes.",
+      "Dėkite grybus ir kepkite 6 minutes, kol jie paruduos, įmaišykite česnaką.",
+      "Sudėkite bulves, užpilkite 800 ml vandens ir įmeskite sultinio kubelį.",
+      "Užvirinkite ir virkite apie 12 minučių, kol bulvės suminkštės.",
+      "Sutrinkite sriubą blenderiu iki vientisos masės.",
+      "Įpilkite grietinėlę, pasūdykite ir pabarstykite pipirais, pašildykite neleisdami virti.",
+      "Patiekite karštą."
+    ],
+    "tips_lt": [
+      "Grybus kepkite, kol paruduos – bus gardesnė.",
+      "Papuoškite keliais pakepintais grybais."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "soy",
+      "celery"
+    ],
+    "kcal": 310,
+    "protein_g": 8,
+    "source_url": "https://www.lamaistas.lt/receptas/trinta-pievagrybiu-sriuba-per-20-minuciu-59271"
+  },
+  {
+    "id": "gaspacho",
+    "name_lt": "Ispaniškas gaspačo",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 25,
+    "cook_minutes": 0,
+    "total_minutes": 25,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Blenderis",
+      "Peilis",
+      "Dubuo"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "konservuoti-pomidorai",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pomidoru-pasta",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sumustiniu-duona",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "actas",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "cukrus",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "paprikos",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "agurkai",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 2,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "salierai",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Daržoves nuplaukite, svogūną, papriką, agurką ir salierą stambiai supjaustykite.",
+      "Duoną pamirkykite 3 minutes vandenyje ir išspauskite.",
+      "Į blenderį sudėkite pomidorus, pomidorų pastą, daržoves, česnaką, duoną, actą, cukrų, druską ir pipirus.",
+      "Sutrinkite iki visiškai vientisos masės, trinkite 1–2 minutes.",
+      "Lėtai pilkite aliejų ir dar kartą trumpai sutrinkite.",
+      "Paragaukite, pataisykite druską ar actą.",
+      "Atvėsinkite šaldytuve bent 1 valandą.",
+      "Patiekite šaltą su šlakeliu aliejaus."
+    ],
+    "tips_lt": [
+      "Gaspačas turi būti šaltas – atvėsinkite bent valandą.",
+      "Patiekite su kubeliais agurko ir paprikos."
+    ],
+    "tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "gluten",
+      "celery"
+    ],
+    "kcal": 180,
+    "protein_g": 4,
+    "source_url": "https://www.lamaistas.lt/receptas/ispaniskas-gaspaco-88012"
+  },
+  {
+    "id": "agurku-ir-kreminio-surio-uztepele",
+    "name_lt": "Agurkų ir kreminio sūrio užtepėlė",
+    "meal": "snack",
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 0,
+    "total_minutes": 15,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Dubuo",
+      "Tarka",
+      "Peilis"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "kreminis-suris",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "agurkai",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunu-laiskai",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 1,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "rugins-duona",
+        "qty": 200,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Agurką nuplaukite ir sutarkuokite stambia tarka.",
+      "Tarkuotą agurką suspauskite rankomis arba per marlę, kad išbėgtų skystis.",
+      "Svogūnų laiškus smulkiai sukapokite.",
+      "Dubenyje sumaišykite kreminį sūrį su agurku ir laiškais.",
+      "Lengvai pasūdykite ir paragaukite.",
+      "Ruginę duoną supjaustykite riekėmis ir (jei norite) paskrudinkite.",
+      "Užtepkite užtepėlę ant duonos ir patiekite."
+    ],
+    "tips_lt": [
+      "Agurką sutarkavę, išspauskite sultis – užtepėlė bus tankesnė.",
+      "Tinka ir kaip padažas daržovėms."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "kcal": 190,
+    "protein_g": 7,
+    "source_url": "https://www.lamaistas.lt/receptas/agurku-kreminio-surio-uztepele-83789"
+  },
+  {
+    "id": "cukiniju-kamuoliukai-orkaiteje",
+    "name_lt": "Cukinijų kamuoliukai orkaitėje su jogurto padažu",
+    "meal": "snack",
+    "servings": 4,
+    "prep_minutes": 25,
+    "cook_minutes": 25,
+    "total_minutes": 50,
+    "difficulty_lt": "Vidutinė",
+    "tools_lt": [
+      "Tarka",
+      "Dubuo",
+      "Kepimo skarda",
+      "Orkaitė"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "cukinijos",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "fermentinis-suris",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "dziuveseliai",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 5,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "petrazoles",
+        "qty": 5,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "jogurtas",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "krapai",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Orkaitę įkaitinkite iki 200 °C, skardą išklokite kepimo popieriumi.",
+      "Cukiniją sutarkuokite, pasūdykite, palaikykite 5 minutes ir labai gerai išspauskite.",
+      "Sūrį sutarkuokite, 3 česnako skilteles sukapokite.",
+      "Dubenyje sumaišykite cukiniją, sūrį, džiūvėsėlius, kiaušinį, česnaką, petražoles ir pipirus.",
+      "Šlapiomis rankomis suformuokite riešuto dydžio kamuoliukus ir dėkite ant skardos.",
+      "Kepkite apie 20–25 minutes, kol aplinkui paruduos.",
+      "Padažui sumaišykite jogurtą su 2 susmulkintomis česnako skiltelėmis, krapais ir druska.",
+      "Patiekite kamuoliukus su padažu."
+    ],
+    "tips_lt": [
+      "Cukinijas būtinai išspauskite, kitaip kamuoliukai nesilaikys.",
+      "Padažą palaikykite šaldytuve."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 190,
+    "protein_g": 11,
+    "source_url": "https://www.lamaistas.lt/receptas/cukiniju-kamuoliukai-orkaiteje-64544"
+  },
+  {
+    "id": "greitai-marinuoti-ridikeliai",
+    "name_lt": "Greitai marinuoti ridikėliai",
+    "meal": "snack",
+    "servings": 4,
+    "prep_minutes": 65,
+    "cook_minutes": 5,
+    "total_minutes": 70,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Puodelis",
+      "Stiklainis",
+      "Peilis"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "ridikeliai",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "actas",
+        "qty": 160,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "cukrus",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Ridikėlius nuplaukite, nupjaukite galiukus ir supjaustykite plonais griežinėliais.",
+      "Česnaką supjaustykite plonomis plokštelėmis.",
+      "Puode sumaišykite actą, 500 ml vandens, cukrų ir druską, pakaitinkite, kol cukrus ištirps, bet neužvirkite.",
+      "Ridikėlius ir česnaką sudėkite į stiklainį, pabarstykite pipirais.",
+      "Užpilkite karštą marinatą, kad apsemtų visus ridikėlius.",
+      "Atvėsinkite, uždenkite ir palaikykite šaldytuve bent 1 valandą.",
+      "Patiekite kaip užkandį ar priedą."
+    ],
+    "tips_lt": [
+      "Marinuoti ridikėliai tinka prie sumuštinių ir salotų.",
+      "Šaldytuve išsilaiko iki 5 dienų."
+    ],
+    "tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [],
+    "kcal": 25,
+    "protein_g": 1,
+    "source_url": "https://www.lamaistas.lt/receptas/greitai-marinuoti-ridikeliai-59987"
+  },
+  {
+    "id": "kepta-duona-su-surio-padazu",
+    "name_lt": "Kepta duona su sūrio ir česnako padažu",
+    "meal": "snack",
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 10,
+    "total_minutes": 30,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Keptuvė",
+      "Tarka",
+      "Dubuo"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "rugins-duona",
+        "qty": 450,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 60,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "fermentinis-suris",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kreminis-suris",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "majonezas",
+        "qty": 45,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 3,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Duoną supjaustykite pailgais lazdelių pavidalo gabalėliais, maždaug 1 cm storio.",
+      "Sūrį sutarkuokite, česnaką sutrinkite ar suspauskite.",
+      "Dubenyje sumaišykite kreminį sūrį, tarkuotą sūrį, majonezą, česnaką ir 2 šaukštus vandens, kol masė taps lygi.",
+      "Keptuvėje ant vidutinės–didelės ugnies įkaitinkite aliejų.",
+      "Duonos gabalėlius kepkite partijomis po 2–3 minutes, kol taps traškūs ir auksiniai.",
+      "Iškeptus dėkite ant popierinio rankšluosčio, kad nuvarvėtų aliejus.",
+      "Patiekite karštus su padažu."
+    ],
+    "tips_lt": [
+      "Padažas skaniausias, kai duona dar karšta.",
+      "Duoną kepkite nedideliuose kiekiuose."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 450,
+    "protein_g": 12,
+    "source_url": "https://www.lamaistas.lt/receptas/kepta-duona-su-surio-majonezo-padazu-11978"
+  },
+  {
+    "id": "kepti-burokeliai-orkaiteje",
+    "name_lt": "Orkaitėje kepti burokėliai su česnaku",
+    "meal": "snack",
+    "servings": 4,
+    "prep_minutes": 65,
+    "cook_minutes": 10,
+    "total_minutes": 75,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Orkaitė",
+      "Kepimo forma",
+      "Folija",
+      "Peilis"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "burokeliai",
+        "qty": 600,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "actas",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "citrina",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "cesnakai",
+        "qty": 3,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Orkaitę įkaitinkite iki 200 °C.",
+      "Burokėlius nuplaukite, nulupkite ir supjaustykite griežinėliais ar skiltelėmis.",
+      "Česnaką smulkiai sukapokite, citriną išspauskite.",
+      "Dideliame dubenyje sumaišykite aliejų, actą, citrinos sultis, česnaką, druską ir pipirus.",
+      "Burokėlius apvoliokite padaže ir sudėkite į formą vienu sluoksniu.",
+      "Uždenkite folija ir kepkite 30 minučių, tada nuimkite foliją ir kepkite dar 20–25 minutes, kol minkšti ir šiek tiek apskrudę.",
+      "Peiliu patikrinkite minkštumą ir patiekite."
+    ],
+    "tips_lt": [
+      "Kepimo laikas priklauso nuo burokėlių dydžio.",
+      "Skanūs ir šalti kaip salotos."
+    ],
+    "tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [],
+    "kcal": 120,
+    "protein_g": 2,
+    "source_url": "https://www.lamaistas.lt/receptas/labai-skanus-orkaiteje-kepti-burokeliai-56367"
+  },
+  {
+    "id": "traskus-kalafiorai-orkaiteje",
+    "name_lt": "Traškūs kalafiorai orkaitėje",
+    "meal": "snack",
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 20,
+    "total_minutes": 40,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Orkaitė",
+      "Dubuo",
+      "Kepimo skarda"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "ziediniai-kopustai",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 3,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "dziuveseliai",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "fermentinis-suris",
+        "qty": 40,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Orkaitę įkaitinkite iki 220 °C, skardą išklokite kepimo popieriumi.",
+      "Kalafiorą nuplaukite ir išskirstykite į nedidelius žiedynus.",
+      "Sūrį sutarkuokite ir sumaišykite su džiūvėsėliais, druska ir pipirais.",
+      "Kiaušinius išplakite lėkštėje.",
+      "Kiekvieną žiedyną pamerkite į kiaušinį, tada apvoliokite džiūvėsėlių mišinyje.",
+      "Sudėkite ant skardos ir kepkite 20 minučių, kol apskrus ir suminkštės.",
+      "Patiekite karštus."
+    ],
+    "tips_lt": [
+      "Žiedynus gerai apvoliokite džiūvėsėliuose.",
+      "Patiekite su jogurto padažu."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 220,
+    "protein_g": 14,
+    "source_url": "https://www.lamaistas.lt/receptas/traskus-kalafiorai-orkaiteje-62789"
+  },
+  {
+    "id": "krabu-lazdeliu-ir-kiausiniu-salotos",
+    "name_lt": "Krabų lazdelių ir kiaušinių salotos",
+    "meal": "snack",
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 10,
+    "total_minutes": 25,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Puodas",
+      "Dubuo",
+      "Peilis"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "krabu-lazdeles",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "ridikeliai",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 3,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "agurkai",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kukuruzai",
+        "qty": 170,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pomidorai",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "majonezas",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunu-laiskai",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Kiaušinius virkite 10 minučių kietai, atvėsinkite šaltame vandenyje ir nulupkite.",
+      "Krabų lazdeles, ridikėlius, agurkus ir pomidorus supjaustykite kubeliais.",
+      "Kiaušinius sukapokite, svogūnų laiškus smulkiai supjaustykite.",
+      "Kukurūzus nusunkite.",
+      "Visus ingredientus sudėkite į didelį dubenį.",
+      "Įmaišykite majonezą ir pabarstykite pipirais.",
+      "Palaikykite šaldytuve 15 minučių ir patiekite."
+    ],
+    "tips_lt": [
+      "Visus ingredientus supjaustykite panašaus dydžio.",
+      "Salotas pamaišykite prieš pat patiekiant."
+    ],
+    "tags": [
+      "contains_fish"
+    ],
+    "allergens": [
+      "gluten",
+      "eggs",
+      "fish"
+    ],
+    "kcal": 230,
+    "protein_g": 10,
+    "source_url": "https://www.lamaistas.lt/receptas/gaivios-krabu-lazdeliu-ir-kiausiniu-salotos-61802"
+  },
+  {
+    "id": "kalafioro-ir-kiausiniu-salotos",
+    "name_lt": "Kalafioro ir kiaušinių salotos",
+    "meal": "snack",
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 15,
+    "total_minutes": 30,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Puodas",
+      "Dubuo",
+      "Peilis"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "ziediniai-kopustai",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 5,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "rauginti-agurkai",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "salierai",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "majonezas",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunu-laiskai",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "garstycios",
+        "qty": 10,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "paprika",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 2,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Kiaušinius virkite 10 minučių kietai, atvėsinkite šaltame vandenyje ir nulupkite.",
+      "Kalafiorą išskirstykite į smulkius žiedynus ir 4 minutes pavirkite pasūdytame vandenyje, nusunkite ir atvėsinkite.",
+      "Kiaušinius, raugintus agurkus ir salierą supjaustykite smulkiais kubeliais, svogūnų laiškus – smulkiai.",
+      "Dubenyje sumaišykite majonezą, garstyčias, paprikos prieskonį, druską ir pipirus.",
+      "Sudėkite kalafiorą, kiaušinius, agurkus, salierą ir laiškus.",
+      "Švelniai išmaišykite, kad žiedynai nesubyrėtų.",
+      "Palaikykite šaldytuve 15 minučių ir patiekite."
+    ],
+    "tips_lt": [
+      "Kalafiorą virkite tik kelias minutes, kad liktų traškus.",
+      "Salotos skanios su ruginės duonos riekėmis."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "eggs",
+      "celery",
+      "mustard"
+    ],
+    "kcal": 260,
+    "protein_g": 13,
+    "source_url": "https://www.lamaistas.lt/receptas/kalafioro-ir-kiausiniu-salotos-84836"
+  },
+  {
+    "id": "rukytos-vistienos-salotos-su-morkomis",
+    "name_lt": "Rūkytos vištienos salotos su morkomis",
+    "meal": "snack",
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 10,
+    "total_minutes": 30,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Puodas",
+      "Keptuvė",
+      "Dubuo"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "rukyta-vistiena",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 3,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "rauginti-agurkai",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "morkos",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "majonezas",
+        "qty": 30,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "krapai",
+        "qty": 15,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Kiaušinius virkite 10 minučių kietai, atvėsinkite ir nulupkite.",
+      "Morkas sutarkuokite stambia tarka, svogūną smulkiai supjaustykite.",
+      "Keptuvėje ant vidutinės ugnies įkaitinkite aliejų ir 5–6 minutes kepkite svogūną su morkomis, kol suminkštės. Atvėsinkite.",
+      "Vištieną, kiaušinius ir raugintus agurkus supjaustykite kubeliais.",
+      "Sudėkite viską į dubenį, įmaišykite majonezą ir smulkintus krapus.",
+      "Paragaukite ir išmaišykite.",
+      "Atvėsinkite šaldytuve ir patiekite."
+    ],
+    "tips_lt": [
+      "Svogūną trumpai pakepinkite – bus švelnesnis.",
+      "Salotos geriau skonis po 30 minučių šaldytuve."
+    ],
+    "tags": [
+      "contains_poultry"
+    ],
+    "allergens": [
+      "eggs"
+    ],
+    "kcal": 290,
+    "protein_g": 19,
+    "source_url": "https://www.lamaistas.lt/receptas/rukytos-vistienos-salotos-su-morkomis-79844"
+  },
+  {
+    "id": "zuvies-misraine-su-kukuruzais",
+    "name_lt": "Žuvies mišrainė su kukurūzais",
+    "meal": "lunch",
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 20,
+    "total_minutes": 40,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Keptuvė",
+      "Dubuo",
+      "Peilis"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "zuvies-file",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kukuruzai",
+        "qty": 340,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "paprikos",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "majonezas",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "svogunai",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "petrazoles",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "aliejus",
+        "qty": 15,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "druska",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "pipirai",
+        "qty": 1,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Žuvies filė nusausinkite popieriniu rankšluosčiu, pasūdykite ir pabarstykite pipirais.",
+      "Keptuvėje ant vidutinės ugnies įkaitinkite aliejų ir kepkite žuvį po 4–5 minutes iš kiekvienos pusės, kol ji lengvai skils.",
+      "Žuvį visiškai atvėsinkite.",
+      "Papriką ir svogūną supjaustykite smulkiais kubeliais, petražoles sukapokite, kukurūzus nusunkite.",
+      "Žuvį suskaidykite šakute į gabalėlius, pašalinkite kauliukus, jei yra.",
+      "Dubenyje sumaišykite žuvį, kukurūzus, papriką, svogūną ir petražoles.",
+      "Įmaišykite majonezą, pasūdykite ir patiekite."
+    ],
+    "tips_lt": [
+      "Žuvį iškepkite iš vakaro – šalta ji lengviau suyra.",
+      "Pagal skonį įlašinkite citrinos sulčių."
+    ],
+    "tags": [
+      "contains_fish"
+    ],
+    "allergens": [
+      "eggs",
+      "fish"
+    ],
+    "kcal": 340,
+    "protein_g": 27,
+    "source_url": "https://www.lamaistas.lt/receptas/skaniausia-zuvies-misraine-su-kukuruzais-87545"
+  },
+  {
+    "id": "varskes-tinginys-su-obuoliais",
+    "name_lt": "Varškės tinginys su obuoliais",
+    "meal": "snack",
+    "servings": 4,
+    "prep_minutes": 35,
+    "cook_minutes": 5,
+    "total_minutes": 40,
+    "difficulty_lt": "Lengva",
+    "tools_lt": [
+      "Dubuo",
+      "Kočėlas",
+      "Puodas",
+      "Maistinė plėvelė"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "sausainiai",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "varske",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cukrus",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "grietine",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "graikiniai-riesutai",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "obuoliai",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cinamonas",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vanilinis-cukrus",
+        "qty": 8,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Sausainius sudėkite į maišelį ir kočėlu stambiai sutrupinkite.",
+      "Sviestą ištirpinkite ant mažos ugnies ir atvėsinkite.",
+      "Obuolius nulupkite ir supjaustykite smulkiais kubeliais, riešutus stambiai sukapokite.",
+      "Dubenyje sumaišykite varškę, grietinę, cukrų, vanilinį cukrų ir cinamoną.",
+      "Įmaišykite sausainių trupinius, sviestą, obuolius ir riešutus.",
+      "Masę išverskite ant maistinės plėvelės, suformuokite ritinį ir tvirtai suvyniokite.",
+      "Dėkite į šaldytuvą bent 4 valandoms.",
+      "Pjaustykite riekėmis ir patiekite."
+    ],
+    "tips_lt": [
+      "Prieš pjaustydami palaikykite šaldytuve bent 4 valandas.",
+      "Riešutus galite praleisti."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs",
+      "nuts"
+    ],
+    "kcal": 460,
+    "protein_g": 9,
+    "source_url": "https://www.lamaistas.lt/receptas/varskes-tinginys-su-obuoliais-be-kondensuoto-pieno-65354"
+  },
+  {
+    "id": "kefyro-zele-desertas-su-uogomis",
+    "name_lt": "Kefyro želė desertas su uogomis",
+    "meal": "snack",
+    "servings": 4,
+    "prep_minutes": 25,
+    "cook_minutes": 5,
+    "total_minutes": 30,
+    "difficulty_lt": "Vidutinė",
+    "tools_lt": [
+      "Puodelis",
+      "Dubuo",
+      "Plaktuvas",
+      "Formelės"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "kefyras",
+        "qty": 500,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "uogos",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cukrus",
+        "qty": 60,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "zelatina",
+        "qty": 12,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vanilinis-cukrus",
+        "qty": 4,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Želatiną užpilkite 4 šaukštais šalto vandens ir palikite 10 minučių išbrinkti.",
+      "Brinkusią želatiną pašildykite ant mažos ugnies, kol ištirps, neužvirinkite. Šiek tiek atvėsinkite.",
+      "Dubenyje sumaišykite kefyrą, cukrų ir vanilinį cukrų.",
+      "Plonu srautu įmaišykite želatiną ir gerai išmaišykite.",
+      "Uogas išdėliokite į formeles, saują palikite papuošimui.",
+      "Užpilkite kefyro mišiniu.",
+      "Atvėsinkite šaldytuve 3–4 valandas, kol sustings.",
+      "Prieš patiekdami papuoškite uogomis."
+    ],
+    "tips_lt": [
+      "Želatiną tirpinkite nevirindami.",
+      "Desertas stingsta per 3–4 valandas."
+    ],
+    "tags": [],
+    "allergens": [
+      "milk"
+    ],
+    "kcal": 190,
+    "protein_g": 7,
+    "source_url": "https://www.lamaistas.lt/receptas/nostalgiskas-kefyro-zele-desertas-su-uogomis-60320"
+  },
+  {
+    "id": "purus-obuoliu-pyragas",
+    "name_lt": "Purus obuolių pyragas",
+    "meal": "snack",
+    "servings": 4,
+    "prep_minutes": 30,
+    "cook_minutes": 40,
+    "total_minutes": 70,
+    "difficulty_lt": "Vidutinė",
+    "tools_lt": [
+      "Mikseris arba plakiklis",
+      "Kepimo forma",
+      "Orkaitė"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 6,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cukrus",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kvietiniai-miltai",
+        "qty": 190,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "obuoliai",
+        "qty": 700,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "cinamonas",
+        "qty": 3,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "vanilinis-cukrus",
+        "qty": 8,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Orkaitę įkaitinkite iki 180 °C, formą ištepkite sviestu ir pabarstykite miltais.",
+      "Sviestą ištirpinkite ir šiek tiek atvėsinkite.",
+      "Obuolius nulupkite, išimkite sėklalizdžius ir supjaustykite griežinėliais.",
+      "Kiaušinius plakite su cukrumi ir vaniliniu cukrumi 5–6 minutes, kol masė pasidarys šviesi ir stora.",
+      "Atsargiai įmaišykite miltus ir atvėsintą sviestą.",
+      "Į formą supilkite pusę tešlos, dėkite obuolius, pabarstykite cinamonu ir užpilkite likusia tešla.",
+      "Kepkite 35–40 minučių, kol viršus apskrus, o dantų krapštukas lieka sausas.",
+      "Atvėsinkite formoje 10 minučių ir pjaustykite."
+    ],
+    "tips_lt": [
+      "Kiaušinius plakite ilgai – pyragas bus purus.",
+      "Obuolius galite pabarstyti cinamonu."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs"
+    ],
+    "kcal": 390,
+    "protein_g": 8,
+    "source_url": "https://www.lamaistas.lt/receptas/purus-obuoliu-pyragas-11406"
+  },
+  {
+    "id": "trupininis-skruzdelynas",
+    "name_lt": "Trupininis skruzdėlynas",
+    "meal": "snack",
+    "servings": 4,
+    "prep_minutes": 30,
+    "cook_minutes": 30,
+    "total_minutes": 60,
+    "difficulty_lt": "Vidutinė",
+    "tools_lt": [
+      "Dubuo",
+      "Tarka",
+      "Kepimo skarda",
+      "Orkaitė"
+    ],
+    "ingredients": [
+      {
+        "ingredient_id": "kvietiniai-miltai",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "sviestas",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kiausiniai",
+        "qty": 1,
+        "unit": "vnt"
+      },
+      {
+        "ingredient_id": "pienas",
+        "qty": 70,
+        "unit": "ml"
+      },
+      {
+        "ingredient_id": "kepimo-milteliai",
+        "qty": 12,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "kondensuotas-pienas",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "ingredient_id": "graikiniai-riesutai",
+        "qty": 50,
+        "unit": "g"
+      }
+    ],
+    "steps_lt": [
+      "Orkaitę įkaitinkite iki 180 °C, skardą išklokite kepimo popieriumi.",
+      "Šaltą sviestą (100 g) sutarkuokite ir sutrinkite su miltais ir kepimo milteliais, kol gausis trupiniai.",
+      "Įmaišykite kiaušinį ir pieną, išminkykite birią tešlą.",
+      "Tešlą supjaustykite arba sutarkuokite ant skardos ir kepkite 20 minučių, kol paruduos.",
+      "Atvėsinkite ir sutrupinkite smulkiais gabalėliais.",
+      "Likusį sviestą išsukite su sutirštintu pienu iki vientisos kreminės masės.",
+      "Sumaišykite trupinius su kremu ir sukapotais riešutais, sukrūvelėkite į kūgį ar paskleiskite.",
+      "Atvėsinkite šaldytuve 2 valandas ir patiekite."
+    ],
+    "tips_lt": [
+      "Sviestas turi būti šaltas.",
+      "Karamelę paskleiskite tolygiai."
+    ],
+    "tags": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "milk",
+      "eggs",
+      "nuts"
+    ],
+    "kcal": 520,
+    "protein_g": 8,
+    "source_url": "https://www.lamaistas.lt/receptas/skaniausias-vaikystes-desertas-trupininis-skruzdelynas-82948"
+  }
+]
