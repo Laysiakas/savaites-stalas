@@ -306,9 +306,13 @@
   "pack_label": "400 g",
   "prices": {
    "maxima": {
-    "eur": 1.09,
-    "source": "estimate",
-    "verified": false
+    "eur": 1.0,
+    "source": "https://barbora.lt/p/naturalus-jogurtas-vilvi-6-proc-rieb-350-g",
+    "verified": true,
+    "checked_date": "2026-12-05",
+    "product_name": "Natūralus VILVI jogurtas VILVI, 6 % rieb., 350 g",
+    "n_products": 2,
+    "scaled_from_pack": true
    },
    "lidl": {
     "eur": 0.95,
@@ -316,14 +320,22 @@
     "verified": false
    },
    "iki": {
-    "eur": 1.25,
-    "source": "estimate",
-    "verified": false
+    "eur": 0.94,
+    "source": "https://www.lastmile.lt/chain/IKI/product/Naturalus-jogurtas-CLEVER-36percent-rieb-250-g-285231",
+    "verified": true,
+    "checked_date": "2026-12-05",
+    "product_name": "Natūralus jogurtas CLEVER 3,6% rieb., 250 g",
+    "n_products": 1,
+    "scaled_from_pack": true
    },
    "rimi": {
-    "eur": 1.29,
-    "source": "estimate",
-    "verified": false
+    "eur": 1.59,
+    "source": "https://www.rimi.lt/e-parduotuve/lt/produktai/pieno-produktai-ir-kiausiniai/jogurtai-ir-desertai/jogurtai-be-pagardu/naturalus-jogurtas-vilvi-350-g/p/4009746",
+    "verified": true,
+    "checked_date": "2026-12-05",
+    "product_name": "Natūralus jogurtas VILVI, 350 g",
+    "n_products": 1,
+    "scaled_from_pack": true
    },
    "norfa": {
     "eur": 0.89,
@@ -510,9 +522,13 @@
   "pack_label": "300 g",
   "prices": {
    "maxima": {
-    "eur": 2.99,
-    "source": "estimate",
-    "verified": false
+    "eur": 3.5,
+    "source": "https://barbora.lt/p/virtas-klaipedos-kiaulienos-kumpis-i-r-300-g",
+    "verified": true,
+    "checked_date": "2026-12-05",
+    "product_name": "Virtas KLAIPĖDOS kiaulienos kumpis, I r., 300 g",
+    "n_products": 2,
+    "scaled_from_pack": true
    },
    "lidl": {
     "eur": 2.69,
@@ -981,9 +997,12 @@
   "pack_label": "500 g",
   "prices": {
    "maxima": {
-    "eur": 1.49,
-    "source": "estimate",
-    "verified": false
+    "eur": 1.47,
+    "source": "https://barbora.lt/p/sumustiniu-duona-gardesis-500-g",
+    "verified": true,
+    "checked_date": "2026-12-05",
+    "product_name": "Sumuštinių duona GARDĖSIS, 500 g",
+    "n_products": 4
    },
    "lidl": {
     "eur": 1.19,
@@ -992,13 +1011,20 @@
    },
    "iki": {
     "eur": 1.69,
-    "source": "estimate",
-    "verified": false
+    "source": "https://www.lastmile.lt/chain/IKI/product/Sumustiniu-duona-GARDESIO-500-g-73255",
+    "verified": true,
+    "checked_date": "2026-12-05",
+    "product_name": "Sumuštinių duona GARDĖSIO, 500 g",
+    "n_products": 3
    },
    "rimi": {
-    "eur": 1.79,
-    "source": "estimate",
-    "verified": false
+    "eur": 1.52,
+    "source": "https://www.rimi.lt/e-parduotuve/lt/produktai/duonos-gaminiai-/duona/sumustiniu-duona/plik-sumustiniu-duona-klaipedos-duona-450-g/p/4010412",
+    "verified": true,
+    "checked_date": "2026-12-05",
+    "product_name": "Plik. sumuštinių duona KLAIPĖDOS DUONA, 450 g",
+    "n_products": 4,
+    "scaled_from_pack": true
    },
    "norfa": {
     "eur": 1.09,

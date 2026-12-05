@@ -7,9 +7,10 @@
   "pack_label": "500 g",
   "prices": {
    "maxima": {
-    "eur": 1.49,
+    "eur": 1.48,
     "source": "estimate",
-    "verified": false
+    "verified": false,
+    "estimate_note": "iš kainos už vnt. (0,99 / 1,19 €), 500 g ≈ 1,5 vnt.; ne patikrinta pakuotė"
    },
    "lidl": {
     "eur": 1.29,
@@ -22,9 +23,10 @@
     "verified": false
    },
    "rimi": {
-    "eur": 1.69,
+    "eur": 1.78,
     "source": "estimate",
-    "verified": false
+    "verified": false,
+    "estimate_note": "iš kainos už vnt. (0,99 / 1,19 €), 500 g ≈ 1,5 vnt.; ne patikrinta pakuotė"
    },
    "norfa": {
     "eur": 1.19,
@@ -135,29 +137,37 @@
   "pack_label": "400 g",
   "prices": {
    "maxima": {
-    "eur": 7.99,
+    "eur": 9.82,
     "source": "estimate",
-    "verified": false
+    "verified": false,
+    "estimate_note": "pakoreguota ×1.23 pagal patikrintas kitų parduotuvių kainas (buvo 7.99); ne patikrinta"
    },
    "lidl": {
-    "eur": 6.99,
+    "eur": 8.59,
     "source": "estimate",
-    "verified": false
+    "verified": false,
+    "estimate_note": "pakoreguota ×1.23 pagal patikrintas kitų parduotuvių kainas (buvo 6.99); ne patikrinta"
    },
    "iki": {
-    "eur": 8.49,
+    "eur": 10.43,
     "source": "estimate",
-    "verified": false
+    "verified": false,
+    "estimate_note": "pakoreguota ×1.23 pagal patikrintas kitų parduotuvių kainas (buvo 8.49); ne patikrinta"
    },
    "rimi": {
-    "eur": 8.99,
-    "source": "estimate",
-    "verified": false
+    "eur": 13.58,
+    "source": "https://www.rimi.lt/e-parduotuve/lt/produktai/mesa-ir-zuvis-/sviezios-zuvys-ir-juru-gerybes/zuvu-file/lasisu-file-be-kaulu-be-odos-rimi-250-g/p/807654",
+    "verified": true,
+    "checked_date": "2026-12-05",
+    "product_name": "Lašišų filė be kaulų, be odos, RIMI, 250 g",
+    "n_products": 3,
+    "scaled_from_pack": true
    },
    "norfa": {
-    "eur": 7.49,
+    "eur": 9.21,
     "source": "estimate",
-    "verified": false
+    "verified": false,
+    "estimate_note": "pakoreguota ×1.23 pagal patikrintas kitų parduotuvių kainas (buvo 7.49); ne patikrinta"
    }
   },
   "allergens": [

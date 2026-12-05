@@ -49,7 +49,8 @@
   "allergens_verified": true,
   "occasion": [
    "kucios"
-  ]
+  ],
+  "default_pool": false
  },
  {
   "id": "silke-su-morkomis",
@@ -134,12 +135,15 @@
    "Laikykite šaldytuve iki 3 dienų."
   ],
   "may_contain": [
-   "mustard"
+   "mustard",
+   "soy"
   ],
-  "allergens_verified": true,
+  "allergens_verified": false,
   "occasion": [
    "kucios"
-  ]
+  ],
+  "default_pool": false,
+  "check_label": true
  },
  {
   "id": "kuciu-grybai-su-svogunais",
@@ -216,7 +220,8 @@
   "allergens_verified": true,
   "occasion": [
    "kucios"
-  ]
+  ],
+  "default_pool": false
  },
  {
   "id": "kuciu-vinegretas",
@@ -298,11 +303,15 @@
    "Jei turite laiko, burokėlius ir bulves išvirkite iš vakaro.",
    "Jei kopūstai labai rūgštūs, prieš dedant lengvai nuspauskite."
   ],
-  "may_contain": [],
-  "allergens_verified": true,
+  "may_contain": [
+   "mustard"
+  ],
+  "allergens_verified": false,
   "occasion": [
    "kucios"
-  ]
+  ],
+  "default_pool": false,
+  "check_label": true
  },
  {
   "id": "raugintu-kopustu-salotos",
@@ -366,7 +375,8 @@
   "allergens_verified": true,
   "occasion": [
    "kucios"
-  ]
+  ],
+  "default_pool": false
  },
  {
   "id": "spanguoliu-kisielius",
@@ -422,7 +432,8 @@
   "allergens_verified": true,
   "occasion": [
    "kucios"
-  ]
+  ],
+  "default_pool": false
  },
  {
   "id": "dziovintu-vaisiu-kompotas",
@@ -481,7 +492,8 @@
   "allergens_verified": true,
   "occasion": [
    "kucios"
-  ]
+  ],
+  "default_pool": false
  },
  {
   "id": "kuciu-barsciai-su-ausytemis",
@@ -586,7 +598,8 @@
   "allergens_verified": true,
   "occasion": [
    "kucios"
-  ]
+  ],
+  "default_pool": false
  },
  {
   "id": "naminiai-kuciukai",
