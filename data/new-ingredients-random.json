@@ -1,0 +1,782 @@
+[
+  {
+    "id": "aguonos",
+    "name_lt": "Aguonos",
+    "unit": "g",
+    "pack_size": 100,
+    "pack_label": "100 g",
+    "prices": {
+      "maxima": {
+        "eur": 1.29,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 1.09,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 1.49,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 1.55,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 0.99,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "bananai",
+    "name_lt": "Bananai",
+    "unit": "vnt",
+    "pack_size": 1,
+    "pack_label": "1 vnt.",
+    "prices": {
+      "maxima": {
+        "eur": 0.29,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 0.25,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 0.32,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 0.35,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 0.22,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "batonas",
+    "name_lt": "Batonas",
+    "unit": "g",
+    "pack_size": 400,
+    "pack_label": "400 g",
+    "prices": {
+      "maxima": {
+        "eur": 0.79,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 0.69,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 0.89,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 0.89,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 0.59,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "brokoliai",
+    "name_lt": "Brokoliai",
+    "unit": "g",
+    "pack_size": 500,
+    "pack_label": "500 g",
+    "prices": {
+      "maxima": {
+        "eur": 1.59,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 1.39,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 1.79,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 1.89,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 1.29,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "cukinija",
+    "name_lt": "Cukinija",
+    "unit": "g",
+    "pack_size": 500,
+    "pack_label": "500 g",
+    "prices": {
+      "maxima": {
+        "eur": 1.49,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 1.29,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 1.69,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 1.79,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 1.19,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "desreles",
+    "name_lt": "Šviežios kiaulienos dešrelės",
+    "unit": "g",
+    "pack_size": 400,
+    "pack_label": "400 g",
+    "prices": {
+      "maxima": {
+        "eur": 2.79,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 2.49,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 3.19,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 3.29,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 2.29,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "dziovinti-baravykai",
+    "name_lt": "Džiovinti baravykai",
+    "unit": "g",
+    "pack_size": 50,
+    "pack_label": "50 g",
+    "prices": {
+      "maxima": {
+        "eur": 3.49,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 2.99,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 3.99,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 4.19,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 2.79,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "fetos-suris",
+    "name_lt": "Fetos sūris",
+    "unit": "g",
+    "pack_size": 200,
+    "pack_label": "200 g",
+    "prices": {
+      "maxima": {
+        "eur": 2.19,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 1.89,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 2.49,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 2.59,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 1.79,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "jogurtas",
+    "name_lt": "Natūralus jogurtas",
+    "unit": "g",
+    "pack_size": 400,
+    "pack_label": "400 g",
+    "prices": {
+      "maxima": {
+        "eur": 1.09,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 0.95,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 1.25,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 1.29,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 0.89,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "kakava",
+    "name_lt": "Kakavos milteliai",
+    "unit": "g",
+    "pack_size": 200,
+    "pack_label": "200 g",
+    "prices": {
+      "maxima": {
+        "eur": 1.79,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 1.49,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 2.09,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 2.19,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 1.39,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "kondensuotas-pienas",
+    "name_lt": "Saldintas sutirštintas pienas",
+    "unit": "g",
+    "pack_size": 400,
+    "pack_label": "400 g",
+    "prices": {
+      "maxima": {
+        "eur": 1.69,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 1.49,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 1.89,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 1.99,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 1.35,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "konservuoti-pomidorai",
+    "name_lt": "Konservuoti pomidorai",
+    "unit": "g",
+    "pack_size": 400,
+    "pack_label": "400 g",
+    "prices": {
+      "maxima": {
+        "eur": 1.09,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 0.89,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 1.25,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 1.29,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 0.85,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "kukuruzai",
+    "name_lt": "Konservuoti kukurūzai",
+    "unit": "g",
+    "pack_size": 340,
+    "pack_label": "340 g",
+    "prices": {
+      "maxima": {
+        "eur": 0.99,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 0.79,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 1.15,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 1.19,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 0.75,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "kumpis",
+    "name_lt": "Virtas kumpis",
+    "unit": "g",
+    "pack_size": 300,
+    "pack_label": "300 g",
+    "prices": {
+      "maxima": {
+        "eur": 2.49,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 2.19,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 2.79,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 2.89,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 2.09,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "majonezas",
+    "name_lt": "Majonezas",
+    "unit": "g",
+    "pack_size": 400,
+    "pack_label": "400 g",
+    "prices": {
+      "maxima": {
+        "eur": 1.49,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 1.19,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 1.69,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 1.79,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 1.09,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "mieles",
+    "name_lt": "Sausos mielės",
+    "unit": "g",
+    "pack_size": 10,
+    "pack_label": "10 g",
+    "prices": {
+      "maxima": {
+        "eur": 0.35,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 0.29,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 0.39,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 0.42,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 0.25,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "moliugai",
+    "name_lt": "Moliūgas",
+    "unit": "g",
+    "pack_size": 1000,
+    "pack_label": "1 kg",
+    "prices": {
+      "maxima": {
+        "eur": 1.49,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 1.29,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 1.69,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 1.79,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 1.19,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "poras",
+    "name_lt": "Poras",
+    "unit": "g",
+    "pack_size": 300,
+    "pack_label": "1 vnt. (~300 g)",
+    "prices": {
+      "maxima": {
+        "eur": 0.99,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 0.85,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 1.15,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 1.19,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 0.79,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "ridikeliai",
+    "name_lt": "Ridikėliai",
+    "unit": "g",
+    "pack_size": 250,
+    "pack_label": "250 g",
+    "prices": {
+      "maxima": {
+        "eur": 0.89,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 0.75,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 0.99,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 1.09,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 0.69,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "riesutu-sviestas",
+    "name_lt": "Žemės riešutų sviestas",
+    "unit": "g",
+    "pack_size": 350,
+    "pack_label": "350 g",
+    "prices": {
+      "maxima": {
+        "eur": 2.49,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 2.19,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 2.79,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 2.89,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 1.99,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "rukyta-lasisa",
+    "name_lt": "Rūkyta arba sūdyta lašiša",
+    "unit": "g",
+    "pack_size": 100,
+    "pack_label": "100 g",
+    "prices": {
+      "maxima": {
+        "eur": 3.49,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 3.19,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 3.99,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 4.19,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 2.99,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "sausainiai",
+    "name_lt": "Sausainiai",
+    "unit": "g",
+    "pack_size": 400,
+    "pack_label": "400 g",
+    "prices": {
+      "maxima": {
+        "eur": 1.29,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 0.99,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 1.49,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 1.59,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 0.89,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "sonkauliai",
+    "name_lt": "Kiaulienos šonkauliai",
+    "unit": "g",
+    "pack_size": 1000,
+    "pack_label": "1 kg",
+    "prices": {
+      "maxima": {
+        "eur": 4.99,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 4.49,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 5.49,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 5.69,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 4.29,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "spinatai",
+    "name_lt": "Špinatai",
+    "unit": "g",
+    "pack_size": 200,
+    "pack_label": "200 g",
+    "prices": {
+      "maxima": {
+        "eur": 1.59,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 1.39,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 1.79,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 1.89,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 1.29,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "sumustiniu-duona",
+    "name_lt": "Sumuštinių duona",
+    "unit": "g",
+    "pack_size": 500,
+    "pack_label": "500 g",
+    "prices": {
+      "maxima": {
+        "eur": 1.49,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 1.19,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 1.69,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 1.79,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 1.09,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  },
+  {
+    "id": "ziediniai-kopustai",
+    "name_lt": "Žiediniai kopūstai",
+    "unit": "g",
+    "pack_size": 500,
+    "pack_label": "500 g",
+    "prices": {
+      "maxima": {
+        "eur": 1.79,
+        "source": "estimate"
+      },
+      "lidl": {
+        "eur": 1.59,
+        "source": "estimate"
+      },
+      "iki": {
+        "eur": 1.99,
+        "source": "estimate"
+      },
+      "rimi": {
+        "eur": 2.09,
+        "source": "estimate"
+      },
+      "norfa": {
+        "eur": 1.49,
+        "source": "estimate"
+      }
+    },
+    "checked_date": "2026-12-05"
+  }
+]

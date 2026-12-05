@@ -1,10 +1,12 @@
 {
  "ingredients": [
   "ingredients.json",
-  "new-ingredients-kariuomene.json"
+  "new-ingredients-kariuomene.json",
+  "new-ingredients-random.json"
  ],
  "recipes": [
   "recipes.json",
-  "new-recipes-kariuomene.json"
+  "new-recipes-kariuomene.json",
+  "new-recipes-random.json"
  ]
 }
