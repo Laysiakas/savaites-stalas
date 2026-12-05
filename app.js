@@ -43,10 +43,10 @@ const CATS = [
   ['pieno', 'Pieno produktai', /pien|kefyr|griet|sviest|suris|varsk|kiausin|jogurt|mocarel/],
   ['mesa', 'Mėsa ir žuvis', /kiaul|jaut|vist|sonin|zarn|fars|malta mesa|desrel|silk|upetak|zuv|lasis|menk|krevet/],
   ['kruopos', 'Kruopos ir makaronai', /aviz|grik|ryz|makaron|milt|manu|perlin|duon|dziuves|zirniai|krakmol|tortilij|lesiai/],
-  ['prieskoniai', 'Prieskoniai ir padažai', /druska|pipir|kmyn|majoran|^malta paprika|cinamon|lauro|vanilin|kepimo|actas|garstyc|sultinio|soju padaz/],
+  ['prieskoniai', 'Prieskoniai ir padažai', /druska|pipir|kmyn|majoran|mairun|^malta paprika|cinamon|lauro|vanilin|kepimo|actas|garstyc|sultinio|soju padaz/],
   ['kita', 'Kita', /.*/]
 ];
-const PANTRY_DEFAULT = /^(druska|malti juodieji pipirai|pipirai|lauro lapai|kmynai|majoranas|malta paprika|cinamonas|vanilinis cukrus|kepimo milteliai|actas)$/;
+const PANTRY_DEFAULT = /^(druska|malti juodieji pipirai|pipirai|lauro lapai|kmynai|majoranas|mairunas|mairūnas|malta paprika|cinamonas|vanilinis cukrus|kepimo milteliai|actas)$/;
 const EMOJI = [[/saltibar/, '🩷'], [/kose|kosė/, '🥣'], [/blyn|varskeciai|lietin|sirnik/, '🥞'], [/omlet|kiausin/, '🍳'], [/sumust/, '🥪'],
   [/sriub|barsc/, '🍲'], [/silk|zuv|upetak|lasis|menk/, '🐟'], [/krevet/, '🍤'], [/koldun|virtin/, '🥟'], [/makaron/, '🍝'], [/cepelin|kugel|bulv/, '🥔'],
   [/vistien/, '🍗'], [/kotlet|maltin|kiaulien|jautien/, '🍖'], [/plov/, '🍛'], [/kopust|balandel/, '🥬'], [/grib|gryb/, '🍄'], [/vedar|desrel/, '🌭'],
