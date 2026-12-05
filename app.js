@@ -154,11 +154,34 @@ function adaptRecipe(o, ings) {
   }
   const nn = norm(name);
   const emoji = o.emoji || (EMOJI.find(e => e[0].test(nn)) || [0, '🍽️'])[1];
+  const sourceUrl = recipeSourceUrl(pick(o, ['source_url', 'sourceUrl', 'saltinio_url', 'source_inspiration']));
   return {
     id, name, emoji, meals, time: Number(pick(o, ['prep_minutes', 'timeMin', 'time', 'laikas'])) || 0,
     items, steps: pick(o, ['steps_lt', 'steps', 'zingsniai', 'instructions']) || [], kcal: kcal || 0, protein: protein || 0,
-    allergens, meat, vegan: tags.includes('vegan')
+    allergens, meat, vegan: tags.includes('vegan'), sourceUrl
   };
+}
+function recipeSourceUrl(raw) {
+  if (!raw || typeof raw !== 'string') return '';
+  try {
+    const u = new URL(raw.trim());
+    if (u.protocol !== 'http:' && u.protocol !== 'https:') return '';
+    const host = u.hostname.replace(/^www\./, '').toLowerCase();
+    if (host !== 'lamaistas.lt') return '';
+    return u.href;
+  } catch (e) { return ''; }
+}
+function safeDataName(f) {
+  const n = String(f || '').split(/[/\\]/).pop();
+  return /^[A-Za-z0-9._-]+\.json$/.test(n) ? n : '';
+}
+function mergeById(chunks) {
+  const map = {};
+  chunks.forEach(chunk => asArr(chunk).forEach(o => {
+    const id = String(pick(o, ['id', 'key', 'slug']) || '');
+    map[id || ('_' + Object.keys(map).length)] = o;
+  }));
+  return Object.values(map);
 }
 async function loadJSON(u) { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(r.status); return r.json(); }
 function build(ingRaw, recRaw) {
@@ -169,9 +192,26 @@ function build(ingRaw, recRaw) {
   return { ings, recipes };
 }
 async function loadData() {
+  migrateMembers();
   let db = null;
   try {
-    const [i, r] = await Promise.all([loadJSON('data/ingredients.json'), loadJSON('data/recipes.json')]);
+    let ingFiles = ['ingredients.json'], recFiles = ['recipes.json'];
+    try {
+      const idx = await loadJSON('data/index.json');
+      if (idx && typeof idx === 'object') {
+        if (Array.isArray(idx.ingredients) && idx.ingredients.length) ingFiles = idx.ingredients;
+        if (Array.isArray(idx.recipes) && idx.recipes.length) recFiles = idx.recipes;
+      }
+    } catch (e) { /* nėra manifesto – naudojami pagrindiniai failai */ }
+    ingFiles = ingFiles.map(safeDataName).filter(Boolean);
+    recFiles = recFiles.map(safeDataName).filter(Boolean);
+    if (!ingFiles.length) ingFiles = ['ingredients.json'];
+    if (!recFiles.length) recFiles = ['recipes.json'];
+    const [ingChunks, recChunks] = await Promise.all([
+      Promise.all(ingFiles.map(f => loadJSON('data/' + f).catch(() => []))),
+      Promise.all(recFiles.map(f => loadJSON('data/' + f).catch(() => [])))
+    ]);
+    const i = mergeById(ingChunks), r = mergeById(recChunks);
     db = build(i, r); db.source = 'pagrindinis';
     if (db.recipes.length < 8) db = null;
   } catch (e) { db = null; }
@@ -188,7 +228,45 @@ async function loadData() {
 /* ---------- Šeima ir filtrai ---------- */
 const memberFactor = m => (m.kind === 'vaikas' ? 0.6 : 1) * (m.goal === 'lose' ? 0.85 : m.goal === 'gain' ? 1.2 : 1);
 const servings = () => Math.max(0.6, S.members.reduce((a, m) => a + memberFactor(m), 0) || 1);
-const stem = t => t.length >= 6 ? t.slice(0, t.length - 2) : t.length >= 4 ? t.slice(0, t.length - 1) : t;
+const LT_ENDINGS = ['iemis', 'iuose', 'iais', 'iems', 'iami', 'iam', 'iai', 'ius', 'iu', 'emis', 'ams', 'ose', 'eis', 'oms', 'ai', 'as', 'is', 'es', 'os', 'us', 'u', 'e'];
+const BANNED_CHIPS = ['brokoliai', 'svogūnai', 'grybai', 'žuvis', 'burokėliai', 'kopūstai'];
+function stemsOf(raw) {
+  const t = norm(raw); if (!t) return [];
+  const out = new Set();
+  t.split(' ').filter(Boolean).forEach(part => {
+    if (part.length >= 4) out.add(part);
+    let s = part;
+    for (const end of LT_ENDINGS) {
+      if (s.length - end.length >= 4 && s.endsWith(end)) { s = s.slice(0, -end.length); break; }
+    }
+    if (s.length >= 4) out.add(s);
+    if (part.length >= 6) out.add(part.slice(0, 6));
+    if (part.length >= 5) out.add(part.slice(0, 5));
+  });
+  return [...out].filter(x => x.length >= 4);
+}
+function hayHasStem(hay, st) {
+  const n = norm(hay); if (!st || !n) return false;
+  if (st.length >= 5) return n.includes(st);
+  return new RegExp('(?:^|[^a-z0-9])' + st).test(n) || n.includes(st);
+}
+function textsMatchTerm(term, texts) {
+  const stems = stemsOf(term);
+  if (!stems.length) return false;
+  return texts.some(text => stems.some(st => hayHasStem(text, st)));
+}
+function sameFood(a, b) {
+  const A = stemsOf(a), B = stemsOf(b);
+  return A.some(x => B.some(y => x === y || (x.length >= 5 && y.startsWith(x)) || (y.length >= 5 && x.startsWith(y))));
+}
+function parseTerms(str) { return String(str || '').split(/[,;\n]+/).map(x => x.trim()).filter(Boolean); }
+function bannedOf(m) { return String((m && (m.banned || m.negali || m.cannotEat || m.bannedFoods || m.nevalgo)) || ''); }
+function migrateMembers() {
+  (S.members || []).forEach(m => { const b = bannedOf(m); if (b && m.banned !== b) m.banned = b; });
+}
+function hasRestrictions() {
+  return (S.members || []).some(m => (m.allergies || []).length || (m.diets || []).length || bannedOf(m).trim());
+}
 function familyFilters() {
   const f = { allergens: new Set(), veg: false, nopork: false, nofish: false, terms: [] };
   S.members.forEach(m => {
@@ -196,21 +274,25 @@ function familyFilters() {
     if ((m.diets || []).includes('veg')) f.veg = true;
     if ((m.diets || []).includes('nopork')) f.nopork = true;
     if ((m.diets || []).includes('nofish')) f.nofish = true;
-    String(m.banned || '').split(/[,;\n]+/).map(x => x.trim()).filter(Boolean).forEach(t => { if (!f.terms.some(z => norm(z) === norm(t))) f.terms.push(t); });
+    parseTerms(bannedOf(m)).forEach(t => { if (!f.terms.some(z => sameFood(z, t))) f.terms.push(t); });
   });
   return f;
 }
 function termHits(term, r) {
-  const t = norm(term); if (!t) return false; const st = stem(t);
+  const t = norm(term); if (!t) return false;
+  if (t.length < 4 && !/^(mes|zuv)$/.test(t)) return false;
   if (/kiaul/.test(t) && r.meat.has('pork')) return true;
   if (/jaut/.test(t) && r.meat.has('beef')) return true;
   if (/vist|paukst/.test(t) && r.meat.has('chicken')) return true;
-  if (/zuv/.test(t) && r.meat.has('fish')) return true;
+  if (/zuv/.test(t) && (r.meat.has('fish') || r.allergens.has('fish'))) return true;
   if (/^mes/.test(t) && [...r.meat].some(m => m !== 'fish' && m !== 'shellfish')) return true;
-  const a = ALG_ALIAS[t] || ALG_ALIAS[st] || (ALLERGENS.find(x => x.alias.some(al => norm(al).startsWith(st) && st.length >= 4)) || {}).id;
-  if (a && r.allergens.has(a)) return true;
-  if (norm(r.name).includes(st)) return true;
-  return r.items.some(it => { const g = DB.ings[it.id]; return norm(g.name).includes(st) || norm(g.id).includes(st); });
+  for (const st of stemsOf(term)) {
+    const a = ALG_ALIAS[t] || ALG_ALIAS[st] || (ALLERGENS.find(x => x.alias.some(al => norm(al) === st || (st.length >= 5 && norm(al).startsWith(st)))) || {}).id;
+    if (a && r.allergens.has(a)) return true;
+  }
+  const texts = [r.name, r.id];
+  (r.items || []).forEach(it => { const g = DB.ings[it.id]; if (g) { texts.push(g.name, g.id); } else { texts.push(it.id, it.name || ''); } });
+  return textsMatchTerm(term, texts);
 }
 function whyNot(r, f = familyFilters()) {
   const why = [];
@@ -368,6 +450,7 @@ function viewStart() {
     <label class="f">Dienos</label><div class="seg"><button class="${!wk ? 'on' : ''}" data-act="qs-days" data-v="all">Visa savaitė</button><button class="${wk ? 'on' : ''}" data-act="qs-days" data-v="work">Darbo dienos</button></div>
     <div style="height:16px"></div>
     <button class="btn block" data-act="qs-go">Sudaryti planą</button>
+    <p class="start-link"><a href="#/seima" data-act="qs-seima">Nurodyti alergijas ir ko nevalgo</a></p>
     <p class="small muted" style="margin:12px 2px 0">Alergijas, mitybos apribojimus ir tikslus galėsite nurodyti skiltyje „Šeima“. Jokios registracijos – viskas lieka jūsų telefone.</p>
   </div>`;
 }
@@ -385,6 +468,7 @@ function viewPlan() {
     <div class="sum" style="margin-top:12px"><div><b>${nMeals}</b><span>patiekalų</span></div><div><b>${num(S.plan.sv, 1)}</b><span>porcijos</span></div><div><b>${S.members.length}</b><span>nariai</span></div></div>
     <div class="row" style="margin-top:12px;gap:8px"><button class="btn ghost sm grow" data-act="regen">↻ Sudaryti iš naujo</button><a class="btn plain sm grow" href="#/pirkiniai">🛒 Pirkiniai</a></div>
   </div>`;
+  if (!hasRestrictions()) html += `<div class="card fade hint-card"><p>Kas nors turi alergijų ar nevalgo kai kurių produktų? Nurodykite skiltyje „Šeima“</p><a class="btn ghost sm" href="#/seima">Eiti į skiltį „Šeima“</a></div>`;
   if (S.stale) html += `<div class="disc" style="background:var(--brand-soft);color:var(--brand-d)"><span>ℹ️</span><div>Šeima ar nustatymai pasikeitė. <a href="#" data-act="regen" style="font-weight:700;text-decoration:underline">Atnaujinti planą</a></div></div>`;
   if (tot > S.budget) html += `<div class="disc" style="background:var(--red-soft);color:var(--red)"><span>💶</span><div>Pigiausias rastas planas viršija biudžetą ${eur(tot - S.budget)}. Padidinkite biudžetą arba planuokite mažiau valgymų.</div></div>`;
   const skipped = S.plan.meals.filter(m => !mealPool(m, f).length);
@@ -466,6 +550,7 @@ function viewRecipe(id) {
   ${r.items.map(it => { const g = DB.ings[it.id]; return `<div class="ing"><span>${esc(g.name)}</span><b>${fmtQty(it.qty * sv, g.unit)}</b></div>`; }).join('')}</div>
   <div class="card"><h2>Alergenai</h2><div class="chips">${r.allergens.size ? [...r.allergens].map(a => `<span class="tag ${f.allergens.has(a) ? 'bad' : 'warn'}">${ALG[a].name}</span>`).join('') : '<span class="tag ok">Pagrindinių alergenų nenurodyta</span>'}</div></div>
   <div class="card"><h2>Gaminimas</h2><ol class="steps">${(r.steps || []).map(s => `<li><span>${esc(s)}</span></li>`).join('')}</ol></div>
+  ${r.sourceUrl ? `<p><a class="btn ghost block source-link" href="${esc(r.sourceUrl)}" target="_blank" rel="noopener noreferrer">Pilnas receptas su nuotraukomis → lamaistas.lt</a></p>` : ''}
   ${disclaimer()}`;
 }
 function viewFamily() {
@@ -473,9 +558,10 @@ function viewFamily() {
     const parts = [m.kind === 'vaikas' ? 'Vaikas' : 'Suaugęs'];
     (m.allergies || []).forEach(a => parts.push(ALG[a].name.toLowerCase()));
     (m.diets || []).forEach(d => parts.push(DIETS.find(x => x.id === d).name.toLowerCase()));
-    if (m.banned) parts.push('negali: ' + m.banned);
+    if (bannedOf(m).trim()) parts.push('nevalgo: ' + bannedOf(m));
     if (m.goal && m.goal !== 'none') parts.push(GOALS.find(g => g.id === m.goal).name.toLowerCase());
-    return `<div class="member" data-act="edit-member" data-id="${m.id}"><div class="avatar">${m.kind === 'vaikas' ? '🧒' : '🧑'}</div><div class="grow"><b>${esc(m.name)}</b><div class="small muted">${esc(parts.join(' · '))}</div></div><span class="muted">›</span></div>`;
+    return `<div class="member"><div class="avatar">${m.kind === 'vaikas' ? '🧒' : '🧑'}</div><div class="grow"><b>${esc(m.name)}</b><div class="small muted">${esc(parts.join(' · ') || 'Apribojimų nenurodyta')}</div>
+      <button type="button" class="btn ghost sm allergy-btn" data-act="edit-member" data-id="${m.id}">✏️ Alergijos ir ko nevalgo</button></div></div>`;
   }).join('');
   const dayChips = DAYS_SHORT.map((d, i) => `<button class="chip ${S.days.includes(i) ? 'on' : ''}" data-act="day" data-d="${i}">${d}</button>`).join('');
   const mealChips = MEALS.map(m => `<button class="chip ${S.meals.includes(m.id) ? 'on' : ''}" data-act="meal" data-m="${m.id}" ${DB.hasMeal[m.id] ? '' : 'disabled style="opacity:.45"'}>${m.name}</button>`).join('');
@@ -543,16 +629,32 @@ function memberSheet(id) {
    <label class="f">Amžius</label><div class="seg" data-grp="kind"><button data-v="suauges" class="${tmp.kind !== 'vaikas' ? 'on' : ''}">Suaugęs</button><button data-v="vaikas" class="${tmp.kind === 'vaikas' ? 'on' : ''}">Vaikas</button></div>
    <label class="f">Alergijos</label><div class="chips" data-grp="allergies">${ALLERGENS.map(a => `<button class="chip ${tmp.allergies.includes(a.id) ? 'on' : ''}" data-v="${a.id}">${a.name}</button>`).join('')}</div>
    <label class="f">Mityba</label><div class="chips" data-grp="diets">${DIETS.map(d => `<button class="chip green ${tmp.diets.includes(d.id) ? 'on' : ''}" data-v="${d.id}">${d.name}</button>`).join('')}</div>
-   <label class="f" for="mbanned">Negali valgyti</label><input class="input" id="mbanned" value="${esc(m.banned || '')}" placeholder="pvz., grybai, kokosas">
-   <div class="tiny muted" style="margin:4px 2px 0">Atskirkite kableliais. Ieškoma patiekalų pavadinimuose ir ingredientuose.</div>
+   <label class="f" for="mbanned">Nevalgo / nemėgsta</label>
+   <div class="chips" data-grp="banned">${BANNED_CHIPS.map(c => `<button type="button" class="chip ${parseTerms(bannedOf(tmp)).some(t => sameFood(t, c)) ? 'on' : ''}" data-v="${esc(c)}">${esc(c.charAt(0).toUpperCase() + c.slice(1))}</button>`).join('')}</div>
+   <input class="input" id="mbanned" value="${esc(bannedOf(m))}" placeholder="pvz., brokoliai, svogūnai, grybai" style="margin-top:10px">
+   <div class="tiny muted" style="margin:4px 2px 0">Pasirinkite dažniausius arba įrašykite savo, atskirdami kableliais. Ieškoma patiekalų pavadinimuose ir ingredientuose.</div>
    <label class="f">Tikslas</label><div class="seg" data-grp="goal">${GOALS.map(g => `<button data-v="${g.id}" class="${(tmp.goal || 'none') === g.id ? 'on' : ''}">${g.name}</button>`).join('')}</div>
    <div class="row" style="gap:8px;margin-top:20px">${m.id ? `<button class="btn danger" data-act="del-member" data-id="${m.id}">Pašalinti</button>` : ''}<button class="btn grow" data-act="save-member">Išsaugoti</button></div>`,
     sh => {
+      const syncBanned = () => {
+        const terms = parseTerms(sh.querySelector('#mbanned').value);
+        sh.querySelectorAll('[data-grp="banned"] .chip').forEach(ch => ch.classList.toggle('on', terms.some(t => sameFood(t, ch.dataset.v))));
+      };
       sh.addEventListener('click', e => {
         const b = e.target.closest('[data-v]'); if (!b) return; const grp = b.parentElement.dataset.grp; if (!grp) return;
         if (grp === 'kind' || grp === 'goal') { tmp[grp] = b.dataset.v; b.parentElement.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); }
+        else if (grp === 'banned') {
+          let terms = parseTerms(sh.querySelector('#mbanned').value);
+          const chip = b.dataset.v;
+          if (terms.some(t => sameFood(t, chip))) terms = terms.filter(t => !sameFood(t, chip));
+          else terms.push(chip);
+          sh.querySelector('#mbanned').value = terms.join(', ');
+          tmp.banned = terms.join(', ');
+          syncBanned();
+        }
         else { const arr = tmp[grp]; const i = arr.indexOf(b.dataset.v); i >= 0 ? arr.splice(i, 1) : arr.push(b.dataset.v); b.classList.toggle('on'); }
       });
+      sh.querySelector('#mbanned').addEventListener('input', () => { tmp.banned = sh.querySelector('#mbanned').value; syncBanned(); });
       sh.querySelector('[data-act="save-member"]').addEventListener('click', () => {
         tmp.name = sh.querySelector('#mname').value.trim() || (tmp.kind === 'vaikas' ? 'Vaikas' : 'Suaugęs');
         tmp.banned = sh.querySelector('#mbanned').value.trim();
@@ -560,6 +662,14 @@ function memberSheet(id) {
         markStale(); closeSheet(); render(); toast('Išsaugota');
       });
     });
+}
+function seedFamily(force) {
+  if (S.members.length && !force) return;
+  const a = S._qa ?? 2, c = S._qc ?? 1;
+  S.members = [];
+  for (let i = 0; i < a; i++) S.members.push({ id: uid(), name: a === 1 ? 'Suaugęs' : `Suaugęs ${i + 1}`, kind: 'suauges', allergies: [], diets: [], goal: 'none', banned: '' });
+  for (let i = 0; i < c; i++) S.members.push({ id: uid(), name: c === 1 ? 'Vaikas' : `Vaikas ${i + 1}`, kind: 'vaikas', allergies: [], diets: [], goal: 'none', banned: '' });
+  delete S._qa; delete S._qc;
 }
 function markStale() { if (S.plan) { S.stale = true; } save(); }
 
@@ -601,15 +711,16 @@ document.addEventListener('click', e => {
     case 'qs': { stop(); const k = el.dataset.k === 'a' ? '_qa' : '_qc'; const cur = S[k] ?? (k === '_qa' ? 2 : 1); S[k] = Math.max(k === '_qa' ? 1 : 0, Math.min(10, cur + Number(el.dataset.d))); render(); break; }
     case 'qs-meal': { stop(); const m = el.dataset.m; S.meals = S.meals.includes(m) ? S.meals.filter(x => x !== m) : [...S.meals, m]; render(); break; }
     case 'qs-days': stop(); S.days = el.dataset.v === 'work' ? [0, 1, 2, 3, 4] : [0, 1, 2, 3, 4, 5, 6]; render(); break;
+    case 'qs-seima': {
+      stop();
+      const bq = Number(($('#qbudget') || {}).value); if (bq > 0) S.budget = bq;
+      seedFamily(); S.started = true; save(); location.hash = '#/seima'; break;
+    }
     case 'qs-go': {
       stop();
       const b = Number(($('#qbudget') || {}).value); if (b > 0) S.budget = b;
       if (!S.meals.length) { toast('Pasirinkite bent vieną valgymą'); break; }
-      const a = S._qa ?? 2, c = S._qc ?? 1;
-      S.members = [];
-      for (let i = 0; i < a; i++) S.members.push({ id: uid(), name: a === 1 ? 'Suaugęs' : `Suaugęs ${i + 1}`, kind: 'suauges', allergies: [], diets: [], goal: 'none', banned: '' });
-      for (let i = 0; i < c; i++) S.members.push({ id: uid(), name: c === 1 ? 'Vaikas' : `Vaikas ${i + 1}`, kind: 'vaikas', allergies: [], diets: [], goal: 'none', banned: '' });
-      S.started = true; delete S._qa; delete S._qc; generate(); render(); toast('Planas sudarytas'); break;
+      seedFamily(); S.started = true; generate(); render(); toast('Planas sudarytas'); break;
     }
     case 'open-slot': slotSheet(el.dataset.key); break;
     case 'swap': {
@@ -643,4 +754,5 @@ document.addEventListener('click', e => {
 loadData().then(() => { RX = cacheRecipes(); if (S.plan && S.plan.slots && Object.values(S.plan.slots).some(id => !RX[id])) { S.plan = null; S.started = S.members.length > 0; } save(); render(); })
   .catch(e => { console.error(e); app.innerHTML = `<div class="empty"><div class="e">😕</div><h3>Nepavyko įkelti receptų</h3><p>Patikrinkite interneto ryšį ir atnaujinkite puslapį.</p></div>`; });
 if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => { }));
+window.__stalas = { norm, stemsOf, termHits, textsMatchTerm, sameFood, whyNot, fits, familyFilters, recipeSourceUrl, bannedOf, get DB() { return DB; } };
 })();

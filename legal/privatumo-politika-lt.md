@@ -8,7 +8,7 @@ Atnaujinta: 2026 m. gruodžio 5 d.
 
 ## 1. Kas atsakingas
 
-Programėlę teikia Edgaras Steponaitis. Klausimams dėl privatumo rašykite: **[el. paštas]**.
+Programėlę teikia Edgaras Steponaitis. Klausimams dėl privatumo rašykite: **savaitesstalas@gmail.com**.
 
 ## 2. Kokius duomenis programėlė saugo
 
@@ -62,7 +62,7 @@ Ištrynus duomenis iš įrenginio, mes jų atkurti negalime, nes jų neturime.
 
 ## 8. Jūsų teisės
 
-Kadangi pirmosios versijos duomenys lieka tik jūsų įrenginyje ir mes jų negauname, prieigos, pataisymo ar ištrynimo prašymus galite įvykdyti patys, kaip aprašyta 7 dalyje. Jei manote, kad jūsų teisės pažeistos, galite kreiptis į mus adresu **[el. paštas]** arba į Valstybinę duomenų apsaugos inspekciją.
+Kadangi pirmosios versijos duomenys lieka tik jūsų įrenginyje ir mes jų negauname, prieigos, pataisymo ar ištrynimo prašymus galite įvykdyti patys, kaip aprašyta 7 dalyje. Jei manote, kad jūsų teisės pažeistos, galite kreiptis į mus adresu **savaitesstalas@gmail.com** arba į Valstybinę duomenų apsaugos inspekciją.
 
 ## 9. Tai nėra medicininė konsultacija
 
@@ -78,4 +78,4 @@ Jei pasikeis tai, kaip tvarkomi duomenys, atnaujinsime šią politiką ir pakeis
 
 ## 12. Susisiekite
 
-El. paštas: **[el. paštas]**
+El. paštas: **savaitesstalas@gmail.com**

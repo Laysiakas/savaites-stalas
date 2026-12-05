@@ -138,3 +138,9 @@ ol.steps li::before{content:counter(s);flex:none;width:26px;height:26px;border-r
 
 [hidden]{display:none!important}
 input[type=checkbox]{accent-color:var(--brand);width:18px;height:18px}
+.member{align-items:flex-start;cursor:default}
+.member .allergy-btn{margin-top:8px;width:100%;justify-content:center;font-size:13.5px;padding:8px 12px}
+.hint-card p{margin:0 0 10px;font-size:14.5px;line-height:1.4}
+.start-link{text-align:center;margin:14px 0 0}
+.start-link a{color:var(--brand-d);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.source-link{margin:4px 0 12px}

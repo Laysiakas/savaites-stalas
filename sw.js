@@ -1,8 +1,14 @@
-const VERSION = 'savaites-stalas-20261205101621';
+const VERSION = 'savaites-stalas-20261205102628';
 const SHELL = ['./', './index.html', './styles.css', './app.js', './manifest.webmanifest', './404.html',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon-180.png', './icons/logo.png', './legal/privatumo-politika-lt.md',
   './data/placeholder-recipes.json', './data/placeholder-ingredients.json'];
-const OPTIONAL = ['./data/recipes.json', './data/ingredients.json'];
+const OPTIONAL = [
+  './data/index.json',
+  './data/ingredients.json',
+  './data/recipes.json',
+  './data/placeholder-ingredients.json',
+  './data/placeholder-recipes.json'
+];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(async c => {
     await c.addAll(SHELL);
